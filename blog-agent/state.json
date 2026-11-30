@@ -1,5 +1,5 @@
 {
-  "last_topic_index": 4,
+  "last_topic_index": 5,
   "published_posts": [
     "agricultural-robots-cultivating-the-future-of-farming-in-ind",
     "ai-in-robotics-how-smart-robots-are-changing-our-world",
@@ -59,17 +59,11 @@
     "untitled-post",
     "computer-vision-for-robotics-giving-robots-the-gift-of-sight-20261119",
     "humanoid-robots-ai-the-future-is-bipedal",
-    "autonomous-vehicles-how-self-driving-cars-see-think"
+    "autonomous-vehicles-how-self-driving-cars-see-think",
+    "untitled-post-20261130"
   ],
-  "last_run": "2026-11-26T14:09:43.576553",
+  "last_run": "2026-11-30T15:56:51.279388",
   "recent_posts": [
-    {
-      "slug": "ai-in-robotics-giving-robots-a-brain-makerworks",
-      "title": "AI in Robotics: Giving Robots a Brain! | MakerWorks",
-      "badge": "AI & Robotics",
-      "badge_color": "linear-gradient(135deg, #6f42c1, #0d6efd)",
-      "short_description": "Discover how AI gives robots intelligence, enabling them to learn, adapt, and make decisions. Explore real-world applications and start your robotics journey with MakerWorks!"
-    },
     {
       "slug": "untitled-post",
       "title": "Untitled Post",
@@ -97,6 +91,13 @@
       "badge": "Autonomous",
       "badge_color": "linear-gradient(135deg, #20c997, #0dcaf0)",
       "short_description": "Discover how self-driving cars work! Learn about sensors like LiDAR, AI, sensor fusion, and the future of autonomous vehicles."
+    },
+    {
+      "slug": "untitled-post-20261130",
+      "title": "Untitled Post",
+      "badge": "Drones",
+      "badge_color": "linear-gradient(135deg, #fd7e14, #ffc107)",
+      "short_description": ""
     }
   ]
 }
