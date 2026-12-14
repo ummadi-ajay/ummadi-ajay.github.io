@@ -1,5 +1,5 @@
 {
-  "last_topic_index": 8,
+  "last_topic_index": 9,
   "published_posts": [
     "agricultural-robots-cultivating-the-future-of-farming-in-ind",
     "ai-in-robotics-how-smart-robots-are-changing-our-world",
@@ -63,17 +63,11 @@
     "untitled-post-20261130",
     "cobots-101-the-future-of-human-robot-collaboration",
     "unlocking-industrial-robotics-manufacturing-automation",
-    "surgical-medical-robots-the-future-of-healthcare-automation-20261210"
+    "surgical-medical-robots-the-future-of-healthcare-automation-20261210",
+    "exploring-space-robotics-how-future-engineers-code-the-cosmo"
   ],
-  "last_run": "2026-12-10T19:58:21.115980",
+  "last_run": "2026-12-14T21:21:13.953929",
   "recent_posts": [
-    {
-      "slug": "autonomous-vehicles-how-self-driving-cars-see-think",
-      "title": "Autonomous Vehicles: How Self-Driving Cars See & Think",
-      "badge": "Autonomous",
-      "badge_color": "linear-gradient(135deg, #20c997, #0dcaf0)",
-      "short_description": "Discover how self-driving cars work! Learn about sensors like LiDAR, AI, sensor fusion, and the future of autonomous vehicles."
-    },
     {
       "slug": "untitled-post-20261130",
       "title": "Untitled Post",
@@ -101,6 +95,13 @@
       "badge": "Medical",
       "badge_color": "linear-gradient(135deg, #198754, #20c997)",
       "short_description": "Explore the fascinating world of medical robotics, surgical systems, and rehabilitation tech with MakerWorks."
+    },
+    {
+      "slug": "exploring-space-robotics-how-future-engineers-code-the-cosmo",
+      "title": "Exploring Space Robotics: How Future Engineers Code the Cosmos",
+      "badge": "Space",
+      "badge_color": "linear-gradient(135deg, #212529, #6c757d)",
+      "short_description": "Dive into space robotics! Learn how rovers and satellites work and how Indian students can start building STEM skills."
     }
   ]
 }
