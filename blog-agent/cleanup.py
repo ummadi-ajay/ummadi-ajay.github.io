@@ -136,7 +136,7 @@ def update_homepage_featured(recent_posts):
               </div>
               <div class="blog-content position-relative p-4 p-md-5 mt-auto" style="z-index: 1;">
                 <div class="d-flex align-items-center gap-2 mb-3 flex-wrap">
-                  <span class="badge rounded-pill px-3 py-2 fw-semibold" style="background: linear-gradient(135deg, #0d6efd, #0dcaf0); color: white;">
+                  <span class="badge rounded-pill px-3 py-2 fw-semibold" style="background: linear-gradient(135deg, #c2410c, #2b2724); color: white;">
                     <i class="bi bi-lightbulb me-1"></i> Beginner
                   </span>
                   <span class="text-secondary small fw-medium ms-auto">

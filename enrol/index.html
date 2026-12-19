@@ -37,23 +37,21 @@
 
 
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
-    rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
     rel="stylesheet" />
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            "primary": "#1e3a8a",
-            "primary-dark": "#172554",
-            "secondary": "#1e40af",
-            "accent": "#2563eb",
+            "primary": "#161412",
+            "primary-dark": "#161412",
+            "secondary": "#9a3412",
+            "accent": "#c2410c",
             "surface": "#ffffff",
-            "on-surface": "#0f172a",
-            "on-surface-variant": "#475569",
-            "border-color": "#e2e8f0",
+            "on-surface": "#161412",
+            "on-surface-variant": "#57534e",
+            "border-color": "#e7e1d8",
             "success": "#16a34a",
             "warning": "#d97706"
           },
@@ -73,7 +71,7 @@
     }
 
     .gradient-border {
-      background: linear-gradient(135deg, #4f46e5 0%, #a855f7 100%);
+      background: linear-gradient(135deg, #c2410c 0%, #c2410c 100%);
       padding: 2px;
       border-radius: 1.5rem;
     }
@@ -91,11 +89,11 @@
 
       0%,
       100% {
-        box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.4);
+        box-shadow: 0 0 0 0 rgba(194, 65, 12, 0.4);
       }
 
       50% {
-        box-shadow: 0 0 20px 5px rgba(79, 70, 229, 0.2);
+        box-shadow: 0 0 20px 5px rgba(194, 65, 12, 0.2);
       }
     }
 
@@ -115,7 +113,7 @@
     }
 
     .price-tag {
-      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+      background: linear-gradient(135deg, #c2410c 0%, #c2410c 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -136,12 +134,14 @@
       background: #fff7f7 !important;
     }
   </style>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/theme.css?v=1">
 </head>
 
 <body class="bg-gradient-to-br from-slate-100 via-slate-50 to-indigo-50 text-on-surface font-sans min-h-screen">
   <!-- Progress Tracker -->
   <div class="fixed top-0 left-0 right-0 z-[100] pointer-events-none">
-    <div id="progressFill" class="h-1 bg-gradient-to-r from-primary via-secondary to-accent w-0 transition-all duration-700 ease-out shadow-[0_0_10px_rgba(79,70,229,0.3)]"></div>
+    <div id="progressFill" class="h-1 bg-gradient-to-r from-primary via-secondary to-accent w-0 transition-all duration-700 ease-out shadow-[0_0_10px_rgba(194,65,12,0.3)]"></div>
   </div>
 
   <div id="formValidationToast" role="alert" aria-live="assertive"
@@ -1074,7 +1074,7 @@
 
   <!-- Mobile Sticky Bottom Bar -->
   <div id="mobilePriceBar" 
-    class="fixed bottom-0 left-0 right-0 bg-white/80 backdrop-blur-2xl border-t border-slate-100 p-4 flex items-center justify-between gap-4 z-50 md:hidden shadow-[0_-20px_40px_-5px_rgba(79,70,229,0.15)] transition-all duration-500 translate-y-full rounded-t-3xl border-t-2 border-primary/5">
+    class="fixed bottom-0 left-0 right-0 bg-white/80 backdrop-blur-2xl border-t border-slate-100 p-4 flex items-center justify-between gap-4 z-50 md:hidden shadow-[0_-20px_40px_-5px_rgba(194,65,12,0.15)] transition-all duration-500 translate-y-full rounded-t-3xl border-t-2 border-primary/5">
     <div class="flex-shrink-0 flex flex-col justify-center">
       <p class="text-[9px] text-slate-400 font-black uppercase tracking-widest leading-none mb-1.5 opacity-60">Total Bill</p>
       <p id="mobileTotalPrice" class="text-2xl font-black text-primary leading-none tracking-tighter">₹0</p>

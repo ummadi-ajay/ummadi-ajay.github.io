@@ -44,17 +44,13 @@
 <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800&display=swap"
-    rel="stylesheet">
-
 <!-- Stylesheets -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="/styles.css">
-  <script src="/components.js?v=3" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=2">
+  <script src="/components.js?v=4" defer></script>
 
   <!-- Structured Data JSON-LD -->
   <script type="application/ld+json">
@@ -146,10 +142,10 @@
       --primary: #f97316;
       --primary-glow: rgba(249, 115, 22, 0.4);
       --secondary: #fb923c;
-      --dark: #0f172a;
-      --slate-900: #0f172a;
+      --dark: #161412;
+      --slate-900: #161412;
       --light: #ffffff;
-      --bg-offset: #f8fafc;
+      --bg-offset: #faf8f5;
       --glass: rgba(255, 255, 255, 0.6);
       --glass-border: rgba(255, 255, 255, 0.4);
       --radius-2xl: 40px;
@@ -166,7 +162,7 @@
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-family: 'Inter', sans-serif;
       background-color: var(--light);
       color: var(--dark);
       line-height: 1.6;
@@ -184,7 +180,7 @@
     h4,
     h5,
     h6 {
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: 'Inter', sans-serif;
       font-weight: 800;
       letter-spacing: -1px;
     }
@@ -199,7 +195,7 @@
     }
 
     .navbar-brand {
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: 'Inter', sans-serif;
       font-weight: 800;
       font-size: 1.6rem;
       color: var(--dark) !important;
@@ -247,7 +243,7 @@
 
     /* Hero */
     .program-hero {
-      background: #0f172a;
+      background: #161412;
       position: relative;
       color: white;
       text-align: center;
@@ -266,7 +262,7 @@
       background:
         radial-gradient(circle at 10% 20%, rgba(249, 115, 22, 0.2) 0%, transparent 40%),
         radial-gradient(circle at 90% 80%, rgba(251, 146, 60, 0.15) 0%, transparent 40%),
-        radial-gradient(circle at 50% 50%, rgba(15, 23, 42, 1) 0%, transparent 100%);
+        radial-gradient(circle at 50% 50%, rgba(22, 20, 18, 1) 0%, transparent 100%);
       z-index: 1;
     }
 
@@ -407,7 +403,7 @@
     }
 
     .program-info-item:hover {
-      background: rgba(13, 148, 136, 0.02);
+      background: rgba(22, 20, 18, 0.02);
     }
 
     .program-info-item:last-child {
@@ -417,7 +413,7 @@
     .program-info-item .icon {
       width: 75px;
       height: 75px;
-      background: rgba(8, 145, 178, 0.08);
+      background: rgba(43, 39, 36, 0.08);
       color: var(--primary);
       border-radius: 24px;
       display: flex;
@@ -426,27 +422,27 @@
       font-size: 2rem;
       margin: 0 auto 1.5rem;
       transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-      box-shadow: 0 10px 20px rgba(8, 145, 178, 0.05);
+      box-shadow: 0 10px 20px rgba(43, 39, 36, 0.05);
     }
 
     .program-info-item:hover .icon {
       background: var(--primary);
       color: white;
       transform: scale(1.15) rotate(-8deg);
-      box-shadow: 0 15px 30px rgba(13, 148, 136, 0.3);
+      box-shadow: 0 15px 30px rgba(22, 20, 18, 0.3);
     }
 
     .program-info-item h4 {
       font-size: 0.8rem;
       text-transform: uppercase;
       letter-spacing: 2px;
-      color: #94a3b8;
+      color: #a8a29e;
       font-weight: 800;
       margin-bottom: 0.6rem;
     }
 
     .program-info-item p {
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: 'Inter', sans-serif;
       font-weight: 800;
       color: var(--dark);
       margin: 0;
@@ -500,26 +496,26 @@
       justify-content: center;
       font-size: 1.8rem;
       margin-bottom: 1.5rem;
-      box-shadow: 0 10px 25px rgba(13, 148, 136, 0.2);
+      box-shadow: 0 10px 25px rgba(22, 20, 18, 0.2);
       transition: all 0.4s ease;
     }
 
     .skill-card:hover .skill-icon {
       transform: scale(1.1) rotate(6deg);
-      box-shadow: 0 15px 30px rgba(13, 148, 136, 0.3);
+      box-shadow: 0 15px 30px rgba(22, 20, 18, 0.3);
     }
 
     .skill-card h5 {
       font-weight: 800;
       margin-bottom: 1.2rem;
       color: var(--dark);
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: 'Inter', sans-serif;
       line-height: 1.3;
     }
 
     .skill-card p {
       font-size: 0.98rem;
-      color: #64748b;
+      color: #78716c;
       margin-bottom: 1.5rem;
       flex-grow: 1;
       line-height: 1.6;
@@ -529,7 +525,7 @@
       padding: 0;
       list-style: none;
       margin-top: auto;
-      border-top: 1px solid #f1f5f9;
+      border-top: 1px solid #f3efe9;
       padding-top: 1.5rem;
     }
 
@@ -588,7 +584,7 @@
       flex-shrink: 0;
       width: 55px;
       height: 55px;
-      background: rgba(102, 16, 242, 0.1);
+      background: rgba(194, 65, 12, 0.1);
       color: var(--primary);
       border-radius: 18px;
       display: flex;
@@ -605,7 +601,7 @@
 
     .eligibility-text p {
       font-size: 0.9rem;
-      color: #64748b;
+      color: #78716c;
       margin: 0;
       line-height: 1.5;
     }
@@ -629,11 +625,11 @@
     .stats-card:hover {
       transform: translateY(-5px);
       border-color: var(--primary);
-      box-shadow: 0 15px 35px rgba(13, 148, 136, 0.1);
+      box-shadow: 0 15px 35px rgba(22, 20, 18, 0.1);
     }
 
     .stats-number {
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: 'Inter', sans-serif;
       font-size: 2.5rem;
       font-weight: 800;
       color: var(--primary);
@@ -645,14 +641,14 @@
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 1px;
-      color: #94a3b8;
+      color: #a8a29e;
     }
 
     /* Section Headers */
     .section-badge {
       display: inline-block;
       padding: 0.5rem 1.2rem;
-      background: rgba(8, 145, 178, 0.1);
+      background: rgba(43, 39, 36, 0.1);
       color: var(--primary);
       border-radius: 50px;
       font-weight: 700;
@@ -663,7 +659,7 @@
     }
 
     .section-title-premium {
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: 'Inter', sans-serif;
       font-weight: 800;
       font-size: clamp(2rem, 4vw, 3rem);
       letter-spacing: -1.5px;
@@ -692,7 +688,7 @@
 
     .curriculum-track-container:hover {
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.05);
-      border-color: rgba(13, 148, 136, 0.1);
+      border-color: rgba(22, 20, 18, 0.1);
     }
 
     .curriculum-track-container::before {
@@ -707,7 +703,7 @@
     }
 
     .track-programming {
-      --track-color: #4f46e5;
+      --track-color: #c2410c;
     }
 
     .track-electronics {
@@ -715,7 +711,7 @@
     }
 
     .track-ai {
-      --track-color: #8b5cf6;
+      --track-color: #c2410c;
     }
 
     .track-design {
@@ -723,7 +719,7 @@
     }
 
     .curriculum-column-title {
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: 'Inter', sans-serif;
       font-weight: 800;
       font-size: clamp(1.05rem, 1.2vw, 1.35rem);
       color: var(--dark);
@@ -752,7 +748,7 @@
       border-radius: 16px !important;
       overflow: hidden;
       padding: 0 !important;
-      background: #fafafa;
+      background: #faf8f5;
       transition: all 0.3s ease;
     }
 
@@ -794,7 +790,7 @@
       font-family: "Font Awesome 6 Free";
       font-weight: 900;
       font-size: 0.8rem;
-      color: #cbd5e1;
+      color: #d6cfc4;
       transition: all 0.4s ease;
       margin-left: auto;
     }
@@ -831,7 +827,7 @@
 
     .curriculum-content ul li {
       font-size: 0.9rem;
-      color: #64748b;
+      color: #78716c;
       padding: 8px 0;
       border-bottom: 1px dashed rgba(0, 0, 0, 0.05);
       list-style: none !important;
@@ -889,7 +885,7 @@
       font-weight: 800;
       color: var(--dark);
       margin-bottom: 1.5rem;
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: 'Inter', sans-serif;
       display: flex;
       align-items: center;
       gap: 10px;
@@ -909,7 +905,7 @@
       padding-left: 28px;
       position: relative;
       font-size: 0.95rem;
-      color: #64748b;
+      color: #78716c;
       font-weight: 500;
     }
 
@@ -944,7 +940,7 @@
     .ui-icon {
       width: 65px;
       height: 65px;
-      background: rgba(13, 148, 136, 0.1);
+      background: rgba(22, 20, 18, 0.1);
       color: var(--primary);
       border-radius: 50%;
       display: flex;
@@ -963,13 +959,13 @@
 
     .ui-card h6 {
       font-weight: 800;
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: 'Inter', sans-serif;
       margin-bottom: 0.8rem;
     }
 
     .ui-card p {
       font-size: 0.9rem;
-      color: #64748b;
+      color: #78716c;
       margin: 0;
     }
 
@@ -1032,7 +1028,7 @@
 
     .faq-accordion .accordion-button {
       padding: 1.5rem 2.5rem;
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: 'Inter', sans-serif;
       font-weight: 700;
       color: var(--dark);
       background: white !important;
@@ -1052,7 +1048,7 @@
       font-weight: 900;
       width: 32px;
       height: 32px;
-      background: rgba(13, 148, 136, 0.08) !important;
+      background: rgba(22, 20, 18, 0.08) !important;
       color: var(--primary);
       border-radius: 50%;
       display: flex;
@@ -1071,7 +1067,7 @@
 
     .faq-accordion .accordion-body {
       padding: 0 2.5rem 1.8rem;
-      color: #64748b;
+      color: #78716c;
       font-size: 1rem;
       line-height: 1.7;
     }
@@ -1081,7 +1077,7 @@
       padding: 2.5rem;
       border-radius: 32px;
       text-align: center;
-      border: 1px dashed rgba(13, 148, 136, 0.3);
+      border: 1px dashed rgba(22, 20, 18, 0.3);
       margin-top: 4rem;
     }
 
@@ -1096,7 +1092,7 @@
       align-items: center;
       gap: 12px;
       padding: 10px 24px;
-      background: rgba(13, 148, 136, 0.1);
+      background: rgba(22, 20, 18, 0.1);
       border-radius: 100px;
       color: var(--primary);
       font-weight: 700;
@@ -1126,7 +1122,7 @@
       right: -20%;
       width: 200px;
       height: 200px;
-      background: radial-gradient(circle, rgba(13, 148, 136, 0.05) 0%, transparent 70%);
+      background: radial-gradient(circle, rgba(22, 20, 18, 0.05) 0%, transparent 70%);
       pointer-events: none;
     }
 
@@ -1218,7 +1214,7 @@
       position: absolute;
       width: 600px;
       height: 600px;
-      background: radial-gradient(circle, rgba(13, 148, 136, 0.05) 0%, transparent 70%);
+      background: radial-gradient(circle, rgba(22, 20, 18, 0.05) 0%, transparent 70%);
       top: -200px;
       left: -200px;
     }
@@ -1242,7 +1238,7 @@
 
     .testimonial-text {
       font-size: 1.35rem;
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-family: 'Inter', sans-serif;
       line-height: 1.6;
       font-weight: 500;
       margin-bottom: 2.5rem;
@@ -1281,6 +1277,8 @@
       border-radius: 10px;
     }
   </style>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/theme.css?v=1">
 </head>
 
 <body>
@@ -1289,10 +1287,10 @@
     :root {
         --nav-glass-bg: rgba(255, 255, 255, 0.88);
         --nav-glass-scrolled: rgba(255, 255, 255, 0.96);
-        --primary-gradient: linear-gradient(135deg, #4f46e5 0%, #4f46e5 100%);
-        --text-primary: #111827;
-        --text-secondary: #4b5563;
-        --text-muted: #6b7280;
+        --primary-gradient: linear-gradient(135deg, #c2410c 0%, #c2410c 100%);
+        --text-primary: #161412;
+        --text-secondary: #57534e;
+        --text-muted: #78716c;
     }
 
     .navbar-ultra {
@@ -1335,9 +1333,9 @@
     }
 
     .brand-title {
-        color: #0f172a;
+        color: #161412;
         font-weight: 800;
-        font-family: 'Outfit', sans-serif;
+        font-family: 'Inter', sans-serif;
         letter-spacing: -0.02em;
         font-size: clamp(1.25rem, 3.5vw, 1.45rem);
         line-height: 1;
@@ -1345,12 +1343,12 @@
     }
 
     .navbar-brand:hover .brand-title {
-        color: #4f46e5;
+        color: #c2410c;
     }
 
     /* Top-Level Nav Links */
     .navbar-ultra .nav-link {
-        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-family: 'Inter', sans-serif;
         color: var(--text-secondary) !important;
         font-weight: 600;
         font-size: 0.9rem;
@@ -1366,13 +1364,13 @@
     }
 
     .navbar-ultra .nav-link:hover {
-        color: #4f46e5 !important;
-        background: rgba(79, 70, 229, 0.06);
+        color: #c2410c !important;
+        background: rgba(194, 65, 12, 0.06);
     }
 
     .navbar-ultra .nav-link.active {
-        color: #4f46e5 !important;
-        background: rgba(79, 70, 229, 0.08);
+        color: #c2410c !important;
+        background: rgba(194, 65, 12, 0.08);
         font-weight: 700;
     }
 
@@ -1438,7 +1436,7 @@
     .dropdown-menu {
         border: 1px solid rgba(0, 0, 0, 0.06);
         border-radius: 18px;
-        box-shadow: 0 20px 40px -10px rgba(15, 23, 42, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.04);
+        box-shadow: 0 20px 40px -10px rgba(22, 20, 18, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.04);
         padding: 0.6rem;
         background: rgba(255, 255, 255, 0.95);
         backdrop-filter: blur(24px);
@@ -1449,7 +1447,7 @@
     .dropdown-item {
         border-radius: 12px;
         padding: 0.65rem 0.85rem;
-        color: #1f2937;
+        color: #161412;
         display: flex;
         align-items: center;
         gap: 12px;
@@ -1464,22 +1462,22 @@
 
     .dropdown-item:hover,
     .dropdown-item:focus {
-        background: rgba(79, 70, 229, 0.06);
-        color: #4f46e5;
+        background: rgba(194, 65, 12, 0.06);
+        color: #c2410c;
         transform: translateX(3px);
     }
 
     .dropdown-item.active {
-        background: rgba(79, 70, 229, 0.08);
-        color: #4f46e5;
+        background: rgba(194, 65, 12, 0.08);
+        color: #c2410c;
     }
 
     .dropdown-item .item-icon {
         width: 34px;
         height: 34px;
         border-radius: 9px;
-        background: #f1f5f9;
-        color: #475569;
+        background: #f3efe9;
+        color: #57534e;
         display: inline-flex;
         align-items: center;
         justify-content: center;
@@ -1491,7 +1489,7 @@
     .dropdown-item:hover .item-icon {
         background: var(--primary-gradient);
         color: #ffffff;
-        box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25);
+        box-shadow: 0 4px 10px rgba(194, 65, 12, 0.25);
     }
 
     .dropdown-item .item-info {
@@ -1526,14 +1524,14 @@
         gap: 6px;
         background: var(--primary-gradient);
         color: #ffffff !important;
-        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-family: 'Inter', sans-serif;
         font-weight: 700;
         font-size: 0.88rem;
         padding: 0.55rem 1.35rem;
         border-radius: 9999px;
         border: none;
         text-decoration: none !important;
-        box-shadow: 0 4px 14px rgba(79, 70, 229, 0.32);
+        box-shadow: 0 4px 14px rgba(194, 65, 12, 0.32);
         transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         white-space: nowrap;
         position: relative;
@@ -1553,7 +1551,7 @@
 
     .btn-navbar-cta:hover {
         transform: translateY(-1px);
-        box-shadow: 0 8px 22px rgba(79, 70, 229, 0.42);
+        box-shadow: 0 8px 22px rgba(194, 65, 12, 0.42);
         color: #ffffff !important;
     }
 
@@ -1577,7 +1575,7 @@
     /* Mobile Toggler */
     .menu-toggler {
         border: none;
-        background: rgba(79, 70, 229, 0.08);
+        background: rgba(194, 65, 12, 0.08);
         width: 40px;
         height: 40px;
         border-radius: 10px;
@@ -1595,14 +1593,14 @@
 
     .menu-toggler:focus {
         outline: none;
-        box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+        box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.2);
     }
 
     .menu-toggler span {
         display: block;
         width: 18px;
         height: 2px;
-        background: #4f46e5;
+        background: #c2410c;
         transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
         border-radius: 4px;
         transform-origin: center;
@@ -1685,15 +1683,15 @@
             font-size: 1rem !important;
             padding: 0.75rem 1rem !important;
             border-radius: 12px;
-            color: #1f2937 !important;
+            color: #161412 !important;
             font-weight: 600;
             background: transparent;
         }
 
         .navbar-ultra .nav-link:hover,
         .navbar-ultra .nav-link.active {
-            background: #eff6ff !important;
-            color: #4f46e5 !important;
+            background: #f6ede4 !important;
+            color: #c2410c !important;
         }
 
         .dropdown-menu {
@@ -1702,9 +1700,9 @@
             float: none;
             width: 100%;
             transform: none !important;
-            background: #f8fafc !important;
+            background: #faf8f5 !important;
             box-shadow: none;
-            border: 1px solid #e2e8f0;
+            border: 1px solid #e7e1d8;
             margin: 0.35rem 0 0.6rem 0 !important;
             padding: 0.5rem !important;
             border-radius: 14px;
@@ -2946,12 +2944,12 @@
         <div class="col-lg-6" data-aos="fade-left">
           <div class="cert-visual">
             <div class="rounded-3 text-center" role="img" aria-label="MakerWorks Junior Beginner Level Certificate"
-              style="aspect-ratio:1.414/1;padding:6%;background:#fff;border:10px double #0d9488;display:flex;flex-direction:column;justify-content:center;gap:.6rem;">
-              <div style="letter-spacing:.3em;font-size:.75rem;font-weight:700;color:#0d9488;">MAKERWORKS LAB</div>
-              <div style="font-family:Georgia,serif;font-size:clamp(1.3rem,3vw,2rem);color:#111827;">Certificate of Completion</div>
-              <div style="width:40%;height:2px;background:#4f46e5;margin:.2rem auto;"></div>
-              <div style="font-size:.9rem;color:#4b5563;">MakerWorks Junior &middot; Beginner Level</div>
-              <div style="font-size:.75rem;color:#6b7280;margin-top:.8rem;">Malad East, Mumbai</div>
+              style="aspect-ratio:1.414/1;padding:6%;background:#fff;border:10px double #161412;display:flex;flex-direction:column;justify-content:center;gap:.6rem;">
+              <div style="letter-spacing:.3em;font-size:.75rem;font-weight:700;color:#161412;">MAKERWORKS LAB</div>
+              <div style="font-family:Georgia,serif;font-size:clamp(1.3rem,3vw,2rem);color:#161412;">Certificate of Completion</div>
+              <div style="width:40%;height:2px;background:#c2410c;margin:.2rem auto;"></div>
+              <div style="font-size:.9rem;color:#57534e;">MakerWorks Junior &middot; Beginner Level</div>
+              <div style="font-size:.75rem;color:#78716c;margin-top:.8rem;">Malad East, Mumbai</div>
             </div>
             <div class="mt-4 text-center">
               <span class="fw-bold text-dark">MakerWorks Junior – Beginner Level Certificate</span>

@@ -1,0 +1,382 @@
+/*
+ * MakerWorks Lab — "Clean premium" theme
+ * Loaded last on every page, after each page's own <style>, so it sets the
+ * shared look: warm paper background, ink text, one orange accent, serif
+ * headlines, hairline borders and quiet shadows.
+ */
+
+:root:root {
+  --mw-paper: #faf8f5;
+  --mw-paper-2: #f3efe9;
+  --mw-surface: #ffffff;
+  --mw-ink: #161412;
+  --mw-ink-2: #2b2724;
+  --mw-text: #57534e;
+  --mw-muted: #78716c;
+  --mw-line: #e7e1d8;
+  --mw-line-strong: #d6cfc4;
+  --mw-accent: #c2410c;
+  --mw-accent-dark: #9a3412;
+  --mw-tint: #f6ede4;
+  --mw-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --mw-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mw-radius: 10px;
+  --mw-shadow: 0 1px 2px rgba(22, 20, 18, 0.04), 0 8px 24px rgba(22, 20, 18, 0.05);
+
+  /* Variables the pages already use */
+  --primary: var(--mw-accent);
+  --primary-dark: var(--mw-accent-dark);
+  --primary-rgb: 194, 65, 12;
+  --secondary: var(--mw-ink);
+  --accent: var(--mw-accent);
+  --accent-rgb: 194, 65, 12;
+  --dark: var(--mw-ink);
+  --light: var(--mw-surface);
+  --bg-offset: var(--mw-paper-2);
+  --ink: var(--mw-ink);
+  --muted: var(--mw-muted);
+  --line: var(--mw-line);
+  --text-primary: var(--mw-ink);
+  --text-secondary: var(--mw-text);
+  --text-muted: var(--mw-muted);
+  --primary-gradient: linear-gradient(0deg, var(--mw-accent), var(--mw-accent));
+  --primary-glow: rgba(194, 65, 12, 0.12);
+  --shadow-glow: var(--mw-shadow);
+  --shadow-ultra: var(--mw-shadow);
+  --card-shadow: var(--mw-shadow);
+  --nav-glass-bg: rgba(250, 248, 245, 0.9);
+  --nav-glass-scrolled: rgba(250, 248, 245, 0.97);
+  --font-heading: var(--mw-serif);
+  --font-body: var(--mw-sans);
+
+  /* Bootstrap */
+  --bs-primary: #c2410c;
+  --bs-primary-rgb: 194, 65, 12;
+  --bs-secondary-rgb: 87, 83, 78;
+  --bs-dark-rgb: 22, 20, 18;
+  --bs-light-rgb: 243, 239, 233;
+  --bs-body-bg: var(--mw-paper);
+  --bs-body-color: var(--mw-text);
+  --bs-body-font-family: var(--mw-sans);
+  --bs-emphasis-color: var(--mw-ink);
+  --bs-secondary-color: var(--mw-muted);
+  --bs-border-color: var(--mw-line);
+  --bs-link-color: var(--mw-accent);
+  --bs-link-color-rgb: 194, 65, 12;
+  --bs-link-hover-color: var(--mw-accent-dark);
+  --bs-link-hover-color-rgb: 154, 52, 18;
+  --bs-code-color: #9a3412;
+}
+
+/* ---------- Base ---------- */
+html body {
+  background-color: var(--mw-paper);
+  color: var(--mw-text);
+  font-family: var(--mw-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: var(--mw-accent); color: #fff; }
+
+a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+:focus-visible {
+  outline: 2px solid var(--mw-accent) !important;
+  outline-offset: 2px;
+}
+
+/* Sans for everything by default, serif for real headlines */
+body, body p, body li, body a, body span, body label, body input, body select,
+body textarea, body button, body .btn, body small, body td, body th {
+  font-family: var(--mw-sans);
+}
+
+body h1, body h2, body h3,
+body .display-1, body .display-2, body .display-3, body .display-4,
+body .display-5, body .display-6,
+body .section-title, body .hero-title, body [class*="hero-title"],
+body [class*="section-heading"], body .blog-title, body .post-title {
+  font-family: var(--mw-serif) !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.015em !important;
+  color: var(--mw-ink);
+  font-variation-settings: "opsz" 96;
+}
+
+body h1 { line-height: 1.05; }
+body h2, body h3 { line-height: 1.15; }
+
+body h4, body h5, body h6 {
+  font-family: var(--mw-sans) !important;
+  letter-spacing: -0.01em !important;
+  color: var(--mw-ink);
+}
+
+/* Headings that sit on photos or dark panels keep their light colour */
+body [class*="text-white"] h1, body [class*="text-white"] h2,
+body h1.text-white, body h2.text-white, body h3.text-white,
+body .text-light h1, body .text-light h2 { color: #fff; }
+
+/* Gradient text becomes a single italic accent word — the premium signature */
+body .text-gradient, body .gradient-text, body [class*="text-gradient"],
+body [class*="gradient-text"], body .highlight-text {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: currentColor !important;
+  color: var(--mw-accent) !important;
+  font-style: italic;
+}
+
+/* Small uppercase labels above headings */
+body .badge, body [class*="eyebrow"], body [class*="section-badge"],
+body [class*="hero-badge"], body [class*="section-label"] {
+  letter-spacing: 0.08em;
+}
+
+body .text-primary { color: var(--mw-accent) !important; }
+body .bg-primary { background-color: var(--mw-accent) !important; }
+body .text-dark { color: var(--mw-ink) !important; }
+body .bg-dark { background-color: var(--mw-ink) !important; }
+body .text-muted, body .text-secondary { color: var(--mw-muted) !important; }
+body .bg-light { background-color: var(--mw-paper-2) !important; }
+body .border, body .border-top, body .border-bottom { border-color: var(--mw-line) !important; }
+
+/* ---------- Buttons ---------- */
+body .btn {
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.01em;
+  box-shadow: none !important;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+body .btn-primary, body .btn-dark, body [class*="btn-gradient"], body .btn-enroll,
+body [class*="btn-premium"], body .btn-cta {
+  background: var(--mw-ink) !important;
+  border-color: var(--mw-ink) !important;
+  color: #fff !important;
+}
+body .btn-primary:hover, body .btn-dark:hover, body [class*="btn-gradient"]:hover,
+body .btn-enroll:hover, body [class*="btn-premium"]:hover, body .btn-cta:hover,
+body .btn-primary:focus-visible {
+  background: var(--mw-accent) !important;
+  border-color: var(--mw-accent) !important;
+  color: #fff !important;
+  transform: none;
+}
+
+body .btn-outline-primary, body .btn-outline-dark, body .btn-outline-secondary,
+body .btn-light, body .btn-white, body .btn-glass {
+  background: transparent !important;
+  border: 1px solid var(--mw-ink) !important;
+  color: var(--mw-ink) !important;
+}
+body .btn-outline-primary:hover, body .btn-outline-dark:hover,
+body .btn-outline-secondary:hover, body .btn-light:hover, body .btn-white:hover,
+body .btn-glass:hover {
+  background: var(--mw-ink) !important;
+  color: #fff !important;
+}
+
+/* Buttons sitting on photos / dark panels */
+body .bg-dark .btn-outline-light, body .btn-outline-light {
+  border-color: rgba(255, 255, 255, 0.7) !important;
+  color: #fff !important;
+  background: transparent !important;
+}
+
+/* ---------- Cards & surfaces ---------- */
+body [class$="-card"], body [class*="-card "],
+body .card {
+  border-radius: var(--mw-radius) !important;
+  box-shadow: none !important;
+  border: 1px solid var(--mw-line) !important;
+  background-color: var(--mw-surface);
+}
+body [class$="-card"]:hover, body [class*="-card "]:hover, body .card:hover {
+  box-shadow: var(--mw-shadow) !important;
+  border-color: var(--mw-line-strong) !important;
+}
+
+/* Tone down the big floating "glass" radiuses and glows */
+body .rounded-4, body .rounded-5 { border-radius: var(--mw-radius) !important; }
+body .shadow-lg, body .shadow { box-shadow: var(--mw-shadow) !important; }
+body .shadow-sm { box-shadow: 0 1px 2px rgba(22, 20, 18, 0.05) !important; }
+
+body img.rounded-4, body img.rounded-5, body img.rounded-3 { border-radius: 6px !important; }
+
+/* Icon chips inside cards: flat tint instead of gradients */
+body [class*="icon-box"], body [class*="icon-wrapper"], body [class*="feature-icon"],
+body [class*="ui-icon"], body [class*="card-icon"] {
+  background: var(--mw-tint) !important;
+  color: var(--mw-accent) !important;
+  box-shadow: none !important;
+}
+body [class*="icon-box"] i, body [class*="icon-wrapper"] i, body [class*="feature-icon"] i,
+body [class*="ui-icon"] i, body [class*="card-icon"] i {
+  color: var(--mw-accent) !important;
+  -webkit-text-fill-color: var(--mw-accent) !important;
+  background: none !important;
+}
+
+/* Section dividers: thin rules instead of colourful underlines */
+/* Labels above titles carry the accent; underline bars below titles go */
+body .section-title::after, body .section-title::before,
+body [class*="title-underline"], body .title-line, body .title-divider {
+  display: none !important;
+}
+
+/* Floating decorative blobs and glows are noise in this style */
+body [class*="blob"], body [class*="glow-orb"], body [class*="floating-shape"],
+body [class*="bg-shape"] { display: none !important; }
+
+/* ---------- Navbar ---------- */
+body .navbar, body nav.navbar, body #mainNavbar, body .glass-navbar {
+  background: var(--nav-glass-bg) !important;
+  -webkit-backdrop-filter: saturate(140%) blur(14px);
+  backdrop-filter: saturate(140%) blur(14px);
+  border-bottom: 1px solid var(--mw-line) !important;
+  box-shadow: none !important;
+}
+body .navbar-brand, body .navbar-brand .brand-title {
+  font-family: var(--mw-serif) !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.01em !important;
+  color: var(--mw-ink) !important;
+}
+body .navbar .nav-link {
+  color: var(--mw-ink) !important;
+  font-weight: 500 !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  position: relative;
+}
+body .navbar .nav-link:hover, body .navbar .nav-link.active, body .navbar .nav-link.show {
+  color: var(--mw-accent) !important;
+}
+@media (min-width: 1200px) {
+  body .navbar .nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: .75rem; right: .75rem; bottom: .2rem;
+    height: 2px;
+    background: var(--mw-accent);
+  }
+}
+body .navbar .dropdown-menu {
+  border: 1px solid var(--mw-line) !important;
+  border-radius: var(--mw-radius) !important;
+  box-shadow: var(--mw-shadow) !important;
+  background: var(--mw-surface) !important;
+}
+body .navbar .dropdown-item:hover, body .navbar .dropdown-item:focus {
+  background: var(--mw-paper-2) !important;
+  color: var(--mw-accent) !important;
+}
+body .navbar .btn, body .navbar [class*="btn-"] {
+  background: var(--mw-ink) !important;
+  border-color: var(--mw-ink) !important;
+  color: #fff !important;
+}
+body .navbar .btn:hover, body .navbar [class*="btn-"]:hover {
+  background: var(--mw-accent) !important;
+  border-color: var(--mw-accent) !important;
+}
+body .navbar-toggler {
+  border: 1px solid var(--mw-line-strong) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* ---------- Forms ---------- */
+body .form-control, body .form-select, body input[type="text"], body input[type="email"],
+body input[type="tel"], body input[type="search"], body textarea, body select {
+  border-radius: 8px !important;
+  border-color: var(--mw-line-strong) !important;
+  background-color: var(--mw-surface);
+}
+body .form-control:focus, body .form-select:focus, body input:focus, body textarea:focus {
+  border-color: var(--mw-ink) !important;
+  box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.15) !important;
+}
+
+/* ---------- Footer ---------- */
+body footer, body .footer, body #footer-placeholder > footer {
+  background: var(--mw-paper-2) !important;
+  border-top: 1px solid var(--mw-line) !important;
+}
+body footer h5, body footer h6, body footer .footer-title {
+  font-family: var(--mw-sans) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.1em !important;
+  font-size: .75rem !important;
+  color: var(--mw-ink) !important;
+}
+body footer a { color: var(--mw-text) !important; }
+body footer a:hover { color: var(--mw-accent) !important; }
+
+/* ---------- Accordions / FAQ ---------- */
+body .accordion-item {
+  border: 0 !important;
+  border-bottom: 1px solid var(--mw-line) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+body .accordion-button {
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--mw-ink) !important;
+  font-weight: 600;
+}
+body .accordion-button:not(.collapsed) { color: var(--mw-accent) !important; }
+
+/* ---------- Code blocks keep their dark editor look ---------- */
+body pre, body pre code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important; }
+
+/* ---------- Respect reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* ---------- Eyebrow labels above headings ---------- */
+body [class*="section-tag"], body [class*="section-badge"], body [class*="hero-badge"],
+body [class*="eyebrow"], body [class*="section-label"], body .tag-pill {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: var(--mw-accent) !important;
+  font-family: var(--mw-sans) !important;
+  font-size: .72rem !important;
+  font-weight: 600 !important;
+  letter-spacing: .16em !important;
+  text-transform: uppercase;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+body [class*="section-tag"]::before, body [class*="section-badge"]::before,
+body [class*="eyebrow"]::before {
+  content: "";
+  display: inline-block;
+  width: 24px; height: 1px;
+  background: currentColor;
+  vertical-align: middle;
+  margin-right: .6rem;
+}
+
+/* Any inline gradient-clipped text becomes solid: accent by default, ink for the logo */
+body [style*="background-clip: text"], body [style*="background-clip:text"] {
+  background: none !important;
+  -webkit-text-fill-color: currentColor !important;
+  color: var(--mw-accent) !important;
+}
+body .navbar-brand[style*="background-clip"] {
+  color: var(--mw-ink) !important;
+  font-family: var(--mw-serif) !important;
+  font-weight: 600 !important;
+}

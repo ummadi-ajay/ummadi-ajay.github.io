@@ -138,7 +138,7 @@ def get_category_badge(category):
     badges = {
         "products": {
             "icon": "bi-star",
-            "gradient": "linear-gradient(135deg, #4ecdc4, #44a08d)",
+            "gradient": "linear-gradient(135deg, #2b2724, #161412)",
             "label": "Product"
         },
         "events": {
@@ -148,7 +148,7 @@ def get_category_badge(category):
         },
         "people": {
             "icon": "bi-person-workspace",
-            "gradient": "linear-gradient(135deg, #667eea, #764ba2)",
+            "gradient": "linear-gradient(135deg, #c2410c, #9a3412)",
             "label": "People"
         }
     }
@@ -167,7 +167,7 @@ def generate_gallery_item_html(webp_filename, caption, category):
                     </div>
                 </div>
                 <div class="caption">
-                    <i class="bi bi-camera me-2" style="color: #667eea;"></i>{caption}
+                    <i class="bi bi-camera me-2" style="color: #c2410c;"></i>{caption}
                 </div>
             </div>
 '''

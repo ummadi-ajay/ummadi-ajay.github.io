@@ -44,16 +44,12 @@
 <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800&display=swap"
-    rel="stylesheet">
-
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-  <link rel="stylesheet" href="/styles.css">
-  <script src="/components.js?v=3" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=2">
+  <script src="/components.js?v=4" defer></script>
 
   <!-- Structured Data JSON-LD -->
   <script type="application/ld+json">
@@ -142,13 +138,13 @@
   <!-- Assuming a shared styles.css -->
   <style>
     :root {
-      --primary: #2563eb;
-      --primary-glow: rgba(37, 99, 235, 0.4);
-      --secondary: #60a5fa;
-      --dark: #0f172a;
-      --slate-900: #0f172a;
+      --primary: #c2410c;
+      --primary-glow: rgba(194, 65, 12, 0.4);
+      --secondary: #e8a27c;
+      --dark: #161412;
+      --slate-900: #161412;
       --light: #ffffff;
-      --bg-offset: #f8faff;
+      --bg-offset: #faf8f5;
       --glass: rgba(255, 255, 255, 0.6);
       --glass-border: rgba(255, 255, 255, 0.4);
       --radius-2xl: 40px;
@@ -165,7 +161,7 @@
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-family: 'Inter', sans-serif;
       background-color: var(--light);
       color: var(--dark);
       line-height: 1.6;
@@ -179,7 +175,7 @@
     h4,
     h5,
     h6 {
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: 'Inter', sans-serif;
       font-weight: 800;
       letter-spacing: -1px;
     }
@@ -187,7 +183,7 @@
     /* Navbar styling handled by components.js + navbar.html */
 
     .program-hero {
-      background: #0f172a;
+      background: #161412;
       position: relative;
       color: white;
       text-align: center;
@@ -204,9 +200,9 @@
       right: 0;
       bottom: 0;
       background:
-        radial-gradient(circle at 10% 20%, rgba(37, 99, 235, 0.2) 0%, transparent 40%),
-        radial-gradient(circle at 90% 80%, rgba(96, 165, 250, 0.15) 0%, transparent 40%),
-        radial-gradient(circle at 50% 50%, rgba(15, 23, 42, 1) 0%, transparent 100%);
+        radial-gradient(circle at 10% 20%, rgba(194, 65, 12, 0.2) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(232, 162, 124, 0.15) 0%, transparent 40%),
+        radial-gradient(circle at 50% 50%, rgba(22, 20, 18, 1) 0%, transparent 100%);
       z-index: 1;
     }
 
@@ -269,7 +265,7 @@
     .program-hero .btn:hover {
       transform: translateY(-10px) scale(1.05);
       background: var(--secondary);
-      box-shadow: 0 40px 80px rgba(37, 99, 235, 0.4);
+      box-shadow: 0 40px 80px rgba(194, 65, 12, 0.4);
     }
 
     /* Dashboard Overlap */
@@ -302,7 +298,7 @@
     }
 
     .program-info-item:hover {
-      background: rgba(13, 148, 136, 0.02);
+      background: rgba(22, 20, 18, 0.02);
     }
 
     .program-info-item:last-child {
@@ -312,7 +308,7 @@
     .program-info-item .icon {
       width: 75px;
       height: 75px;
-      background: rgba(79, 70, 229, 0.08);
+      background: rgba(194, 65, 12, 0.08);
       color: var(--primary);
       border-radius: 24px;
       display: flex;
@@ -321,7 +317,7 @@
       font-size: 2rem;
       margin: 0 auto 1.5rem;
       transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-      box-shadow: 0 10px 20px rgba(79, 70, 229, 0.05);
+      box-shadow: 0 10px 20px rgba(194, 65, 12, 0.05);
     }
 
     .program-info-item:hover .icon {
@@ -335,13 +331,13 @@
       font-size: 0.8rem;
       text-transform: uppercase;
       letter-spacing: 2px;
-      color: #94a3b8;
+      color: #a8a29e;
       font-weight: 800;
       margin-bottom: 0.6rem;
     }
 
     .program-info-item p {
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: 'Inter', sans-serif;
       font-weight: 800;
       color: var(--dark);
       margin: 0;
@@ -371,7 +367,7 @@
     .curriculum-item:hover,
     .eligibility-card:hover {
       transform: translateY(-15px) scale(1.03);
-      box-shadow: 0 50px 100px -20px rgba(37, 99, 235, 0.2);
+      box-shadow: 0 50px 100px -20px rgba(194, 65, 12, 0.2);
       border-color: var(--secondary);
       background: #fff;
     }
@@ -396,7 +392,7 @@
       justify-content: center;
       font-size: 1.8rem;
       margin-bottom: 1.5rem;
-      box-shadow: 0 10px 25px rgba(79, 70, 229, 0.2);
+      box-shadow: 0 10px 25px rgba(194, 65, 12, 0.2);
     }
 
     .skill-card h5 {
@@ -407,7 +403,7 @@
 
     .skill-card p {
       font-size: 0.98rem;
-      color: #64748b;
+      color: #78716c;
       margin-bottom: 1.5rem;
       flex-grow: 1;
     }
@@ -416,7 +412,7 @@
       padding: 0;
       list-style: none;
       margin-top: auto;
-      border-top: 1px solid #f1f5f9;
+      border-top: 1px solid #f3efe9;
       padding-top: 1.5rem;
     }
 
@@ -462,7 +458,7 @@
     }
 
     .track-programming {
-      --track-color: #4f46e5;
+      --track-color: #c2410c;
     }
 
     .track-electronics {
@@ -470,7 +466,7 @@
     }
 
     .track-ai {
-      --track-color: #8b5cf6;
+      --track-color: #c2410c;
     }
 
     .track-design {
@@ -504,7 +500,7 @@
       border: 1px solid rgba(0, 0, 0, 0.04);
       border-radius: 16px;
       overflow: hidden;
-      background: #fafafa;
+      background: #faf8f5;
       transition: all 0.3s ease;
       cursor: pointer;
     }
@@ -542,7 +538,7 @@
       font-family: "Font Awesome 6 Free";
       font-weight: 900;
       font-size: 0.8rem;
-      color: #cbd5e1;
+      color: #d6cfc4;
       margin-left: auto;
       transition: all 0.4s ease;
     }
@@ -578,7 +574,7 @@
 
     .curriculum-content ul li {
       font-size: 0.9rem;
-      color: #64748b;
+      color: #78716c;
       padding: 8px 0;
       border-bottom: 1px dashed rgba(0, 0, 0, 0.05);
       display: flex;
@@ -632,7 +628,7 @@
       padding-left: 28px;
       position: relative;
       font-size: 0.95rem;
-      color: #64748b;
+      color: #78716c;
     }
 
     .outcome-card ul li::before {
@@ -646,7 +642,7 @@
 
     /* Eligibility Section (Copied from Beginner for consistency) */
     .eligibility-section {
-      background: #f8fafc;
+      background: #faf8f5;
       padding: 100px 0;
     }
 
@@ -673,7 +669,7 @@
       flex-shrink: 0;
       width: 55px;
       height: 55px;
-      background: rgba(79, 70, 229, 0.1);
+      background: rgba(194, 65, 12, 0.1);
       color: var(--primary);
       border-radius: 18px;
       display: flex;
@@ -690,7 +686,7 @@
 
     .eligibility-text p {
       font-size: 0.95rem;
-      color: #64748b;
+      color: #78716c;
       margin: 0;
       line-height: 1.6;
     }
@@ -714,7 +710,7 @@
     .ui-icon {
       width: 65px;
       height: 65px;
-      background: rgba(79, 70, 229, 0.1);
+      background: rgba(194, 65, 12, 0.1);
       color: var(--primary);
       border-radius: 50%;
       display: flex;
@@ -733,7 +729,7 @@
 
     /* Certification Box */
     .cert-section {
-      background: linear-gradient(180deg, #fff 0%, #f0f7ff 100%);
+      background: linear-gradient(180deg, #fff 0%, #faf8f5 100%);
     }
 
     .cert-badge-wrapper {
@@ -741,7 +737,7 @@
       align-items: center;
       gap: 12px;
       padding: 10px 24px;
-      background: rgba(79, 70, 229, 0.1);
+      background: rgba(194, 65, 12, 0.1);
       border-radius: 100px;
       color: var(--primary);
       font-weight: 700;
@@ -798,13 +794,13 @@
 
     .faq-accordion .accordion-item:hover {
       box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
-      border-color: #0d9488 !important;
+      border-color: #161412 !important;
       transform: translateY(-2px);
     }
 
     .faq-accordion .accordion-button {
       padding: 1.5rem 2.5rem;
-      font-family: 'Bricolage Grotesque', sans-serif;
+      font-family: 'Inter', sans-serif;
       font-weight: 700;
       color: var(--dark);
       background: white !important;
@@ -814,7 +810,7 @@
     }
 
     .faq-accordion .accordion-button:not(.collapsed) {
-      color: #0d9488;
+      color: #161412;
     }
 
     .faq-accordion .accordion-button::after {
@@ -824,8 +820,8 @@
       font-weight: 900;
       width: 32px;
       height: 32px;
-      background: rgba(13, 148, 136, 0.08) !important;
-      color: #0d9488;
+      background: rgba(22, 20, 18, 0.08) !important;
+      color: #161412;
       border-radius: 50%;
       display: flex;
       align-items: center;
@@ -836,14 +832,14 @@
 
     .faq-accordion .accordion-button:not(.collapsed)::after {
       content: "\f068";
-      background: #0d9488 !important;
+      background: #161412 !important;
       color: white;
       transform: rotate(180deg);
     }
 
     .faq-accordion .accordion-body {
       padding: 0 2.5rem 1.8rem;
-      color: #64748b;
+      color: #78716c;
       font-size: 1rem;
       line-height: 1.7;
     }
@@ -854,8 +850,8 @@
     }
 
     .faq-section .section-badge {
-      background: rgba(13, 148, 136, 0.1);
-      color: #0d9488;
+      background: rgba(22, 20, 18, 0.1);
+      color: #161412;
     }
 
     .faq-contact-box {
@@ -863,13 +859,13 @@
       padding: 3rem;
       border-radius: 40px;
       text-align: center;
-      border: 1px dashed rgba(13, 148, 136, 0.3);
+      border: 1px dashed rgba(22, 20, 18, 0.3);
       margin-top: 4rem;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
     }
 
     .faq-contact-box .btn-chat {
-      background: #1d1d1f;
+      background: #161412;
       color: white;
       padding: 15px 35px;
       border-radius: 50px;
@@ -895,7 +891,7 @@
     .section-badge {
       display: inline-block;
       padding: 0.5rem 1.2rem;
-      background: rgba(79, 70, 229, 0.1);
+      background: rgba(194, 65, 12, 0.1);
       color: var(--primary);
       border-radius: 50px;
       font-weight: 700;
@@ -953,7 +949,7 @@
 
     /* Testimonials Dark Theme */
     .reviews-section {
-      background: #002d72;
+      background: #161412;
       padding: 100px 0;
       color: white;
     }
@@ -969,7 +965,7 @@
 
     .testimonial-quote-icon {
       font-size: 3rem;
-      color: #00d4ff;
+      color: #e8a27c;
       opacity: 0.5;
       margin-bottom: 1.5rem;
     }
@@ -977,7 +973,7 @@
     .reviewer-avatar {
       width: 60px;
       height: 60px;
-      background: #4f46e5;
+      background: #c2410c;
       color: white;
       border-radius: 50%;
       display: flex;
@@ -998,6 +994,8 @@
       }
     }
   </style>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/theme.css?v=1">
 </head>
 
 <body>
@@ -1006,10 +1004,10 @@
     :root {
         --nav-glass-bg: rgba(255, 255, 255, 0.88);
         --nav-glass-scrolled: rgba(255, 255, 255, 0.96);
-        --primary-gradient: linear-gradient(135deg, #4f46e5 0%, #4f46e5 100%);
-        --text-primary: #111827;
-        --text-secondary: #4b5563;
-        --text-muted: #6b7280;
+        --primary-gradient: linear-gradient(135deg, #c2410c 0%, #c2410c 100%);
+        --text-primary: #161412;
+        --text-secondary: #57534e;
+        --text-muted: #78716c;
     }
 
     .navbar-ultra {
@@ -1052,9 +1050,9 @@
     }
 
     .brand-title {
-        color: #0f172a;
+        color: #161412;
         font-weight: 800;
-        font-family: 'Outfit', sans-serif;
+        font-family: 'Inter', sans-serif;
         letter-spacing: -0.02em;
         font-size: clamp(1.25rem, 3.5vw, 1.45rem);
         line-height: 1;
@@ -1062,12 +1060,12 @@
     }
 
     .navbar-brand:hover .brand-title {
-        color: #4f46e5;
+        color: #c2410c;
     }
 
     /* Top-Level Nav Links */
     .navbar-ultra .nav-link {
-        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-family: 'Inter', sans-serif;
         color: var(--text-secondary) !important;
         font-weight: 600;
         font-size: 0.9rem;
@@ -1083,13 +1081,13 @@
     }
 
     .navbar-ultra .nav-link:hover {
-        color: #4f46e5 !important;
-        background: rgba(79, 70, 229, 0.06);
+        color: #c2410c !important;
+        background: rgba(194, 65, 12, 0.06);
     }
 
     .navbar-ultra .nav-link.active {
-        color: #4f46e5 !important;
-        background: rgba(79, 70, 229, 0.08);
+        color: #c2410c !important;
+        background: rgba(194, 65, 12, 0.08);
         font-weight: 700;
     }
 
@@ -1155,7 +1153,7 @@
     .dropdown-menu {
         border: 1px solid rgba(0, 0, 0, 0.06);
         border-radius: 18px;
-        box-shadow: 0 20px 40px -10px rgba(15, 23, 42, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.04);
+        box-shadow: 0 20px 40px -10px rgba(22, 20, 18, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.04);
         padding: 0.6rem;
         background: rgba(255, 255, 255, 0.95);
         backdrop-filter: blur(24px);
@@ -1166,7 +1164,7 @@
     .dropdown-item {
         border-radius: 12px;
         padding: 0.65rem 0.85rem;
-        color: #1f2937;
+        color: #161412;
         display: flex;
         align-items: center;
         gap: 12px;
@@ -1181,22 +1179,22 @@
 
     .dropdown-item:hover,
     .dropdown-item:focus {
-        background: rgba(79, 70, 229, 0.06);
-        color: #4f46e5;
+        background: rgba(194, 65, 12, 0.06);
+        color: #c2410c;
         transform: translateX(3px);
     }
 
     .dropdown-item.active {
-        background: rgba(79, 70, 229, 0.08);
-        color: #4f46e5;
+        background: rgba(194, 65, 12, 0.08);
+        color: #c2410c;
     }
 
     .dropdown-item .item-icon {
         width: 34px;
         height: 34px;
         border-radius: 9px;
-        background: #f1f5f9;
-        color: #475569;
+        background: #f3efe9;
+        color: #57534e;
         display: inline-flex;
         align-items: center;
         justify-content: center;
@@ -1208,7 +1206,7 @@
     .dropdown-item:hover .item-icon {
         background: var(--primary-gradient);
         color: #ffffff;
-        box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25);
+        box-shadow: 0 4px 10px rgba(194, 65, 12, 0.25);
     }
 
     .dropdown-item .item-info {
@@ -1243,14 +1241,14 @@
         gap: 6px;
         background: var(--primary-gradient);
         color: #ffffff !important;
-        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-family: 'Inter', sans-serif;
         font-weight: 700;
         font-size: 0.88rem;
         padding: 0.55rem 1.35rem;
         border-radius: 9999px;
         border: none;
         text-decoration: none !important;
-        box-shadow: 0 4px 14px rgba(79, 70, 229, 0.32);
+        box-shadow: 0 4px 14px rgba(194, 65, 12, 0.32);
         transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         white-space: nowrap;
         position: relative;
@@ -1270,7 +1268,7 @@
 
     .btn-navbar-cta:hover {
         transform: translateY(-1px);
-        box-shadow: 0 8px 22px rgba(79, 70, 229, 0.42);
+        box-shadow: 0 8px 22px rgba(194, 65, 12, 0.42);
         color: #ffffff !important;
     }
 
@@ -1294,7 +1292,7 @@
     /* Mobile Toggler */
     .menu-toggler {
         border: none;
-        background: rgba(79, 70, 229, 0.08);
+        background: rgba(194, 65, 12, 0.08);
         width: 40px;
         height: 40px;
         border-radius: 10px;
@@ -1312,14 +1310,14 @@
 
     .menu-toggler:focus {
         outline: none;
-        box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+        box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.2);
     }
 
     .menu-toggler span {
         display: block;
         width: 18px;
         height: 2px;
-        background: #4f46e5;
+        background: #c2410c;
         transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
         border-radius: 4px;
         transform-origin: center;
@@ -1402,15 +1400,15 @@
             font-size: 1rem !important;
             padding: 0.75rem 1rem !important;
             border-radius: 12px;
-            color: #1f2937 !important;
+            color: #161412 !important;
             font-weight: 600;
             background: transparent;
         }
 
         .navbar-ultra .nav-link:hover,
         .navbar-ultra .nav-link.active {
-            background: #eff6ff !important;
-            color: #4f46e5 !important;
+            background: #f6ede4 !important;
+            color: #c2410c !important;
         }
 
         .dropdown-menu {
@@ -1419,9 +1417,9 @@
             float: none;
             width: 100%;
             transform: none !important;
-            background: #f8fafc !important;
+            background: #faf8f5 !important;
             box-shadow: none;
-            border: 1px solid #e2e8f0;
+            border: 1px solid #e7e1d8;
             margin: 0.35rem 0 0.6rem 0 !important;
             padding: 0.5rem !important;
             border-radius: 14px;
@@ -2592,12 +2590,12 @@
         <div class="col-lg-6" data-aos="fade-left">
           <div class="cert-visual">
             <div class="rounded-3 shadow-lg text-center" role="img" aria-label="MakerWorks Junior Intermediate Level Certificate"
-              style="aspect-ratio:1.414/1;padding:6%;background:#fff;border:10px double #0d9488;display:flex;flex-direction:column;justify-content:center;gap:.6rem;">
-              <div style="letter-spacing:.3em;font-size:.75rem;font-weight:700;color:#0d9488;">MAKERWORKS LAB</div>
-              <div style="font-family:Georgia,serif;font-size:clamp(1.3rem,3vw,2rem);color:#111827;">Certificate of Completion</div>
-              <div style="width:40%;height:2px;background:#4f46e5;margin:.2rem auto;"></div>
-              <div style="font-size:.9rem;color:#4b5563;">MakerWorks Junior &middot; Intermediate Level</div>
-              <div style="font-size:.75rem;color:#6b7280;margin-top:.8rem;">Malad East, Mumbai</div>
+              style="aspect-ratio:1.414/1;padding:6%;background:#fff;border:10px double #161412;display:flex;flex-direction:column;justify-content:center;gap:.6rem;">
+              <div style="letter-spacing:.3em;font-size:.75rem;font-weight:700;color:#161412;">MAKERWORKS LAB</div>
+              <div style="font-family:Georgia,serif;font-size:clamp(1.3rem,3vw,2rem);color:#161412;">Certificate of Completion</div>
+              <div style="width:40%;height:2px;background:#c2410c;margin:.2rem auto;"></div>
+              <div style="font-size:.9rem;color:#57534e;">MakerWorks Junior &middot; Intermediate Level</div>
+              <div style="font-size:.75rem;color:#78716c;margin-top:.8rem;">Malad East, Mumbai</div>
             </div>
             <div class="mt-4 text-center">
               <span class="fw-bold text-dark">MakerWorks Junior – Intermediate Level Certificate</span>
