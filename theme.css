@@ -270,15 +270,13 @@ body .navbar .nav-link {
 body .navbar .nav-link:hover, body .navbar .nav-link.active, body .navbar .nav-link.show {
   color: var(--mw-accent-text) !important;
 }
-@media (min-width: 1200px) {
-  body .navbar .nav-link.active::after {
-    content: "";
-    position: absolute;
-    left: .75rem; right: .75rem; bottom: .2rem;
-    height: 3px;
-    background: var(--mw-fill);
-  }
+/* No underlines in the navbar: the current page is shown by colour only */
+body .navbar .nav-link, body .navbar .nav-link:hover, body .navbar .nav-link:focus,
+body .navbar .dropdown-item, body .navbar-brand {
+  text-decoration: none !important;
 }
+body .navbar .nav-link:not(.dropdown-toggle)::after, body .navbar .nav-link::before { display: none !important; }
+body .navbar .nav-link.active { font-weight: 600 !important; }
 body .navbar .dropdown-menu {
   border: 1px solid var(--mw-line) !important;
   border-radius: var(--mw-radius) !important;
