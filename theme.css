@@ -615,8 +615,24 @@ body .program-hero { padding: 180px 20px 110px; }
 body .program-hero .hero-content { max-width: 1000px; margin-left: auto; margin-right: auto; }
 body .program-info-section { margin-top: 0 !important; padding-top: 3rem; }
 body .hero-proof { margin-top: 0 !important; padding-top: 2.5rem; }
+@media (max-width: 991.98px) {
+  body section.program-hero { padding: 150px 20px 90px !important; }
+}
 @media (max-width: 767.98px) {
-  body .program-hero { padding: 120px 16px 72px; border-radius: 0 0 48px 48px; }
+  /* styles.css squashes every section to 40px padding on phones with
+     !important, which put banner headings under the 68px menu bar. */
+  body section.program-hero { padding: 120px 16px 72px !important; border-radius: 0 0 48px 48px; }
   body .program-info-section { padding-top: 2rem; }
   body .hero-proof { padding-top: 1.5rem; }
+}
+
+/* Access Program: styles.css sets `.col-lg-4 > div { position: static }`
+   under 992px, so the "Most Popular" badge lost its card and jumped to the
+   top of the page, under the menu bar. Keep the card as its anchor. */
+body .col-lg-4 > .tier-card { position: relative !important; }
+
+/* Competition banners sit 76px up under the menu bar; the styles.css phone
+   rule (up to 768px) cut their top padding to 40px. */
+@media (max-width: 991.98px) {
+  body section.coolest-hero { padding-top: 168px !important; padding-bottom: 56px !important; }
 }
