@@ -113,7 +113,9 @@ def convert_to_webp(image_data, output_path):
     img = ImageOps.exif_transpose(img)
     if img.mode in ("RGBA", "P"):
         img = img.convert("RGB")
-    img.save(output_path, "WEBP", quality=85)
+    # Phone photos are 12+ MP; 1600px on the long side is plenty for the web
+    img.thumbnail((1600, 1600), Image.LANCZOS)
+    img.save(output_path, "WEBP", quality=80, method=6)
 
 
 def generate_caption(filename):
@@ -158,7 +160,7 @@ def generate_gallery_item_html(webp_filename, caption, category):
     return f'''            <!-- Gallery Item: {caption} -->
             <div class="gallery-item" data-category="{category}" data-aos="zoom-in">
                 <div style="position: relative; overflow: hidden; height: 280px;">
-                    <img src="galleryphotos/{webp_filename}" alt="{caption}">
+                    <img src="galleryphotos/{webp_filename}" alt="{caption}" loading="lazy" decoding="async">
                     <div class="category-badge"
                         style="position: absolute; top: 15px; right: 15px; {badge['gradient']}; color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase;">
                         <i class="bi {badge['icon']} me-1"></i>{badge['label']}

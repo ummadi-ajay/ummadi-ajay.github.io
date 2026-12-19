@@ -26,7 +26,7 @@ MakerWorks facilitates student participation in:
 - **World Robot Olympiad (WRO):** Creative robotics and problem-solving.
 - **VEX Robotics:** Design, build, and drive in global STEM challenges.
 - **Coolest Projects:** Showcasing student innovations and digital creativity.
-- **Mekathalon:** Premier showcase for mechanical engineering and sustainable robotics.
+- **Mekathlon:** Premier showcase for mechanical engineering and sustainable robotics.
 
 ## Learning Philosophy
 MakerWorks follows a "Learn by Doing" approach. We provide a collaborative environment where students move from being consumers of technology to creators, building real-world engineering solutions.
