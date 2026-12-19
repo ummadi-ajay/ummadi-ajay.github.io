@@ -5,7 +5,8 @@ Run from the repo root after editing components/navbar.html:
     python3 _internal/scripts/inline-navbar.py
 Inlining makes the navbar part of the first HTML response instead of a second
 request after page load. Pages without the markers still fall back to the
-fetch in components.js.
+fetch in components.js. The navbar's styles live in /navbar.css (linked in
+each page's <head>), not in components/navbar.html.
 """
 import os, re, sys
 root = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))

@@ -1,0 +1,327 @@
+/* Shared styles for the hiring pages */
+:root {
+      --career-ink: #0b1f3a;
+      --career-muted: #5f6b7a;
+      --career-line: #d5dce8;
+      --career-soft: #f7f9fc;
+      --career-blue: #e65100;
+      --career-orange: #0b1f3a;
+      --career-green: #0b1f3a;
+      --career-purple: #e65100;
+    }
+
+    body {
+      background: #ffffff;
+      color: var(--career-ink);
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    .career-page {
+      padding-top: 6rem;
+    }
+
+    .career-hero {
+      background: linear-gradient(135deg, #f7f9fc 0%, #fff7ed 100%);
+      border-bottom: 1px solid var(--career-line);
+      padding: clamp(4rem, 9vw, 7rem) 0 4rem;
+    }
+
+    .career-kicker {
+      color: var(--career-blue);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .career-title {
+      font-size: clamp(2.4rem, 6vw, 5.3rem);
+      font-weight: 900;
+      letter-spacing: -0.05em;
+      line-height: 0.96;
+      margin: 0.85rem 0 1.1rem;
+    }
+
+    .career-copy {
+      color: var(--career-muted);
+      font-size: 1.08rem;
+      line-height: 1.75;
+      max-width: 820px;
+    }
+
+    .career-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 1.7rem;
+    }
+
+    .career-btn {
+      align-items: center;
+      border-radius: 999px;
+      display: inline-flex;
+      font-weight: 800;
+      gap: 0.5rem;
+      justify-content: center;
+      min-height: 3rem;
+      padding: 0.82rem 1.1rem;
+      text-decoration: none;
+    }
+
+    .career-btn.primary {
+      background: var(--career-blue);
+      color: #fff;
+    }
+
+    .career-btn.secondary {
+      background: #fff;
+      border: 1px solid var(--career-line);
+      color: var(--career-ink);
+    }
+
+    .stats-grid {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      margin-top: 2.5rem;
+    }
+
+    .stat-box,
+    .detail-box,
+    .content-box,
+    .role-card {
+      background: #fff;
+      border: 1px solid var(--career-line);
+      border-radius: 18px;
+      box-shadow: 0 14px 35px rgba(11, 31, 58, 0.05);
+    }
+
+    .stat-box {
+      padding: 1.1rem;
+    }
+
+    .stat-box strong {
+      color: var(--career-blue);
+      display: block;
+      font-size: 1.8rem;
+      line-height: 1;
+    }
+
+    .stat-box span {
+      color: var(--career-muted);
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-top: 0.45rem;
+    }
+
+    .section-pad {
+      padding: 4.5rem 0;
+    }
+
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 3.1rem);
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 1.05;
+      margin-bottom: 0.9rem;
+    }
+
+    .section-copy {
+      color: var(--career-muted);
+      line-height: 1.75;
+      max-width: 780px;
+    }
+
+    .roles-grid {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin-top: 2rem;
+    }
+
+    .role-card {
+      color: inherit;
+      display: grid;
+      gap: 1rem;
+      padding: 1.35rem;
+      text-decoration: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    .role-card:hover,
+    .role-card:focus-visible {
+      border-color: rgba(230, 81, 0, 0.42);
+      box-shadow: 0 22px 50px rgba(11, 31, 58, 0.1);
+      color: inherit;
+      transform: translateY(-2px);
+    }
+
+    .role-top {
+      align-items: start;
+      display: flex;
+      gap: 1rem;
+    }
+
+    .role-icon {
+      align-items: center;
+      border-radius: 15px;
+      color: #fff;
+      display: inline-flex;
+      flex: 0 0 auto;
+      font-size: 1.25rem;
+      height: 3rem;
+      justify-content: center;
+      width: 3rem;
+    }
+
+    .accent-ai { background: linear-gradient(135deg, var(--career-blue), var(--career-purple)); }
+    .accent-robotics { background: linear-gradient(135deg, var(--career-orange), #f59e0b); }
+    .accent-pcb { background: linear-gradient(135deg, var(--career-green), #84cc16); }
+    .accent-media { background: linear-gradient(135deg, #16325c, var(--career-blue)); }
+    .accent-design { background: linear-gradient(135deg, #e65100, var(--career-orange)); }
+    .accent-teaching { background: linear-gradient(135deg, #e65100, #e65100); }
+    .accent-growth { background: linear-gradient(135deg, #10b981, #16325c); }
+
+    .role-card h2,
+    .role-card h3 {
+      font-size: 1.35rem;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      margin: 0 0 0.25rem;
+    }
+
+    .role-card p {
+      color: var(--career-muted);
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .pill {
+      background: var(--career-soft);
+      border: 1px solid var(--career-line);
+      border-radius: 999px;
+      color: #243650;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 0.45rem 0.7rem;
+    }
+
+    .mini-list {
+      color: #2b3a52;
+      display: grid;
+      gap: 0.45rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .mini-list li {
+      display: flex;
+      gap: 0.45rem;
+      line-height: 1.5;
+    }
+
+    .mini-list i {
+      color: var(--career-blue);
+      margin-top: 0.2rem;
+    }
+
+    .role-cta-text {
+      color: var(--career-blue);
+      font-weight: 900;
+    }
+
+    .detail-layout {
+      display: grid;
+      gap: 1.2rem;
+      grid-template-columns: 0.82fr 1.18fr;
+    }
+
+    .detail-box {
+      padding: 1.2rem;
+    }
+
+    .detail-list {
+      display: grid;
+      gap: 0.7rem;
+      margin: 0;
+    }
+
+    .detail-list div {
+      border-bottom: 1px solid var(--career-line);
+      padding-bottom: 0.7rem;
+    }
+
+    .detail-list div:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .detail-list dt {
+      color: #8492a8;
+      font-size: 0.72rem;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .detail-list dd {
+      color: #0b1f3a;
+      font-weight: 800;
+      margin: 0.2rem 0 0;
+    }
+
+    .content-box {
+      padding: 1.4rem;
+    }
+
+    .content-box + .content-box {
+      margin-top: 1rem;
+    }
+
+    .content-box h2 {
+      font-size: 1.25rem;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      margin-bottom: 0.75rem;
+    }
+
+    .content-box ul {
+      color: #2b3a52;
+      line-height: 1.68;
+      margin: 0;
+      padding-left: 1.15rem;
+    }
+
+    .content-box li + li {
+      margin-top: 0.35rem;
+    }
+
+    .note-box {
+      background: #fff1e6;
+      border: 1px solid #ffd9bf;
+      border-radius: 16px;
+      color: #0b1f3a;
+      font-weight: 700;
+      line-height: 1.65;
+      padding: 1rem;
+    }
+
+    @media (max-width: 991px) {
+      .stats-grid,
+      .roles-grid,
+      .detail-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .career-page {
+        padding-top: 5.2rem;
+      }
+    }

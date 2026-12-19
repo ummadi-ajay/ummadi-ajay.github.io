@@ -534,3 +534,65 @@ body .program-tone .program-popular {
   body .program-tone .program-card-meta.program-card-meta--single-row { min-height: 68px; align-content: flex-start; }
   body .program-tone .program-card-copy { min-height: 4.6em; }
 }
+
+/* ---------- Per-page colour (program and competition pages) ----------
+ * <body class="tone-page tone-X"> swaps the accent for that page only.
+ * The orange "Join & Enroll" button in the menu stays brand orange.
+ * --mw-accent-text is the small-text shade (4.5:1+ on white).
+ */
+body.tone-mint     { --tone: #059669; --mw-accent: #059669; --mw-accent-text: #047857; --mw-accent-dark: #064e3b; --mw-tint: #d1fae5; --tone-soft: #a7f3d0; --tone-wash: #f0fdf7; --tone-rgb: 5, 150, 105; }
+body.tone-sky      { --tone: #2563eb; --mw-accent: #2563eb; --mw-accent-text: #1d4ed8; --mw-accent-dark: #1e3a8a; --mw-tint: #dbeafe; --tone-soft: #bfdbfe; --tone-wash: #f2f7ff; --tone-rgb: 37, 99, 235; }
+body.tone-rose     { --tone: #e11d48; --mw-accent: #e11d48; --mw-accent-text: #be123c; --mw-accent-dark: #881337; --mw-tint: #ffe4e6; --tone-soft: #fecdd3; --tone-wash: #fff5f6; --tone-rgb: 225, 29, 72; }
+body.tone-lavender { --tone: #7c3aed; --mw-accent: #7c3aed; --mw-accent-text: #6d28d9; --mw-accent-dark: #4c1d95; --mw-tint: #ede9fe; --tone-soft: #ddd6fe; --tone-wash: #f8f6ff; --tone-rgb: 124, 58, 237; }
+body.tone-red      { --tone: #dc2626; --mw-accent: #dc2626; --mw-accent-text: #b91c1c; --mw-accent-dark: #7f1d1d; --mw-tint: #fee2e2; --tone-soft: #fecaca; --tone-wash: #fff6f6; --tone-rgb: 220, 38, 38; }
+body.tone-amber    { --tone: #d97706; --mw-accent: #d97706; --mw-accent-text: #b45309; --mw-accent-dark: #78350f; --mw-tint: #fef3c7; --tone-soft: #fde68a; --tone-wash: #fffbeb; --tone-rgb: 217, 119, 6; }
+body.tone-teal     { --tone: #0d9488; --mw-accent: #0d9488; --mw-accent-text: #0f766e; --mw-accent-dark: #134e4a; --mw-tint: #ccfbf1; --tone-soft: #99f6e4; --tone-wash: #f0fdfa; --tone-rgb: 13, 148, 136; }
+
+body.tone-page {
+  --primary: var(--mw-accent);
+  --accent: var(--mw-accent);
+  --primary-rgb: var(--tone-rgb);
+  --accent-rgb: var(--tone-rgb);
+  --bs-primary: var(--mw-accent);
+  --bs-primary-rgb: var(--tone-rgb);
+  --bs-link-color: var(--mw-accent-text);
+  --bs-link-color-rgb: var(--tone-rgb);
+  --primary-gradient: linear-gradient(0deg, var(--mw-accent), var(--mw-accent));
+}
+
+/* Light tinted section bands in the page's colour */
+body.tone-page .bg-light, body.tone-page section.bg-light { background-color: var(--tone-wash) !important; }
+
+/* Main page buttons take the page colour; menu Enrol button stays orange */
+body.tone-page main .btn-primary, body.tone-page section .btn-primary,
+body.tone-page section [class*="btn-gradient"], body.tone-page section .btn-cta {
+  background: var(--mw-accent-text) !important;
+  border-color: var(--mw-accent-text) !important;
+  color: #fff !important;
+}
+body.tone-page section .btn-primary:hover, body.tone-page section [class*="btn-gradient"]:hover,
+body.tone-page section .btn-cta:hover {
+  background: var(--mw-accent-dark) !important;
+  border-color: var(--mw-accent-dark) !important;
+}
+
+/* Cards get a thin top band in the page colour */
+body.tone-page section [class$="-card"], body.tone-page section [class*="-card "] {
+  border-top: 3px solid var(--tone-soft) !important;
+}
+body.tone-page section [class$="-card"]:hover, body.tone-page section [class*="-card "]:hover {
+  border-top-color: var(--tone) !important;
+}
+
+/* ---------- Homepage: shorter on phones ----------
+ * Long sections show a few items on small screens, with a "see all" link;
+ * desktop shows everything.
+ */
+@media (max-width: 767.98px) {
+  body #gallery .row.g-3 > :nth-child(n+5) { display: none !important; }
+  body #student-showcase .row.g-4 > :nth-child(n+4) { display: none !important; }
+  body #programs .program-feature-list li:nth-child(n+5) { display: none !important; }
+  body #programs .program-overview-card { min-height: 0 !important; height: auto !important; }
+  body #programs .program-feature-list { min-height: 0 !important; height: auto !important; flex-grow: 0 !important; }
+  body #physical-ai-featured .physical-ai-video-stack > .video-card-wrapper:nth-child(n+2) { display: none !important; }
+}
