@@ -695,6 +695,8 @@ def run():
     try:
         response_text = generate_blog_content(model, topic, get_existing_titles())
         content, meta = parse_response(response_text)
+        if meta["title"] == "Untitled Post":
+            raise ValueError("Gemini response had no title metadata; not publishing an untitled post")
         print(f"      Title: {meta['title']}")
         print(f"      Words: ~{len(content.split())}")
     except Exception as e:
