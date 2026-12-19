@@ -197,7 +197,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="styles.css?v=3">
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/theme.css?v=2">
+    <link rel="stylesheet" href="/theme.css?v=6">
 </head>
 
 <body>
@@ -1231,7 +1231,7 @@
             Curriculum
           </span>
           <h2 class="display-4 fw-bold mb-3" style="font-family: 'Inter', sans-serif; color: #0b1f3a;">
-            Programs for the Next Gen
+            Programs for the <span class="tri-tone">Next Gen</span>
           </h2>
           <p class="text-muted fs-5 mx-auto" style="max-width: 700px;">
             Choose your path to innovation with our carefully designed three-tier program structure.
@@ -1241,23 +1241,21 @@
         <div class="row g-4 align-items-stretch justify-content-center">
           <!-- Beginner Card (Blue Style) -->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="program-overview-card h-100 p-4 rounded-5 d-flex flex-column position-relative"
-              onclick="window.location.href='/programs/beginner/';"
-              style="cursor: pointer; background: linear-gradient(135deg, rgba(230, 81, 0, 0.03) 0%, #ffffff 50%); border: 2px solid #fff1e6; box-shadow: 0 4px 20px rgba(0,0,0,0.02);">
+            <div class="program-overview-card h-100 p-4 rounded-5 d-flex flex-column position-relative program-tone program-tone--beginner"
+              onclick="window.location.href='/programs/beginner/';" style="cursor: pointer;">
 
               <div class="program-card-top mb-4 d-flex justify-content-between align-items-start">
-                <div class="p-3 rounded-4 d-flex align-items-center justify-content-center"
-                  style="background: #fff; width: 64px; height: 64px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border: 1px solid #eef2f8;">
-                  <i class="bi bi-lightbulb-fill fs-3 text-primary"></i>
+                <div class="program-icon-tile">
+                  <i class="bi bi-lightbulb-fill fs-3"></i>
                 </div>
               </div>
 
+              <span class="program-level">Level 1</span>
               <h3 class="program-card-title fw-bold h2 text-dark">Beginner Level</h3>
               <p class="program-card-copy text-muted small mb-3">A creative 1-year program for robotics,
                 coding, electronics, 3D design, and playful AI exploration.</p>
 
-              <div class="program-card-meta program-card-meta--single-row"
-                style="--meta-bg: #f7f9fc; --meta-color: #b33f00; --meta-icon: #e65100;">
+              <div class="program-card-meta program-card-meta--single-row">
                 <span><i class="bi bi-person-check"></i> Ages 8 - 10</span>
                 <span><i class="bi bi-lightning-charge"></i> No prior</span>
                 <span><i class="bi bi-diagram-3"></i> 1:1</span>
@@ -1273,44 +1271,42 @@
 
               <ul class="program-feature-list list-unstyled mb-4 d-flex flex-column gap-2 flex-grow-1">
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Micro:bit coding and electronics</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Ground robots and autonomous robots</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Wireless controlled robots</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">3D design with TinkerCAD</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Fabrication tools: cutting and drilling</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Soldering basics</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Capstone project build</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">VEX, Mekathlon and Coolest Projects participation</span>
                 </li>
               </ul>
 
               <div class="mt-auto">
                 <a href="/programs/beginner/"
-                  class="btn w-100 rounded-pill fw-bold py-3 icon-link justify-content-center"
-                  style="background: #fff1e6; color: #e65100; border: none; transition: all 0.2s;"
-                  onmouseover="this.style.background='#ffd9bf'" onmouseout="this.style.background='#fff1e6'">
+                  class="btn w-100 rounded-pill fw-bold py-3 icon-link justify-content-center program-cta">
                   View Details <i class="bi bi-arrow-right"></i>
                 </a>
               </div>
@@ -1319,27 +1315,22 @@
 
           <!-- Intermediate Card (Purple Style) -->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="program-overview-card h-100 p-4 rounded-5 d-flex flex-column position-relative"
-              onclick="window.location.href='/programs/intermediate/';"
-              style="cursor: pointer; background: linear-gradient(135deg, rgba(230, 81, 0, 0.03) 0%, #ffffff 50%); border: 2px solid #fff1e6; box-shadow: 0 4px 20px rgba(0,0,0,0.02);">
+            <div class="program-overview-card h-100 p-4 rounded-5 d-flex flex-column position-relative program-tone program-tone--intermediate"
+              onclick="window.location.href='/programs/intermediate/';" style="cursor: pointer;">
 
               <div class="program-card-top mb-4 d-flex justify-content-between align-items-start">
-                <div class="p-3 rounded-4 d-flex align-items-center justify-content-center"
-                  style="background: #fff; width: 64px; height: 64px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border: 1px solid #eef2f8;">
-                  <i class="bi bi-gear-wide-connected fs-3" style="color: #b33f00;"></i>
+                <div class="program-icon-tile">
+                  <i class="bi bi-gear-wide-connected fs-3"></i>
                 </div>
-                <span class="badge rounded-pill px-3 py-2 fw-bold"
-                  style="background: #fff1e6; color: #b33f00; font-size: 0.75rem;">
-                  POPULAR
-                </span>
+                <span class="badge rounded-pill px-3 py-2 fw-bold program-popular">Most popular</span>
               </div>
 
+              <span class="program-level">Level 2</span>
               <h3 class="program-card-title fw-bold h2 text-dark">Intermediate Level</h3>
               <p class="program-card-copy text-muted small mb-3">A foundational 2-year technical program across
                 Arduino, electronics, Python, MicroPython, Raspberry Pi, AI, and CAD.</p>
 
-              <div class="program-card-meta program-card-meta--single-row"
-                style="--meta-bg: #f7f9fc; --meta-color: #b33f00; --meta-icon: #b33f00;">
+              <div class="program-card-meta program-card-meta--single-row">
                 <span><i class="bi bi-person-check"></i> Ages 11 - 14</span>
                 <span><i class="bi bi-diagram-3"></i> 1:1</span>
                 <span><i class="bi bi-cpu"></i> Engineering track</span>
@@ -1355,44 +1346,42 @@
 
               <ul class="program-feature-list list-unstyled mb-4 d-flex flex-column gap-2 flex-grow-1">
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Arduino and Python certification pathways</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Arduino and Arduino (C++) programming</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Raspberry Pi based robotics</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Teachable Machine AI</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">TinkerCAD to Fusion or AutoCAD</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">IoT and embedded projects</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">VEX, WRO, FTC and Coolest Projects</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">ISEF and IRIS project preparation</span>
                 </li>
               </ul>
 
               <div class="mt-auto">
                 <a href="/programs/intermediate/"
-                  class="btn w-100 rounded-pill fw-bold py-3 icon-link justify-content-center"
-                  style="background: #fff1e6; color: #b33f00; border: none; transition: all 0.2s;"
-                  onmouseover="this.style.background='#ffd9bf'" onmouseout="this.style.background='#fff1e6'">
+                  class="btn w-100 rounded-pill fw-bold py-3 icon-link justify-content-center program-cta">
                   View Details <i class="bi bi-arrow-right"></i>
                 </a>
               </div>
@@ -1401,23 +1390,21 @@
 
           <!-- Portfolio Program Card (Orange/Red Style) -->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="program-overview-card h-100 p-4 rounded-5 d-flex flex-column position-relative"
-              onclick="window.location.href='/programs/portfolio/';"
-              style="cursor: pointer; background: linear-gradient(135deg, rgba(230, 81, 0, 0.03) 0%, #ffffff 50%); border: 2px solid #fff1e6; box-shadow: 0 4px 20px rgba(0,0,0,0.02);">
+            <div class="program-overview-card h-100 p-4 rounded-5 d-flex flex-column position-relative program-tone program-tone--portfolio"
+              onclick="window.location.href='/programs/portfolio/';" style="cursor: pointer;">
 
               <div class="program-card-top mb-4 d-flex justify-content-between align-items-start">
-                <div class="p-3 rounded-4 d-flex align-items-center justify-content-center"
-                  style="background: #fff; width: 64px; height: 64px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border: 1px solid #eef2f8;">
-                  <i class="bi bi-rocket-takeoff-fill fs-3" style="color: #e65100;"></i>
+                <div class="program-icon-tile">
+                  <i class="bi bi-rocket-takeoff-fill fs-3"></i>
                 </div>
               </div>
 
+              <span class="program-level">Level 3</span>
               <h3 class="program-card-title fw-bold h2 text-dark">Portfolio Program</h3>
               <p class="program-card-copy text-muted small mb-3">A serious engineering track that turns
                 robotics, AI, CAD, electronics, and competition work into visible proof.</p>
 
-              <div class="program-card-meta program-card-meta--single-row"
-                style="--meta-bg: #fff1f2; --meta-color: #9f1239; --meta-icon: #e65100;">
+              <div class="program-card-meta program-card-meta--single-row">
                 <span><i class="bi bi-person-check"></i> Grade 8+</span>
                 <span><i class="bi bi-diagram-3"></i> 1:1 roadmap</span>
                 <span><i class="bi bi-folder-check"></i> Ivy League portfolio proof</span>
@@ -1433,40 +1420,38 @@
 
               <ul class="program-feature-list list-unstyled mb-4 d-flex flex-column gap-2 flex-grow-1">
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Project portfolio pages</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Demo-ready prototypes</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Build logs and technical writing</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Competition and hackathon prep</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Capstone direction and polish</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">Presentation-ready demos</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0 program-tick"></i>
                   <span class="text-secondary small fw-medium">WRO, IRIS, FTC and more olympiads</span>
                 </li>
               </ul>
 
               <div class="mt-auto">
                 <a href="/programs/portfolio/"
-                  class="btn w-100 rounded-pill fw-bold py-3 icon-link justify-content-center"
-                  style="background: #fff1e6; color: #e65100; border: none; transition: all 0.2s;"
-                  onmouseover="this.style.background='#fecdd3'" onmouseout="this.style.background='#fff1e6'">
+                  class="btn w-100 rounded-pill fw-bold py-3 icon-link justify-content-center program-cta">
                   View Details <i class="bi bi-arrow-right"></i>
                 </a>
               </div>
