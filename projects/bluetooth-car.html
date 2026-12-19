@@ -43,7 +43,10 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-    <link rel="stylesheet" href="/styles.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Bricolage+Grotesque:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
 
     <!-- Scripts -->
     <script src="/components.js?v=3" defer></script>
@@ -77,7 +80,7 @@
         }
 
         .project-header {
-            background: linear-gradient(135deg, #0d6efd 0%, #6f42c1 100%);
+            background: linear-gradient(135deg, #4f46e5 0%, #6f42c1 100%);
             padding: 120px 0 60px;
             margin-bottom: 60px;
             color: white;
@@ -92,7 +95,7 @@
     :root {
         --nav-glass-bg: rgba(255, 255, 255, 0.88);
         --nav-glass-scrolled: rgba(255, 255, 255, 0.96);
-        --primary-gradient: linear-gradient(135deg, #0d6efd 0%, #4f46e5 100%);
+        --primary-gradient: linear-gradient(135deg, #4f46e5 0%, #4f46e5 100%);
         --text-primary: #111827;
         --text-secondary: #4b5563;
         --text-muted: #6b7280;
@@ -148,7 +151,7 @@
     }
 
     .navbar-brand:hover .brand-title {
-        color: #0d6efd;
+        color: #4f46e5;
     }
 
     /* Top-Level Nav Links */
@@ -169,13 +172,13 @@
     }
 
     .navbar-ultra .nav-link:hover {
-        color: #0d6efd !important;
-        background: rgba(13, 110, 253, 0.06);
+        color: #4f46e5 !important;
+        background: rgba(79, 70, 229, 0.06);
     }
 
     .navbar-ultra .nav-link.active {
-        color: #0d6efd !important;
-        background: rgba(13, 110, 253, 0.08);
+        color: #4f46e5 !important;
+        background: rgba(79, 70, 229, 0.08);
         font-weight: 700;
     }
 
@@ -267,14 +270,14 @@
 
     .dropdown-item:hover,
     .dropdown-item:focus {
-        background: rgba(13, 110, 253, 0.06);
-        color: #0d6efd;
+        background: rgba(79, 70, 229, 0.06);
+        color: #4f46e5;
         transform: translateX(3px);
     }
 
     .dropdown-item.active {
-        background: rgba(13, 110, 253, 0.08);
-        color: #0d6efd;
+        background: rgba(79, 70, 229, 0.08);
+        color: #4f46e5;
     }
 
     .dropdown-item .item-icon {
@@ -294,7 +297,7 @@
     .dropdown-item:hover .item-icon {
         background: var(--primary-gradient);
         color: #ffffff;
-        box-shadow: 0 4px 10px rgba(13, 110, 253, 0.25);
+        box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25);
     }
 
     .dropdown-item .item-info {
@@ -336,7 +339,7 @@
         border-radius: 9999px;
         border: none;
         text-decoration: none !important;
-        box-shadow: 0 4px 14px rgba(13, 110, 253, 0.32);
+        box-shadow: 0 4px 14px rgba(79, 70, 229, 0.32);
         transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         white-space: nowrap;
         position: relative;
@@ -356,7 +359,7 @@
 
     .btn-navbar-cta:hover {
         transform: translateY(-1px);
-        box-shadow: 0 8px 22px rgba(13, 110, 253, 0.42);
+        box-shadow: 0 8px 22px rgba(79, 70, 229, 0.42);
         color: #ffffff !important;
     }
 
@@ -380,7 +383,7 @@
     /* Mobile Toggler */
     .menu-toggler {
         border: none;
-        background: rgba(13, 110, 253, 0.08);
+        background: rgba(79, 70, 229, 0.08);
         width: 40px;
         height: 40px;
         border-radius: 10px;
@@ -398,14 +401,14 @@
 
     .menu-toggler:focus {
         outline: none;
-        box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.2);
+        box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
     }
 
     .menu-toggler span {
         display: block;
         width: 18px;
         height: 2px;
-        background: #0d6efd;
+        background: #4f46e5;
         transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
         border-radius: 4px;
         transform-origin: center;
@@ -496,7 +499,7 @@
         .navbar-ultra .nav-link:hover,
         .navbar-ultra .nav-link.active {
             background: #eff6ff !important;
-            color: #0d6efd !important;
+            color: #4f46e5 !important;
         }
 
         .dropdown-menu {

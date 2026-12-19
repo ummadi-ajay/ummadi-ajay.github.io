@@ -629,8 +629,8 @@ function sharedStyles() {
       --career-muted: #5f6b7a;
       --career-line: #e5e7eb;
       --career-soft: #f8fafc;
-      --career-blue: #0d6efd;
-      --career-orange: #ff6600;
+      --career-blue: #4f46e5;
+      --career-orange: #0d9488;
       --career-green: #0f766e;
       --career-purple: #6f42c1;
     }
@@ -776,7 +776,7 @@ function sharedStyles() {
 
     .role-card:hover,
     .role-card:focus-visible {
-      border-color: rgba(13, 110, 253, 0.42);
+      border-color: rgba(79, 70, 229, 0.42);
       box-shadow: 0 22px 50px rgba(15, 23, 42, 0.1);
       color: inherit;
       transform: translateY(-2px);

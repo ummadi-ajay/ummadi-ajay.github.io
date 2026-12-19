@@ -55,8 +55,8 @@
 
     <style>
         :root {
-            --primary: #0d6efd;
-            --primary-dark: #0a58ca;
+            --primary: #4f46e5;
+            --primary-dark: #4338ca;
             --secondary: #6610f2;
             --dark: #0f172a;
             --glass-bg: rgba(255, 255, 255, 0.7);
@@ -78,7 +78,7 @@
             width: 600px;
             height: 600px;
             border-radius: 50%;
-            background: radial-gradient(circle, rgba(13, 110, 253, 0.05) 0%, rgba(13, 110, 253, 0) 70%);
+            background: radial-gradient(circle, rgba(79, 70, 229, 0.05) 0%, rgba(79, 70, 229, 0) 70%);
             filter: blur(80px);
             z-index: -1;
             pointer-events: none;
@@ -104,15 +104,15 @@
             content: '';
             position: absolute;
             inset: 0;
-            background: radial-gradient(ellipse at 50% 0%, rgba(13, 110, 253, 0.06) 0%, transparent 70%);
+            background: radial-gradient(ellipse at 50% 0%, rgba(79, 70, 229, 0.06) 0%, transparent 70%);
             pointer-events: none;
         }
         .badge-pill {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: rgba(13, 110, 253, 0.08);
-            border: 1px solid rgba(13, 110, 253, 0.2);
+            background: rgba(79, 70, 229, 0.08);
+            border: 1px solid rgba(79, 70, 229, 0.2);
             color: var(--primary);
             padding: 8px 20px;
             border-radius: 100px;
@@ -132,7 +132,7 @@
             margin-bottom: 16px;
         }
         .hero-title .gradient-text {
-            background: linear-gradient(135deg, #0d6efd, #6f42c1);
+            background: linear-gradient(135deg, #4f46e5, #6f42c1);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -162,13 +162,13 @@
             position: absolute;
             top: 0; left: 0;
             width: 4px; height: 100%;
-            background: linear-gradient(180deg, #0d6efd, #6f42c1);
+            background: linear-gradient(180deg, #4f46e5, #6f42c1);
             border-radius: 4px 0 0 4px;
         }
         .policy-card:hover {
             transform: translateY(-4px);
-            box-shadow: 0 20px 50px rgba(13, 110, 253, 0.08);
-            border-color: rgba(13, 110, 253, 0.15);
+            box-shadow: 0 20px 50px rgba(79, 70, 229, 0.08);
+            border-color: rgba(79, 70, 229, 0.15);
         }
         .policy-card-icon {
             display: inline-flex;
@@ -177,14 +177,14 @@
             width: 48px;
             height: 48px;
             border-radius: 14px;
-            background: linear-gradient(135deg, rgba(13, 110, 253, 0.1), rgba(111, 66, 193, 0.1));
+            background: linear-gradient(135deg, rgba(79, 70, 229, 0.1), rgba(111, 66, 193, 0.1));
             color: var(--primary);
             font-size: 1.3rem;
             margin-bottom: 16px;
             transition: all 0.3s ease;
         }
         .policy-card:hover .policy-card-icon {
-            background: linear-gradient(135deg, #0d6efd, #6f42c1);
+            background: linear-gradient(135deg, #4f46e5, #6f42c1);
             color: #fff;
             transform: scale(1.1) rotate(5deg);
         }
@@ -236,7 +236,7 @@
 
         /* Contact CTA */
         .cta-card {
-            background: linear-gradient(135deg, #0d6efd 0%, #6f42c1 100%);
+            background: linear-gradient(135deg, #4f46e5 0%, #6f42c1 100%);
             border-radius: 24px;
             padding: 48px 40px;
             text-align: center;
@@ -265,7 +265,7 @@
             align-items: center;
             gap: 8px;
             background: #ffffff;
-            color: #0d6efd;
+            color: #4f46e5;
             padding: 14px 32px;
             border-radius: 100px;
             font-weight: 800;
@@ -277,7 +277,7 @@
         .cta-btn:hover {
             transform: translateY(-3px);
             box-shadow: 0 14px 30px rgba(0,0,0,0.2);
-            color: #0d6efd;
+            color: #4f46e5;
         }
 
         @media (max-width: 767px) {
@@ -296,7 +296,7 @@
     :root {
         --nav-glass-bg: rgba(255, 255, 255, 0.88);
         --nav-glass-scrolled: rgba(255, 255, 255, 0.96);
-        --primary-gradient: linear-gradient(135deg, #0d6efd 0%, #4f46e5 100%);
+        --primary-gradient: linear-gradient(135deg, #4f46e5 0%, #4f46e5 100%);
         --text-primary: #111827;
         --text-secondary: #4b5563;
         --text-muted: #6b7280;
@@ -352,7 +352,7 @@
     }
 
     .navbar-brand:hover .brand-title {
-        color: #0d6efd;
+        color: #4f46e5;
     }
 
     /* Top-Level Nav Links */
@@ -373,13 +373,13 @@
     }
 
     .navbar-ultra .nav-link:hover {
-        color: #0d6efd !important;
-        background: rgba(13, 110, 253, 0.06);
+        color: #4f46e5 !important;
+        background: rgba(79, 70, 229, 0.06);
     }
 
     .navbar-ultra .nav-link.active {
-        color: #0d6efd !important;
-        background: rgba(13, 110, 253, 0.08);
+        color: #4f46e5 !important;
+        background: rgba(79, 70, 229, 0.08);
         font-weight: 700;
     }
 
@@ -471,14 +471,14 @@
 
     .dropdown-item:hover,
     .dropdown-item:focus {
-        background: rgba(13, 110, 253, 0.06);
-        color: #0d6efd;
+        background: rgba(79, 70, 229, 0.06);
+        color: #4f46e5;
         transform: translateX(3px);
     }
 
     .dropdown-item.active {
-        background: rgba(13, 110, 253, 0.08);
-        color: #0d6efd;
+        background: rgba(79, 70, 229, 0.08);
+        color: #4f46e5;
     }
 
     .dropdown-item .item-icon {
@@ -498,7 +498,7 @@
     .dropdown-item:hover .item-icon {
         background: var(--primary-gradient);
         color: #ffffff;
-        box-shadow: 0 4px 10px rgba(13, 110, 253, 0.25);
+        box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25);
     }
 
     .dropdown-item .item-info {
@@ -540,7 +540,7 @@
         border-radius: 9999px;
         border: none;
         text-decoration: none !important;
-        box-shadow: 0 4px 14px rgba(13, 110, 253, 0.32);
+        box-shadow: 0 4px 14px rgba(79, 70, 229, 0.32);
         transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         white-space: nowrap;
         position: relative;
@@ -560,7 +560,7 @@
 
     .btn-navbar-cta:hover {
         transform: translateY(-1px);
-        box-shadow: 0 8px 22px rgba(13, 110, 253, 0.42);
+        box-shadow: 0 8px 22px rgba(79, 70, 229, 0.42);
         color: #ffffff !important;
     }
 
@@ -584,7 +584,7 @@
     /* Mobile Toggler */
     .menu-toggler {
         border: none;
-        background: rgba(13, 110, 253, 0.08);
+        background: rgba(79, 70, 229, 0.08);
         width: 40px;
         height: 40px;
         border-radius: 10px;
@@ -602,14 +602,14 @@
 
     .menu-toggler:focus {
         outline: none;
-        box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.2);
+        box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
     }
 
     .menu-toggler span {
         display: block;
         width: 18px;
         height: 2px;
-        background: #0d6efd;
+        background: #4f46e5;
         transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
         border-radius: 4px;
         transform-origin: center;
@@ -700,7 +700,7 @@
         .navbar-ultra .nav-link:hover,
         .navbar-ultra .nav-link.active {
             background: #eff6ff !important;
-            color: #0d6efd !important;
+            color: #4f46e5 !important;
         }
 
         .dropdown-menu {

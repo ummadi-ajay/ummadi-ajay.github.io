@@ -47,6 +47,9 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Bricolage+Grotesque:wght@700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
   <script src="/components.js?v=3" defer></script>
 
@@ -133,8 +136,8 @@
   </script>
   <style>
     :root {
-      --primary: #0d6efd;
-      --secondary: #ff6600;
+      --primary: #4f46e5;
+      --secondary: #0d9488;
       --dark: #1d1d1f;
       --light: #ffffff;
       --bg-offset: #fbfbfd;
@@ -250,7 +253,7 @@
 
     .btn-outline-primary:hover {
       transform: translateY(-2px);
-      box-shadow: 0 10px 20px rgba(13, 110, 253, 0.2);
+      box-shadow: 0 10px 20px rgba(79, 70, 229, 0.2);
     }
 
     /* ============================================
@@ -408,7 +411,7 @@
     :root {
         --nav-glass-bg: rgba(255, 255, 255, 0.88);
         --nav-glass-scrolled: rgba(255, 255, 255, 0.96);
-        --primary-gradient: linear-gradient(135deg, #0d6efd 0%, #4f46e5 100%);
+        --primary-gradient: linear-gradient(135deg, #4f46e5 0%, #4f46e5 100%);
         --text-primary: #111827;
         --text-secondary: #4b5563;
         --text-muted: #6b7280;
@@ -464,7 +467,7 @@
     }
 
     .navbar-brand:hover .brand-title {
-        color: #0d6efd;
+        color: #4f46e5;
     }
 
     /* Top-Level Nav Links */
@@ -485,13 +488,13 @@
     }
 
     .navbar-ultra .nav-link:hover {
-        color: #0d6efd !important;
-        background: rgba(13, 110, 253, 0.06);
+        color: #4f46e5 !important;
+        background: rgba(79, 70, 229, 0.06);
     }
 
     .navbar-ultra .nav-link.active {
-        color: #0d6efd !important;
-        background: rgba(13, 110, 253, 0.08);
+        color: #4f46e5 !important;
+        background: rgba(79, 70, 229, 0.08);
         font-weight: 700;
     }
 
@@ -583,14 +586,14 @@
 
     .dropdown-item:hover,
     .dropdown-item:focus {
-        background: rgba(13, 110, 253, 0.06);
-        color: #0d6efd;
+        background: rgba(79, 70, 229, 0.06);
+        color: #4f46e5;
         transform: translateX(3px);
     }
 
     .dropdown-item.active {
-        background: rgba(13, 110, 253, 0.08);
-        color: #0d6efd;
+        background: rgba(79, 70, 229, 0.08);
+        color: #4f46e5;
     }
 
     .dropdown-item .item-icon {
@@ -610,7 +613,7 @@
     .dropdown-item:hover .item-icon {
         background: var(--primary-gradient);
         color: #ffffff;
-        box-shadow: 0 4px 10px rgba(13, 110, 253, 0.25);
+        box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25);
     }
 
     .dropdown-item .item-info {
@@ -652,7 +655,7 @@
         border-radius: 9999px;
         border: none;
         text-decoration: none !important;
-        box-shadow: 0 4px 14px rgba(13, 110, 253, 0.32);
+        box-shadow: 0 4px 14px rgba(79, 70, 229, 0.32);
         transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         white-space: nowrap;
         position: relative;
@@ -672,7 +675,7 @@
 
     .btn-navbar-cta:hover {
         transform: translateY(-1px);
-        box-shadow: 0 8px 22px rgba(13, 110, 253, 0.42);
+        box-shadow: 0 8px 22px rgba(79, 70, 229, 0.42);
         color: #ffffff !important;
     }
 
@@ -696,7 +699,7 @@
     /* Mobile Toggler */
     .menu-toggler {
         border: none;
-        background: rgba(13, 110, 253, 0.08);
+        background: rgba(79, 70, 229, 0.08);
         width: 40px;
         height: 40px;
         border-radius: 10px;
@@ -714,14 +717,14 @@
 
     .menu-toggler:focus {
         outline: none;
-        box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.2);
+        box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
     }
 
     .menu-toggler span {
         display: block;
         width: 18px;
         height: 2px;
-        background: #0d6efd;
+        background: #4f46e5;
         transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
         border-radius: 4px;
         transform-origin: center;
@@ -812,7 +815,7 @@
         .navbar-ultra .nav-link:hover,
         .navbar-ultra .nav-link.active {
             background: #eff6ff !important;
-            color: #0d6efd !important;
+            color: #4f46e5 !important;
         }
 
         .dropdown-menu {
@@ -1055,7 +1058,7 @@
 
   <!-- Modern Hero Section -->
   <section class="project-hero"
-    style="position: relative; min-height: 70vh; display: flex; align-items: center; justify-content: center; overflow: hidden; background: linear-gradient(135deg, #0d6efd 0%, #6f42c1 50%, #ff6600 100%);">
+    style="position: relative; min-height: 70vh; display: flex; align-items: center; justify-content: center; overflow: hidden; background: linear-gradient(135deg, #4f46e5 0%, #6f42c1 50%, #0d9488 100%);">
     <!-- Animated Background Elements -->
     <div
       style="position: absolute; top: -50px; left: -50px; width: 300px; height: 300px; background: rgba(255,255,255,0.1); border-radius: 50%; animation: floatBubble 8s ease-in-out infinite;">
@@ -1089,7 +1092,7 @@
       </p>
       <div class="d-flex flex-wrap justify-content-center gap-3">
         <a href="#projects-grid" class="btn"
-          style="background: white; color: #0d6efd; padding: 14px 32px; border-radius: 100px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+          style="background: white; color: #4f46e5; padding: 14px 32px; border-radius: 100px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
           <i class="bi bi-grid-3x3-gap-fill"></i> Browse Projects
         </a>
         <a href="tel:+919137114223" class="btn"
@@ -1137,7 +1140,7 @@
   <section id="projects-grid" class="container py-5">
     <div class="text-center mb-5">
       <span
-        style="display: inline-block; background: linear-gradient(135deg, rgba(13, 110, 253, 0.1), rgba(255, 102, 0, 0.1)); padding: 8px 20px; border-radius: 100px; font-size: 0.8rem; font-weight: 700; color: #0d6efd; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 16px;">
+        style="display: inline-block; background: linear-gradient(135deg, rgba(79, 70, 229, 0.1), rgba(13, 148, 136, 0.1)); padding: 8px 20px; border-radius: 100px; font-size: 0.8rem; font-weight: 700; color: #4f46e5; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 16px;">
         Get Making
       </span>
       <h2
@@ -1163,7 +1166,7 @@
             </div>
             <!-- Badge -->
             <span
-              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
               <i class="bi bi-cpu me-1"></i>Arduino
             </span>
             <!-- Difficulty -->
@@ -1181,15 +1184,15 @@
             <!-- Tech Stack -->
             <div class="d-flex flex-wrap gap-2 mb-4">
               <span
-                style="background: rgba(13, 110, 253, 0.1); color: #0d6efd; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Arduino
+                style="background: rgba(79, 70, 229, 0.1); color: #4f46e5; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Arduino
                 Uno</span>
               <span
                 style="background: rgba(111, 66, 193, 0.1); color: #6f42c1; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">HC-SR04</span>
               <span
-                style="background: rgba(255, 102, 0, 0.1); color: #ff6600; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Motors</span>
+                style="background: rgba(13, 148, 136, 0.1); color: #0d9488; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Motors</span>
             </div>
             <a href="obstacle-avoiding-robot.html" class="w-100 btn"
-              style="background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
+              style="background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
               <i class="bi bi-arrow-right-circle"></i> View Details
             </a>
           </div>
@@ -1208,11 +1211,11 @@
               style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 50%);">
             </div>
             <span
-              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
               <i class="bi bi-cpu me-1"></i>Arduino
             </span>
             <span
-              style="position: absolute; bottom: 16px; left: 16px; background: rgba(255,255,255,0.95); color: #ff6600; padding: 4px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 600;">
+              style="position: absolute; bottom: 16px; left: 16px; background: rgba(255,255,255,0.95); color: #0d9488; padding: 4px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 600;">
               <i class="bi bi-star-half me-1"></i>Intermediate
             </span>
           </div>
@@ -1223,7 +1226,7 @@
               using a mobile phone via Bluetooth and Arduino relay system.</p>
             <div class="d-flex flex-wrap gap-2 mb-4">
               <span
-                style="background: rgba(13, 110, 253, 0.1); color: #0d6efd; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">HC-05
+                style="background: rgba(79, 70, 229, 0.1); color: #4f46e5; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">HC-05
                 BT</span>
               <span
                 style="background: rgba(111, 66, 193, 0.1); color: #6f42c1; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Relay</span>
@@ -1231,7 +1234,7 @@
                 style="background: rgba(40, 167, 69, 0.1); color: #28a745; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Android</span>
             </div>
             <a href="home-automation-system.html" class="w-100 btn"
-              style="background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
+              style="background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
               <i class="bi bi-arrow-right-circle"></i> View Details
             </a>
           </div>
@@ -1250,7 +1253,7 @@
               style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 50%);">
             </div>
             <span
-              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
               <i class="bi bi-cpu me-1"></i>Arduino
             </span>
             <span
@@ -1265,14 +1268,14 @@
               temperature, humidity, and pressure data with sensor feedback.</p>
             <div class="d-flex flex-wrap gap-2 mb-4">
               <span
-                style="background: rgba(13, 110, 253, 0.1); color: #0d6efd; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">DHT11</span>
+                style="background: rgba(79, 70, 229, 0.1); color: #4f46e5; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">DHT11</span>
               <span
                 style="background: rgba(111, 66, 193, 0.1); color: #6f42c1; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">BMP180</span>
               <span
-                style="background: rgba(255, 102, 0, 0.1); color: #ff6600; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">LCD</span>
+                style="background: rgba(13, 148, 136, 0.1); color: #0d9488; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">LCD</span>
             </div>
             <a href="arduino-weather-station.html" class="w-100 btn"
-              style="background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
+              style="background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
               <i class="bi bi-arrow-right-circle"></i> View Details
             </a>
           </div>
@@ -1291,7 +1294,7 @@
               style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 50%);">
             </div>
             <span
-              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
               <i class="bi bi-cpu me-1"></i>Arduino
             </span>
             <span
@@ -1305,14 +1308,14 @@
               lid when someone approaches—perfect for hygiene.</p>
             <div class="d-flex flex-wrap gap-2 mb-4">
               <span
-                style="background: rgba(13, 110, 253, 0.1); color: #0d6efd; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">HC-SR04</span>
+                style="background: rgba(79, 70, 229, 0.1); color: #4f46e5; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">HC-SR04</span>
               <span
                 style="background: rgba(111, 66, 193, 0.1); color: #6f42c1; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Servo</span>
               <span
                 style="background: rgba(40, 167, 69, 0.1); color: #28a745; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">IoT</span>
             </div>
             <a href="smart-dustbin.html" class="w-100 btn"
-              style="background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
+              style="background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
               <i class="bi bi-arrow-right-circle"></i> View Details
             </a>
           </div>
@@ -1331,7 +1334,7 @@
               style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 50%);">
             </div>
             <span
-              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
               <i class="bi bi-cpu me-1"></i>Robotics
             </span>
             <span
@@ -1347,15 +1350,15 @@
               follows a black line on a white surface using IR sensors.</p>
             <div class="d-flex flex-wrap gap-2 mb-4">
               <span
-                style="background: rgba(13, 110, 253, 0.1); color: #0d6efd; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">IR
+                style="background: rgba(79, 70, 229, 0.1); color: #4f46e5; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">IR
                 Sensor</span>
               <span
                 style="background: rgba(111, 66, 193, 0.1); color: #6f42c1; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">L298N</span>
               <span
-                style="background: rgba(255, 102, 0, 0.1); color: #ff6600; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Motors</span>
+                style="background: rgba(13, 148, 136, 0.1); color: #0d9488; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Motors</span>
             </div>
             <a href="line-follower-robot.html" class="w-100 btn"
-              style="background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
+              style="background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
               <i class="bi bi-arrow-right-circle"></i> View Details
             </a>
           </div>
@@ -1374,11 +1377,11 @@
               style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 50%);">
             </div>
             <span
-              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
               <i class="bi bi-shield-lock me-1"></i>Security
             </span>
             <span
-              style="position: absolute; bottom: 16px; left: 16px; background: rgba(255,255,255,0.95); color: #ff6600; padding: 4px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 600;">
+              style="position: absolute; bottom: 16px; left: 16px; background: rgba(255,255,255,0.95); color: #0d9488; padding: 4px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 600;">
               <i class="bi bi-star-half me-1"></i>Intermediate
             </span>
           </div>
@@ -1388,14 +1391,14 @@
               system that unlocks a servo latch using a key card.</p>
             <div class="d-flex flex-wrap gap-2 mb-4">
               <span
-                style="background: rgba(13, 110, 253, 0.1); color: #0d6efd; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">RC522</span>
+                style="background: rgba(79, 70, 229, 0.1); color: #4f46e5; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">RC522</span>
               <span
                 style="background: rgba(111, 66, 193, 0.1); color: #6f42c1; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Servo</span>
               <span
                 style="background: rgba(40, 167, 69, 0.1); color: #28a745; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Arduino</span>
             </div>
             <a href="rfid-door-lock.html" class="w-100 btn"
-              style="background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
+              style="background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
               <i class="bi bi-arrow-right-circle"></i> View Details
             </a>
           </div>
@@ -1415,11 +1418,11 @@
               style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 50%);">
             </div>
             <span
-              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
               <i class="bi bi-phone me-1"></i>Robotics
             </span>
             <span
-              style="position: absolute; bottom: 16px; left: 16px; background: rgba(255,255,255,0.95); color: #ff6600; padding: 4px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 600;">
+              style="position: absolute; bottom: 16px; left: 16px; background: rgba(255,255,255,0.95); color: #0d9488; padding: 4px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 600;">
               <i class="bi bi-star-half me-1"></i>Intermediate
             </span>
           </div>
@@ -1429,14 +1432,14 @@
               robot car using HC-05 Bluetooth module and Arduino.</p>
             <div class="d-flex flex-wrap gap-2 mb-4">
               <span
-                style="background: rgba(13, 110, 253, 0.1); color: #0d6efd; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">HC-05</span>
+                style="background: rgba(79, 70, 229, 0.1); color: #4f46e5; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">HC-05</span>
               <span
                 style="background: rgba(111, 66, 193, 0.1); color: #6f42c1; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">L298N</span>
               <span
                 style="background: rgba(40, 167, 69, 0.1); color: #28a745; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Motors</span>
             </div>
             <a href="bluetooth-car.html" class="w-100 btn"
-              style="background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
+              style="background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
               <i class="bi bi-arrow-right-circle"></i> View Details
             </a>
           </div>
@@ -1455,11 +1458,11 @@
               style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 50%);">
             </div>
             <span
-              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #6f42c1, #4f46e5); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
               <i class="bi bi-robot me-1"></i>AI
             </span>
             <span
-              style="position: absolute; bottom: 16px; left: 16px; background: rgba(255,255,255,0.95); color: #0d6efd; padding: 4px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 600;">
+              style="position: absolute; bottom: 16px; left: 16px; background: rgba(255,255,255,0.95); color: #4f46e5; padding: 4px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 600;">
               <i class="bi bi-star-fill me-1"></i>Advanced
             </span>
           </div>
@@ -1471,9 +1474,9 @@
               <span
                 style="background: rgba(111, 66, 193, 0.1); color: #6f42c1; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Pytorch</span>
               <span
-                style="background: rgba(13, 110, 253, 0.1); color: #0d6efd; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Jetson</span>
+                style="background: rgba(79, 70, 229, 0.1); color: #4f46e5; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Jetson</span>
               <span
-                style="background: rgba(255, 102, 0, 0.1); color: #ff6600; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">LeRobot</span>
+                style="background: rgba(13, 148, 136, 0.1); color: #0d9488; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">LeRobot</span>
             </div>
           </div>
         </div>
@@ -1491,7 +1494,7 @@
               style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 50%);">
             </div>
             <span
-              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #20c997, #0d6efd); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #20c997, #4f46e5); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
               <i class="bi bi-flower1 me-1"></i>IoT
             </span>
             <span
@@ -1506,14 +1509,14 @@
               system using moisture sensors.</p>
             <div class="d-flex flex-wrap gap-2 mb-4">
               <span
-                style="background: rgba(13, 110, 253, 0.1); color: #0d6efd; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Relay</span>
+                style="background: rgba(79, 70, 229, 0.1); color: #4f46e5; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Relay</span>
               <span
                 style="background: rgba(111, 66, 193, 0.1); color: #6f42c1; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Sensor</span>
               <span
                 style="background: rgba(40, 167, 69, 0.1); color: #28a745; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Pump</span>
             </div>
             <a href="smart-irrigation.html" class="w-100 btn"
-              style="background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
+              style="background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; border: none; padding: 12px 24px; border-radius: 12px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: flex; align-items: center; justify-content: center; gap: 8px;">
               <i class="bi bi-arrow-right-circle"></i> View Details
             </a>
           </div>
@@ -1532,11 +1535,11 @@
               style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 50%);">
             </div>
             <span
-              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #6f42c1, #4f46e5); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
               <i class="bi bi-robot me-1"></i>AI
             </span>
             <span
-              style="position: absolute; bottom: 16px; left: 16px; background: rgba(255,255,255,0.95); color: #0d6efd; padding: 4px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 600;">
+              style="position: absolute; bottom: 16px; left: 16px; background: rgba(255,255,255,0.95); color: #4f46e5; padding: 4px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 600;">
               <i class="bi bi-star-fill me-1"></i>Advanced
             </span>
           </div>
@@ -1545,7 +1548,7 @@
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 16px;">Expressive humanoid robot featuring circular LCD eyes and a 3-DOF parallel neck.</p>
             <div class="d-flex flex-wrap gap-2 mb-4">
               <span
-                style="background: rgba(13, 110, 253, 0.1); color: #0d6efd; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Orbita</span>
+                style="background: rgba(79, 70, 229, 0.1); color: #4f46e5; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Orbita</span>
               <span
                 style="background: rgba(111, 66, 193, 0.1); color: #6f42c1; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">Raspberry Pi</span>
               <span
@@ -1567,11 +1570,11 @@
               style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 50%);">
             </div>
             <span
-              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #0d6efd, #ff6600); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
+              style="position: absolute; top: 16px; right: 16px; background: linear-gradient(135deg, #4f46e5, #0d9488); color: white; padding: 6px 14px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">
               <i class="bi bi-cpu me-1"></i>Robotics
             </span>
             <span
-              style="position: absolute; bottom: 16px; left: 16px; background: rgba(255,255,255,0.95); color: #ff6600; padding: 4px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 600;">
+              style="position: absolute; bottom: 16px; left: 16px; background: rgba(255,255,255,0.95); color: #0d9488; padding: 4px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 600;">
               <i class="bi bi-star-half me-1"></i>Intermediate
             </span>
           </div>
@@ -1580,11 +1583,11 @@
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 16px;">Open-source differential drive wheeled robot for SLAM mapping and micro-ROS nodes.</p>
             <div class="d-flex flex-wrap gap-2 mb-4">
               <span
-                style="background: rgba(13, 110, 253, 0.1); color: #0d6efd; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">micro-ROS</span>
+                style="background: rgba(79, 70, 229, 0.1); color: #4f46e5; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">micro-ROS</span>
               <span
                 style="background: rgba(111, 66, 193, 0.1); color: #6f42c1; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">LIDAR SLAM</span>
               <span
-                style="background: rgba(255, 102, 0, 0.1); color: #ff6600; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">ESP32</span>
+                style="background: rgba(13, 148, 136, 0.1); color: #0d9488; padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;">ESP32</span>
             </div>
           </div>
         </div>
@@ -1605,7 +1608,7 @@
 
       .project-card button:hover {
         transform: scale(1.02);
-        box-shadow: 0 8px 25px rgba(13, 110, 253, 0.4);
+        box-shadow: 0 8px 25px rgba(79, 70, 229, 0.4);
       }
     </style>
   </section>
