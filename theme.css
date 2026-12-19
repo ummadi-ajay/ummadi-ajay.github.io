@@ -602,7 +602,4 @@ body.tone-page section [class$="-card"]:hover, body.tone-page section [class*="-
  * animating, so stacked cards overlapped mid-scroll and the three program
  * cards looked staggered. Keep the fade, drop the movement.
  */
-body #programs [data-aos] { transform: none !important; }
-@media (max-width: 991.98px) {
-  body [data-aos] { transform: none !important; }
-}
+body [data-aos] { transform: none !important; }
