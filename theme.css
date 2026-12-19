@@ -603,3 +603,20 @@ body.tone-page section [class$="-card"]:hover, body.tone-page section [class*="-
  * cards looked staggered. Keep the fade, drop the movement.
  */
 body [data-aos] { transform: none !important; }
+
+/* ---------- Program page banners: nothing overlaps the banner ----------
+ * The info panel (age / duration / frequency) and the portfolio stats strip
+ * were pulled up over the bottom of the dark banner with negative margins,
+ * which read as a layout bug, especially on phones where the panel nearly
+ * touched the Enroll button. Put them below the banner, and centre the
+ * banner text (its max-width had no auto margins, so it hugged the left).
+ */
+body .program-hero { padding: 180px 20px 110px; }
+body .program-hero .hero-content { max-width: 1000px; margin-left: auto; margin-right: auto; }
+body .program-info-section { margin-top: 0 !important; padding-top: 3rem; }
+body .hero-proof { margin-top: 0 !important; padding-top: 2.5rem; }
+@media (max-width: 767.98px) {
+  body .program-hero { padding: 120px 16px 72px; border-radius: 0 0 48px 48px; }
+  body .program-info-section { padding-top: 2rem; }
+  body .hero-proof { padding-top: 1.5rem; }
+}
