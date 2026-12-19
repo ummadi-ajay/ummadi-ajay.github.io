@@ -596,3 +596,13 @@ body.tone-page section [class$="-card"]:hover, body.tone-page section [class*="-
   body #programs .program-feature-list { min-height: 0 !important; height: auto !important; flex-grow: 0 !important; }
   body #physical-ai-featured .physical-ai-video-stack > .video-card-wrapper:nth-child(n+2) { display: none !important; }
 }
+
+/* ---------- Scroll animations: fade only, no sliding ----------
+ * Sliding cards (fade-up etc.) sit up to 100px off their final spot while
+ * animating, so stacked cards overlapped mid-scroll and the three program
+ * cards looked staggered. Keep the fade, drop the movement.
+ */
+body #programs [data-aos] { transform: none !important; }
+@media (max-width: 991.98px) {
+  body [data-aos] { transform: none !important; }
+}
