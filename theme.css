@@ -408,62 +408,74 @@ body .btn-premium[class*="outline"]:hover, body [class*="btn-outline-mw"]:hover,
 }
 
 /* ---------- Homepage: "Programs for the Next Gen" ----------
- * Each level has its own colour so the three paths are easy to tell apart:
- * Beginner = emerald, Intermediate = blue, Portfolio = purple.
- * Button colours keep white text at 5:1 contrast or better.
+ * Light pastel colour per level so the three paths are easy to tell apart:
+ * Beginner = mint, Intermediate = sky blue, Portfolio = lavender.
+ * Text on every pastel surface uses the deep shade (7:1 contrast or better).
  */
 body #programs {
   background:
-    radial-gradient(circle at 8% 18%, rgba(4, 120, 87, 0.10), transparent 38%),
-    radial-gradient(circle at 50% 0%, rgba(29, 78, 216, 0.09), transparent 40%),
-    radial-gradient(circle at 92% 24%, rgba(109, 40, 217, 0.10), transparent 38%),
-    #f7f9fc !important;
+    radial-gradient(circle at 8% 15%, rgba(167, 243, 208, 0.35), transparent 40%),
+    radial-gradient(circle at 50% 0%, rgba(191, 219, 254, 0.35), transparent 42%),
+    radial-gradient(circle at 92% 20%, rgba(221, 214, 254, 0.40), transparent 40%),
+    #fbfcfe !important;
 }
 body #programs .tri-tone {
-  background: linear-gradient(90deg, #047857, #1d4ed8 50%, #6d28d9);
+  background: linear-gradient(90deg, #10b981, #3b82f6 50%, #8b5cf6);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
+  font-family: var(--mw-serif) !important;
   font-style: italic;
+  font-weight: 600;
   padding-right: .08em;
 }
 
-body .program-tone--beginner     { --prog: #047857; --prog-bright: #10b981; --prog-soft: #e6f7f0; --prog-deep: #064e3b; }
-body .program-tone--intermediate { --prog: #1d4ed8; --prog-bright: #3b82f6; --prog-soft: #e8efff; --prog-deep: #1e3a8a; }
-body .program-tone--portfolio    { --prog: #6d28d9; --prog-bright: #8b5cf6; --prog-soft: #f1eafe; --prog-deep: #4c1d95; }
+/* --prog: icons and ticks   --prog-deep: text   --prog-band: top band
+   --prog-soft: chips and button   --prog-wash: card background   --prog-line: border */
+body .program-tone--beginner {
+  --prog: #059669; --prog-deep: #064e3b; --prog-band: #6ee7b7;
+  --prog-soft: #d1fae5; --prog-btn: #a7f3d0; --prog-wash: #f0fdf7; --prog-line: #bbf0d9;
+}
+body .program-tone--intermediate {
+  --prog: #2563eb; --prog-deep: #1e3a8a; --prog-band: #93c5fd;
+  --prog-soft: #dbeafe; --prog-btn: #bfdbfe; --prog-wash: #f2f7ff; --prog-line: #cfe0fb;
+}
+body .program-tone--portfolio {
+  --prog: #7c3aed; --prog-deep: #4c1d95; --prog-band: #c4b5fd;
+  --prog-soft: #ede9fe; --prog-btn: #ddd6fe; --prog-wash: #f8f6ff; --prog-line: #e2dbfd;
+}
 
 body .program-overview-card.program-tone {
-  background:
-    linear-gradient(180deg, var(--prog-soft) 0, #fff 190px) !important;
-  border: 1px solid color-mix(in srgb, var(--prog) 22%, #fff) !important;
-  border-top: 6px solid var(--prog) !important;
-  border-radius: 18px !important;
-  box-shadow: 0 2px 6px rgba(11, 31, 58, 0.05) !important;
-  transition: transform .25s ease, box-shadow .25s ease !important;
+  background: linear-gradient(180deg, var(--prog-wash) 0%, #ffffff 70%) !important;
+  border: 1px solid var(--prog-line) !important;
+  border-top: 5px solid var(--prog-band) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 1px 3px rgba(11, 31, 58, 0.04) !important;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease !important;
 }
 body .program-overview-card.program-tone:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 22px 44px color-mix(in srgb, var(--prog) 22%, transparent) !important;
-  border-color: color-mix(in srgb, var(--prog) 40%, #fff) !important;
+  transform: translateY(-5px);
+  border-color: var(--prog-band) !important;
+  box-shadow: 0 18px 40px color-mix(in srgb, var(--prog-band) 45%, transparent) !important;
 }
 
 body .program-tone .program-icon-tile {
-  width: 64px; height: 64px;
+  width: 60px; height: 60px;
   display: flex; align-items: center; justify-content: center;
   border-radius: 16px;
-  background: linear-gradient(135deg, var(--prog-bright), var(--prog));
-  box-shadow: 0 10px 22px color-mix(in srgb, var(--prog) 35%, transparent);
+  background: var(--prog-soft);
+  border: 1px solid var(--prog-line);
 }
-body .program-tone .program-icon-tile i { color: #fff !important; -webkit-text-fill-color: #fff !important; }
+body .program-tone .program-icon-tile i { color: var(--prog) !important; -webkit-text-fill-color: var(--prog) !important; }
 
 body .program-tone .program-level {
   display: inline-block;
   align-self: flex-start;
   margin-bottom: .5rem;
-  padding: .25rem .7rem;
+  padding: .25rem .75rem;
   border-radius: 999px;
-  background: var(--prog);
-  color: #fff;
+  background: var(--prog-soft);
+  color: var(--prog-deep);
   font-size: .72rem;
   font-weight: 700;
   letter-spacing: .1em;
@@ -472,40 +484,10 @@ body .program-tone .program-level {
 body .program-tone .program-card-title { color: var(--prog-deep) !important; }
 
 body .program-tone .program-card-meta {
-  --meta-bg: var(--prog-soft);
+  --meta-bg: #ffffff;
   --meta-color: var(--prog-deep);
   --meta-icon: var(--prog);
 }
-body .program-tone .program-card-meta span {
-  border: 1px solid color-mix(in srgb, var(--prog) 18%, #fff);
-  font-weight: 600;
-}
-
-body .program-tone .program-price-amount { color: var(--prog-deep) !important; }
-body .program-tone .program-tick { color: var(--prog) !important; font-size: 1.05rem; }
-body .program-tone .program-feature-list span { color: #2b3a52 !important; }
-
-body .program-tone .program-cta {
-  background: var(--prog) !important;
-  border: 0 !important;
-  color: #fff !important;
-  box-shadow: 0 8px 18px color-mix(in srgb, var(--prog) 30%, transparent) !important;
-}
-body .program-tone .program-cta:hover,
-body .program-tone .program-cta:focus-visible {
-  background: var(--prog-deep) !important;
-  color: #fff !important;
-}
-
-body .program-tone .program-popular {
-  background: var(--mw-fill) !important;
-  color: var(--mw-ink) !important;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  font-size: .7rem !important;
-}
-
-/* Info chips: wrap whole words onto new rows instead of breaking them */
 body .program-tone .program-card-meta.program-card-meta--single-row {
   display: flex !important;
   flex-wrap: wrap;
@@ -516,13 +498,40 @@ body .program-tone .program-card-meta.program-card-meta--single-row {
 body .program-tone .program-card-meta--single-row span {
   flex: 0 0 auto;
   height: auto !important;
-  padding: 6px 10px !important;
+  padding: 6px 11px !important;
   border-radius: 999px !important;
+  border: 1px solid var(--prog-line);
   font-size: .76rem !important;
+  font-weight: 600 !important;
   white-space: nowrap;
   overflow-wrap: normal !important;
 }
-body #programs .tri-tone { font-family: var(--mw-serif) !important; font-weight: 600; }
+
+body .program-tone .program-price-amount { color: var(--prog-deep) !important; }
+body .program-tone .program-tick { color: var(--prog) !important; font-size: 1.05rem; }
+body .program-tone .program-feature-list span { color: #2b3a52 !important; }
+
+body .program-tone .program-cta {
+  background: var(--prog-btn) !important;
+  border: 0 !important;
+  color: var(--prog-deep) !important;
+  box-shadow: none !important;
+}
+body .program-tone .program-cta:hover,
+body .program-tone .program-cta:focus-visible {
+  background: var(--prog-band) !important;
+  color: var(--prog-deep) !important;
+}
+
+body .program-tone .program-popular {
+  background: #ffe8d6 !important;
+  color: #9a3a00 !important;
+  border: 1px solid #ffd0ad;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  font-size: .7rem !important;
+}
+
 @media (min-width: 992px) {
   body .program-tone .program-card-meta.program-card-meta--single-row { min-height: 68px; align-content: flex-start; }
   body .program-tone .program-card-copy { min-height: 4.6em; }
