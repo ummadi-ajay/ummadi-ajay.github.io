@@ -174,7 +174,7 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--html",
-        default=Path("invite_email_mwl_programs.html"),
+        default=Path(__file__).resolve().parent / "email" / "invite_email_mwl_programs.html",
         type=Path,
         help="HTML email file to send.",
     )

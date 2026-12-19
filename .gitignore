@@ -16,7 +16,17 @@ __pycache__/
 
 # Private recipient lists must not be committed
 email/*recipients*.txt
-!email_recipients.example.txt
+!_internal/email/email_recipients.example.txt
 
 # Private recipient lists (moved with the internal tools)
 _internal/email/*recipients*.txt
+
+# Private student and contact data (kept locally, never committed)
+student names.txt
+_internal/email/*contacts*.csv
+
+# Full-size photo originals (too big for git; keep a backup elsewhere)
+_originals/
+
+# Local server leftovers
+server.pid

@@ -302,8 +302,24 @@ def configure_gemini():
     return genai.GenerativeModel("gemini-2.5-flash")
 
 
-def generate_blog_content(model, topic):
+def get_existing_titles():
+    """Titles of live posts (redirect pages are skipped), so new posts don't repeat them."""
+    titles = []
+    for f in sorted(BLOG_DIR.glob("*.html")):
+        if f.name == "index.html":
+            continue
+        text = f.read_text(encoding="utf-8", errors="ignore")
+        if 'http-equiv="refresh"' in text:
+            continue
+        m = re.search(r"<title>(.*?)</title>", text, re.S)
+        if m:
+            titles.append(m.group(1).split("|")[0].strip())
+    return titles
+
+
+def generate_blog_content(model, topic, existing_titles=()):
     """Generate blog content using Gemini API."""
+    avoid = "\n".join(f"- {t}" for t in existing_titles) or "- (none yet)"
     prompt = f"""Write a detailed blog post for a robotics and STEM education website called MakerWorks (makerworkslab.in).
 The target audience is students, educators, and robotics enthusiasts in India.
 
@@ -311,6 +327,14 @@ Topic: {topic['name']}
 Keywords: {topic['keywords']}
 Length: {WORDS_MIN}-{WORDS_MAX} words
 Style: Educational, engaging, informative
+
+These posts are already published on the site:
+{avoid}
+
+Do NOT write another general overview of the topic. Pick ONE specific, narrower angle
+within the topic that none of the posts above cover (for example a particular robot,
+a real project, a how-it-works deep dive, or a hands-on build a student could try),
+and give it a title that is clearly different from every title above.
 
 Requirements:
 1. Start with a compelling introduction paragraph (use <p class="lead">...</p> for the intro)
@@ -669,7 +693,7 @@ def run():
     # Generate content
     print("[5/8] Generating blog content...")
     try:
-        response_text = generate_blog_content(model, topic)
+        response_text = generate_blog_content(model, topic, get_existing_titles())
         content, meta = parse_response(response_text)
         print(f"      Title: {meta['title']}")
         print(f"      Words: ~{len(content.split())}")

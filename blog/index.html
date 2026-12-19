@@ -47,7 +47,10 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-    <link rel="stylesheet" href="/styles.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Bricolage+Grotesque:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
     <script src="/components.js?v=3" defer></script>
 
     <!-- Structured Data JSON-LD -->
@@ -145,7 +148,7 @@
     :root {
         --nav-glass-bg: rgba(255, 255, 255, 0.88);
         --nav-glass-scrolled: rgba(255, 255, 255, 0.96);
-        --primary-gradient: linear-gradient(135deg, #0d6efd 0%, #4f46e5 100%);
+        --primary-gradient: linear-gradient(135deg, #4f46e5 0%, #4f46e5 100%);
         --text-primary: #111827;
         --text-secondary: #4b5563;
         --text-muted: #6b7280;
@@ -201,7 +204,7 @@
     }
 
     .navbar-brand:hover .brand-title {
-        color: #0d6efd;
+        color: #4f46e5;
     }
 
     /* Top-Level Nav Links */
@@ -222,13 +225,13 @@
     }
 
     .navbar-ultra .nav-link:hover {
-        color: #0d6efd !important;
-        background: rgba(13, 110, 253, 0.06);
+        color: #4f46e5 !important;
+        background: rgba(79, 70, 229, 0.06);
     }
 
     .navbar-ultra .nav-link.active {
-        color: #0d6efd !important;
-        background: rgba(13, 110, 253, 0.08);
+        color: #4f46e5 !important;
+        background: rgba(79, 70, 229, 0.08);
         font-weight: 700;
     }
 
@@ -320,14 +323,14 @@
 
     .dropdown-item:hover,
     .dropdown-item:focus {
-        background: rgba(13, 110, 253, 0.06);
-        color: #0d6efd;
+        background: rgba(79, 70, 229, 0.06);
+        color: #4f46e5;
         transform: translateX(3px);
     }
 
     .dropdown-item.active {
-        background: rgba(13, 110, 253, 0.08);
-        color: #0d6efd;
+        background: rgba(79, 70, 229, 0.08);
+        color: #4f46e5;
     }
 
     .dropdown-item .item-icon {
@@ -347,7 +350,7 @@
     .dropdown-item:hover .item-icon {
         background: var(--primary-gradient);
         color: #ffffff;
-        box-shadow: 0 4px 10px rgba(13, 110, 253, 0.25);
+        box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25);
     }
 
     .dropdown-item .item-info {
@@ -389,7 +392,7 @@
         border-radius: 9999px;
         border: none;
         text-decoration: none !important;
-        box-shadow: 0 4px 14px rgba(13, 110, 253, 0.32);
+        box-shadow: 0 4px 14px rgba(79, 70, 229, 0.32);
         transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         white-space: nowrap;
         position: relative;
@@ -409,7 +412,7 @@
 
     .btn-navbar-cta:hover {
         transform: translateY(-1px);
-        box-shadow: 0 8px 22px rgba(13, 110, 253, 0.42);
+        box-shadow: 0 8px 22px rgba(79, 70, 229, 0.42);
         color: #ffffff !important;
     }
 
@@ -433,7 +436,7 @@
     /* Mobile Toggler */
     .menu-toggler {
         border: none;
-        background: rgba(13, 110, 253, 0.08);
+        background: rgba(79, 70, 229, 0.08);
         width: 40px;
         height: 40px;
         border-radius: 10px;
@@ -451,14 +454,14 @@
 
     .menu-toggler:focus {
         outline: none;
-        box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.2);
+        box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
     }
 
     .menu-toggler span {
         display: block;
         width: 18px;
         height: 2px;
-        background: #0d6efd;
+        background: #4f46e5;
         transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
         border-radius: 4px;
         transform-origin: center;
@@ -549,7 +552,7 @@
         .navbar-ultra .nav-link:hover,
         .navbar-ultra .nav-link.active {
             background: #eff6ff !important;
-            color: #0d6efd !important;
+            color: #4f46e5 !important;
         }
 
         .dropdown-menu {
@@ -670,7 +673,7 @@
                     </a>
                     <ul class="dropdown-menu">
                         <li>
-                            <a class="dropdown-item" href="/competetions/vex/">
+                            <a class="dropdown-item" href="/competitions/vex/">
                                 <span class="item-icon"><i class="bi bi-robot"></i></span>
                                 <span class="item-info">
                                     <span class="item-title">VEX IQ</span>
@@ -679,7 +682,7 @@
                             </a>
                         </li>
                         <li>
-                            <a class="dropdown-item" href="/competetions/wro/">
+                            <a class="dropdown-item" href="/competitions/wro/">
                                 <span class="item-icon"><i class="bi bi-cpu"></i></span>
                                 <span class="item-info">
                                     <span class="item-title">WRO</span>
@@ -688,7 +691,7 @@
                             </a>
                         </li>
                         <li>
-                            <a class="dropdown-item" href="/competetions/coolest/">
+                            <a class="dropdown-item" href="/competitions/coolest/">
                                 <span class="item-icon"><i class="bi bi-snow"></i></span>
                                 <span class="item-info">
                                     <span class="item-title">Coolest Projects</span>
@@ -698,7 +701,7 @@
                         </li>
                         <li class="dropdown-divider"></li>
                         <li>
-                            <a class="dropdown-item" href="/competetions/mekathalon/">
+                            <a class="dropdown-item" href="/competitions/mekathalon/">
                                 <span class="item-icon"><i class="bi bi-star"></i></span>
                                 <span class="item-info">
                                     <span class="item-title">Mekathalon</span>
@@ -789,7 +792,7 @@
 
     <!-- Modern Blog Hero Section -->
     <section
-        style="position: relative; min-height: 70vh; display: flex; align-items: center; justify-content: center; overflow: hidden; background: linear-gradient(135deg, #1d1d1f 0%, #0d6efd 50%, #6f42c1 100%); margin-top: 56px;">
+        style="position: relative; min-height: 70vh; display: flex; align-items: center; justify-content: center; overflow: hidden; background: linear-gradient(135deg, #1d1d1f 0%, #4f46e5 50%, #6f42c1 100%); margin-top: 56px;">
         <!-- Animated Background Elements -->
         <div
             style="position: absolute; top: -50px; right: -50px; width: 300px; height: 300px; background: rgba(255,255,255,0.08); border-radius: 50%; animation: floatBubble 8s ease-in-out infinite;">
@@ -798,7 +801,7 @@
             style="position: absolute; bottom: -100px; left: -100px; width: 400px; height: 400px; background: rgba(255,255,255,0.05); border-radius: 50%; animation: floatBubble 10s ease-in-out infinite reverse;">
         </div>
         <div
-            style="position: absolute; top: 40%; right: 15%; width: 120px; height: 120px; background: rgba(255, 102, 0, 0.2); border-radius: 50%; animation: floatBubble 6s ease-in-out infinite;">
+            style="position: absolute; top: 40%; right: 15%; width: 120px; height: 120px; background: rgba(13, 148, 136, 0.2); border-radius: 50%; animation: floatBubble 6s ease-in-out infinite;">
         </div>
 
         <!-- Code Pattern Overlay -->
@@ -814,7 +817,7 @@
             <h1
                 style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(2.5rem, 6vw, 4rem); font-weight: 800; color: white; line-height: 1.1; margin-bottom: 24px; letter-spacing: -2px;">
                 Arduino & Raspberry Pi<br><span
-                    style="background: linear-gradient(90deg, #ff6600, #ffb366); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Tutorials</span>
+                    style="background: linear-gradient(90deg, #0d9488, #ffb366); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Tutorials</span>
             </h1>
             <p
                 style="font-size: 1.2rem; color: rgba(255,255,255,0.85); max-width: 600px; margin: 0 auto 32px; line-height: 1.7;">
@@ -822,7 +825,7 @@
             </p>
             <div class="d-flex flex-wrap justify-content-center gap-3">
                 <a href="#blog-articles" class="btn"
-                    style="background: white; color: #0d6efd; padding: 14px 32px; border-radius: 100px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                    style="background: white; color: #4f46e5; padding: 14px 32px; border-radius: 100px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s ease; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
                     <i class="bi bi-book-half"></i> Browse Articles
                 </a>
                 <a href="/projects/" class="btn"
@@ -872,7 +875,7 @@
             <!-- Section Header -->
             <div class="text-center mb-5">
                 <span
-                    style="display: inline-block; background: linear-gradient(135deg, rgba(13, 110, 253, 0.1), rgba(111, 66, 193, 0.1)); padding: 8px 20px; border-radius: 100px; font-size: 0.8rem; font-weight: 700; color: #0d6efd; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 16px;">
+                    style="display: inline-block; background: linear-gradient(135deg, rgba(79, 70, 229, 0.1), rgba(111, 66, 193, 0.1)); padding: 8px 20px; border-radius: 100px; font-size: 0.8rem; font-weight: 700; color: #4f46e5; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 16px;">
                     Latest Articles
                 </span>
                 <h2
@@ -883,832 +886,57 @@
             </div>
 
             <div class="row g-4">
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/warehouse-logistics-robots-the-invisible-heroes-of-e-commerc.jpg" alt="Warehouse & Logistics Robots: The Invisible Heroes of E-commerce"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #0d6efd, #0dcaf0); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Logistics
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Warehouse & Logistics Robots: The Invisible Heroes of E-commerce</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover the fascinating world of warehouse and logistics robots, from AGVs to Amazon's AMRs, and how they power modern e-commerce.</p>
-            <a href="warehouse-logistics-robots-the-invisible-heroes-of-e-commerc.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/agricultural-robots-cultivating-the-future-of-farming-in-ind-20261102.jpg" alt="Agricultural Robots: Cultivating the Future of Farming in India"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #198754, #adb5bd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Agriculture
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Agricultural Robots: Cultivating the Future of Farming in India</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover how agricultural robots are transforming farming in India, from planting to harvesting, making agriculture smarter and more sustainable.</p>
-            <a href="agricultural-robots-cultivating-the-future-of-farming-in-ind-20261102.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/soft-robotics-the-squishy-revolution-in-stem-ai-makerworks.jpg" alt="Soft Robotics: The Squishy Revolution in STEM & AI | MakerWorks"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6610f2, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Research
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Soft Robotics: The Squishy Revolution in STEM & AI | MakerWorks</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Dive into soft robotics! Learn about flexible, bio-inspired robots, pneumatic actuators, and their amazing applications in STEM.</p>
-            <a href="soft-robotics-the-squishy-revolution-in-stem-ai-makerworks.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/swarm-robotics-the-power-of-many-small-robots-working-togeth.jpg" alt="Swarm Robotics: The Power of Many Small Robots Working Together"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6610f2, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Research
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Swarm Robotics: The Power of Many Small Robots Working Together</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover swarm robotics! Learn how many small robots work together using swarm intelligence for amazing collective tasks.</p>
-            <a href="swarm-robotics-the-power-of-many-small-robots-working-togeth.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/space-robots-our-eyes-hands-in-the-cosmos-makerworks-20261022.jpg" alt="Space Robots: Our Eyes & Hands in the Cosmos | MakerWorks"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #212529, #6c757d); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Space
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Space Robots: Our Eyes & Hands in the Cosmos | MakerWorks</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover how space robots like Mars rovers and satellite servicers are pushing the boundaries of cosmic exploration. Learn about the tech and your role in this exciting future!</p>
-            <a href="space-robots-our-eyes-hands-in-the-cosmos-makerworks-20261022.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/surgical-medical-robots-saving-lives-transforming-healthcare.jpg" alt="Surgical & Medical Robots: Saving Lives, Transforming Healthcare in India"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #198754, #20c997); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Medical
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Surgical & Medical Robots: Saving Lives, Transforming Healthcare in India</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover the incredible world of surgical and medical robots, from precision surgery to rehabilitation, and their impact on healthcare in India.</p>
-            <a href="surgical-medical-robots-saving-lives-transforming-healthcare.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/industrial-robotics-automation-powering-indias-factories.jpg" alt="Industrial Robotics & Automation: Powering India's Factories"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #dc3545, #e83e8c); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Industrial
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Industrial Robotics & Automation: Powering India's Factories</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Dive into industrial robotics! Learn how factory robots and automation are revolutionizing manufacturing in India and beyond.</p>
-            <a href="industrial-robotics-automation-powering-indias-factories.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/cobots-the-future-of-human-robot-collaboration-makerworks.jpg" alt="Cobots: The Future of Human-Robot Collaboration | MakerWorks"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #dc3545, #e83e8c); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Industrial
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Cobots: The Future of Human-Robot Collaboration | MakerWorks</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover cobots! Learn how these safe, collaborative robots are transforming industries and creating new opportunities in India.</p>
-            <a href="cobots-the-future-of-human-robot-collaboration-makerworks.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/unlocking-the-future-a-deep-dive-into-self-driving-cars-auto.jpg" alt="Unlocking the Future: A Deep Dive into Self-Driving Cars & Autonomous Tech"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #20c997, #0dcaf0); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Autonomous
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Unlocking the Future: A Deep Dive into Self-Driving Cars & Autonomous Tech</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Dive into self-driving cars! Learn about LiDAR, AI, sensor fusion, and autonomous navigation. Your guide to the future of transport.</p>
-            <a href="unlocking-the-future-a-deep-dive-into-self-driving-cars-auto.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/humanoid-robots-ai-walking-into-the-future-makerworks.jpg" alt="Humanoid Robots & AI: Walking Into the Future | MakerWorks"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>AI & Robotics
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Humanoid Robots & AI: Walking Into the Future | MakerWorks</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Dive into the world of humanoid robots and AI. Discover Boston Dynamics' Atlas, Tesla Optimus, and the future of human-robot interaction.</p>
-            <a href="humanoid-robots-ai-walking-into-the-future-makerworks.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/give-your-robot-eyes-unlocking-the-power-of-computer-vision.jpg" alt="Give Your Robot Eyes: Unlocking the Power of Computer Vision"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>AI & Robotics
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Give Your Robot Eyes: Unlocking the Power of Computer Vision</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover computer vision for robotics! Learn how robots 'see' and interact with their environment using OpenCV. Start your journey today.</p>
-            <a href="give-your-robot-eyes-unlocking-the-power-of-computer-vision.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/reinforcement-learning-in-robots-how-robots-learn-like-you-d.jpg" alt="Reinforcement Learning in Robots: How Robots Learn Like You Do!"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>AI & Robotics
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Reinforcement Learning in Robots: How Robots Learn Like You Do!</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Explore Reinforcement Learning in robots: how they learn through trial and error, rewards, and autonomous decision-making.</p>
-            <a href="reinforcement-learning-in-robots-how-robots-learn-like-you-d.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/ai-in-robotics-how-smart-robots-are-changing-our-world.jpg" alt="AI in Robotics: How Smart Robots Are Changing Our World"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>AI & Robotics
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                AI in Robotics: How Smart Robots Are Changing Our World</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Dive into the world of AI in robotics! Learn how AI makes robots smart, explore key concepts like ML & neural networks, and see real-world applications.</p>
-            <a href="ai-in-robotics-how-smart-robots-are-changing-our-world.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/robot-ethics-safety-building-a-responsible-future-with-ai-20260917.jpg" alt="Robot Ethics & Safety: Building a Responsible Future with AI"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #ffc107, #fd7e14); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Ethics
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Robot Ethics & Safety: Building a Responsible Future with AI</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover the importance of robot ethics and safety for young innovators. Learn about privacy, bias, and building responsible AI.</p>
-            <a href="robot-ethics-safety-building-a-responsible-future-with-ai-20260917.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/farm-of-the-future-unearthing-agricultural-robots-automation.jpg" alt="Farm of the Future: Unearthing Agricultural Robots & Automation in India"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #198754, #adb5bd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Agriculture
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Farm of the Future: Unearthing Agricultural Robots & Automation in India</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover how robots are revolutionizing agriculture in India, from planting to harvesting. Explore drone farming and AI in smart farms.</p>
-            <a href="farm-of-the-future-unearthing-agricultural-robots-automation.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/squishy-science-diving-into-the-world-of-soft-robotics.jpg" alt="Squishy Science: Diving into the World of Soft Robotics"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6610f2, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Research
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Squishy Science: Diving into the World of Soft Robotics</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover soft robotics! Learn how flexible, bio-inspired robots made of silicone and rubber are changing the future of tech.</p>
-            <a href="squishy-science-diving-into-the-world-of-soft-robotics.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/unleash-the-power-of-many-dive-into-swarm-robotics.jpg" alt="Unleash the Power of Many: Dive into Swarm Robotics!"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6610f2, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Research
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Unleash the Power of Many: Dive into Swarm Robotics!</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover swarm robotics! Learn how simple robots, like ants or bees, collaborate to solve big problems. A future of collective intelligence awaits.</p>
-            <a href="unleash-the-power-of-many-dive-into-swarm-robotics.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/space-robots-our-eyes-hands-in-the-cosmos-makerworks.jpg" alt="Space Robots: Our Eyes & Hands in the Cosmos | MakerWorks"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #212529, #6c757d); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Space
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Space Robots: Our Eyes & Hands in the Cosmos | MakerWorks</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover the incredible world of space robots – from Mars rovers to satellite servicers – and how they're revolutionizing space exploration.</p>
-            <a href="space-robots-our-eyes-hands-in-the-cosmos-makerworks.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/surgical-medical-robots-the-future-of-healthcare-automation.jpg" alt="Surgical & Medical Robots: The Future of Healthcare Automation"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #198754, #20c997); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Medical
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Surgical & Medical Robots: The Future of Healthcare Automation</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover the incredible world of surgical and medical robots, from da Vinci systems to rehabilitation aids, transforming healthcare in India.</p>
-            <a href="surgical-medical-robots-the-future-of-healthcare-automation.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/industrial-robotics-automation-shaping-indias-future-factori.jpg" alt="Industrial Robotics & Automation: Shaping India's Future Factories"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #dc3545, #e83e8c); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Industrial
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Industrial Robotics & Automation: Shaping India's Future Factories</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover how industrial robots and automation are transforming factories in India, from their types to future trends.</p>
-            <a href="industrial-robotics-automation-shaping-indias-future-factori.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/cobots-your-friendly-robot-coworkers-in-indias-future.jpg" alt="Cobots: Your Friendly Robot Coworkers in India's Future"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #dc3545, #e83e8c); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Industrial
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Cobots: Your Friendly Robot Coworkers in India's Future</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover Cobots, the safe and smart robots designed to work alongside humans. Learn about their benefits, applications in India, and future of STEM.</p>
-            <a href="cobots-your-friendly-robot-coworkers-in-indias-future.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/soar-high-the-world-of-ai-powered-drones-explained.jpg" alt="Soar High: The World of AI-Powered Drones Explained"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #fd7e14, #ffc107); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Drones
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Soar High: The World of AI-Powered Drones Explained</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Explore AI-powered drones: how they work, their applications, and how you can get started in this exciting field.</p>
-            <a href="soar-high-the-world-of-ai-powered-drones-explained.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/unlocking-the-future-a-deep-dive-into-autonomous-vehicles-se.jpg" alt="Unlocking the Future: A Deep Dive into Autonomous Vehicles & Self-Driving Tech"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #20c997, #0dcaf0); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Autonomous
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Unlocking the Future: A Deep Dive into Autonomous Vehicles & Self-Driving Tech</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover the magic of self-driving cars! Learn how autonomous vehicles see, think, and navigate, and explore their future in India.</p>
-            <a href="unlocking-the-future-a-deep-dive-into-autonomous-vehicles-se.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/humanoid-robots-ai-the-future-is-walking-among-us.jpg" alt="Humanoid Robots & AI: The Future is Walking Among Us"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>AI & Robotics
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Humanoid Robots & AI: The Future is Walking Among Us</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Dive into humanoid robots and AI! Discover Boston Dynamics' Atlas, Tesla Optimus, and how these bipedal robots are shaping our future.</p>
-            <a href="humanoid-robots-ai-the-future-is-walking-among-us.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/computer-vision-for-robotics-giving-robots-the-power-to-see-20260806.jpg" alt="Computer Vision for Robotics: Giving Robots the Power to See"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>AI & Robotics
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Computer Vision for Robotics: Giving Robots the Power to See</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover how computer vision gives robots 'eyes' to see and understand the world. Learn key concepts, OpenCV, and applications.</p>
-            <a href="computer-vision-for-robotics-giving-robots-the-power-to-see-20260806.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
                 <!-- Blog Card - Auto Generated -->
 <div class="col-lg-4 col-md-6">
@@ -1723,7 +951,7 @@
                 style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
             </div>
             <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
+                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #4f46e5); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
                 <i class="bi bi-robot me-1"></i>AI & Robotics
             </span>
             <span
@@ -1736,78 +964,16 @@
                 Reinforcement Learning: How Robots Learn Like Us!</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Explore Reinforcement Learning in robotics! Learn how robots use reward systems and trial-and-error to make smart decisions autonomously.</p>
             <a href="reinforcement-learning-how-robots-learn-like-us.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
     </div>
 </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/ai-in-robotics-the-brains-behind-smart-machines-makerworks.jpg" alt="AI in Robotics: The Brains Behind Smart Machines | MakerWorks"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>AI & Robotics
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                AI in Robotics: The Brains Behind Smart Machines | MakerWorks</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Dive into AI in Robotics! Learn how AI, machine learning, and neural networks are making robots smarter and more capable.</p>
-            <a href="ai-in-robotics-the-brains-behind-smart-machines-makerworks.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/robot-ethics-safety-building-a-responsible-future-with-ai.jpg" alt="Robot Ethics & Safety: Building a Responsible Future with AI"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #ffc107, #fd7e14); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Ethics
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Robot Ethics & Safety: Building a Responsible Future with AI</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Dive into robot ethics & safety! Understand AI dilemmas, responsible robotics, and your role in building a better future.</p>
-            <a href="robot-ethics-safety-building-a-responsible-future-with-ai.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
                 <!-- Blog Card - Auto Generated -->
 <div class="col-lg-4 col-md-6">
@@ -1822,7 +988,7 @@
                 style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
             </div>
             <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #0d6efd, #0dcaf0); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
+                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #4f46e5, #0dcaf0); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
                 <i class="bi bi-robot me-1"></i>Logistics
             </span>
             <span
@@ -1835,7 +1001,7 @@
                 Warehouse Wonders: How Robots Power India's Logistics Future</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover the fascinating world of warehouse robots! Learn how AGVs, AMRs, and AI are revolutionizing logistics and e-commerce in India.</p>
             <a href="warehouse-wonders-how-robots-power-indias-logistics-future.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
@@ -1868,7 +1034,7 @@
                 Agricultural Robots: Cultivating the Future of Farming in India</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover how agri-robots and farm automation are revolutionizing farming in India, from precision planting to drone monitoring.</p>
             <a href="agricultural-robots-cultivating-the-future-of-farming-in-ind.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
@@ -1901,7 +1067,7 @@
                 Squishy Wonders: Dive into the World of Soft Robotics with MakerWorks!</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover soft robotics: flexible, bio-inspired robots made from squishy materials. Learn how they work, their applications, and how to get started.</p>
             <a href="squishy-wonders-dive-into-the-world-of-soft-robotics-with-ma.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
@@ -1909,269 +1075,21 @@
 </div>
 
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/space-robotics-our-unsung-heroes-of-cosmic-exploration.jpg" alt="Space Robotics: Our Unsung Heroes of Cosmic Exploration"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #212529, #6c757d); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Space
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Space Robotics: Our Unsung Heroes of Cosmic Exploration</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Explore the incredible world of space robotics! From Mars rovers to orbital mechanics, learn how robots are our eyes and hands in the cosmos.</p>
-            <a href="space-robotics-our-unsung-heroes-of-cosmic-exploration.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/robots-in-scrubs-exploring-surgical-and-medical-robotics.jpg" alt="Robots in Scrubs: Exploring Surgical and Medical Robotics"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #198754, #20c997); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Medical
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Robots in Scrubs: Exploring Surgical and Medical Robotics</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Explore the fascinating world of surgical and medical robots, from precision surgery to rehabilitation, and how they're revolutionizing healthcare.</p>
-            <a href="robots-in-scrubs-exploring-surgical-and-medical-robotics.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/industrial-robotics-automation-powering-indias-future-factor.jpg" alt="Industrial Robotics & Automation: Powering India's Future Factories"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #dc3545, #e83e8c); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Industrial
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Industrial Robotics & Automation: Powering India's Future Factories</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover industrial robots and automation: types, applications in India, how they work, and their impact on future factories.</p>
-            <a href="industrial-robotics-automation-powering-indias-future-factor.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/cobots-your-future-robot-teammates-makerworks.jpg" alt="Cobots: Your Future Robot Teammates - MakerWorks"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #dc3545, #e83e8c); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Industrial
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Cobots: Your Future Robot Teammates - MakerWorks</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Explore the exciting world of collaborative robots (cobots)! Learn how these safe, smart machines work with humans.</p>
-            <a href="cobots-your-future-robot-teammates-makerworks.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/soaring-smarter-the-incredible-world-of-ai-powered-drones.jpg" alt="Soaring Smarter: The Incredible World of AI-Powered Drones"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #fd7e14, #ffc107); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Drones
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Soaring Smarter: The Incredible World of AI-Powered Drones</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover the magic of AI-powered drones! Learn how they see, think, and act autonomously, revolutionizing industries in India.</p>
-            <a href="soaring-smarter-the-incredible-world-of-ai-powered-drones.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/unlocking-the-future-a-deep-dive-into-autonomous-vehicles.jpg" alt="Unlocking the Future: A Deep Dive into Autonomous Vehicles"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #20c997, #0dcaf0); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Autonomous
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Unlocking the Future: A Deep Dive into Autonomous Vehicles</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Dive into autonomous vehicles! Discover how self-driving cars work with LiDAR, sensor fusion, and AI. A guide for young innovators.</p>
-            <a href="unlocking-the-future-a-deep-dive-into-autonomous-vehicles.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/humanoid-robots-ai-the-future-walking-among-us-20260604.jpg" alt="Humanoid Robots & AI: The Future Walking Among Us"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>AI & Robotics
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Humanoid Robots & AI: The Future Walking Among Us</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Dive into the world of humanoid robots and AI! Learn about Atlas, Optimus, their future applications, and how to start your robotics journey.</p>
-            <a href="humanoid-robots-ai-the-future-walking-among-us-20260604.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/computer-vision-for-robotics-giving-robots-the-power-to-see.jpg" alt="Computer Vision for Robotics: Giving Robots the Power to See"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>AI & Robotics
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Computer Vision for Robotics: Giving Robots the Power to See</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover computer vision for robotics! Learn how robots 'see' with object detection, image recognition, and OpenCV. Essential for STEM learners.</p>
-            <a href="computer-vision-for-robotics-giving-robots-the-power-to-see.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
 
                 <!-- Blog Card - Auto Generated -->
@@ -2187,7 +1105,7 @@
                 style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
             </div>
             <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
+                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #4f46e5); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
                 <i class="bi bi-robot me-1"></i>AI & Robotics
             </span>
             <span
@@ -2200,7 +1118,7 @@
                 The Brains Behind the Bots: Exploring AI in Robotics with MakerWorks</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Uncover the secrets of AI in robotics! Learn about machine learning, neural networks, and how robots get their 'smart brain'.</p>
             <a href="the-brains-behind-the-bots-exploring-ai-in-robotics-with-mak.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
@@ -2233,111 +1151,18 @@
                 Robot Ethics & Safety: Building a Responsible Robotic Future</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Dive into robot ethics & safety! Learn about responsible robotics, AI safety, and building an ethical future with MakerWorks.</p>
             <a href="robot-ethics-safety-building-a-responsible-robotic-future.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
     </div>
 </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/warehouse-logistics-robots-powering-indias-e-commerce-future.jpg" alt="Warehouse & Logistics Robots: Powering India's E-commerce Future"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #0d6efd, #0dcaf0); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Logistics
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Warehouse & Logistics Robots: Powering India's E-commerce Future</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover how warehouse robots are revolutionizing logistics in India. Learn about AGVs, AMRs, Amazon's robots, and kickstart your robotics journey.</p>
-            <a href="warehouse-logistics-robots-powering-indias-e-commerce-future.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/agricultural-robots-smart-farming-for-indias-future-makerwor.jpg" alt="Agricultural Robots: Smart Farming for India's Future | MakerWorks"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #198754, #adb5bd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Agriculture
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Agricultural Robots: Smart Farming for India's Future | MakerWorks</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover how robots are transforming agriculture in India, from precision planting to drone farming. Learn about the future of smart farming.</p>
-            <a href="agricultural-robots-smart-farming-for-indias-future-makerwor.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
-                <!-- Blog Card - Auto Generated -->
-<div class="col-lg-4 col-md-6">
-    <div class="blog-card-modern"
-        style="background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); border: 1px solid rgba(0,0,0,0.05);">
-        <div style="position: relative; overflow: hidden; height: 200px;">
-            
-            <img src="blogphotos/unleash-the-flex-dive-into-the-world-of-soft-robotics-with-m.jpg" alt="Unleash the Flex: Dive into the World of Soft Robotics with MakerWorks"
-                style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" loading="lazy" decoding="async">
-            
-            <div
-                style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
-            </div>
-            <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6610f2, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
-                <i class="bi bi-robot me-1"></i>Research
-            </span>
-            <span
-                style="position: absolute; bottom: 16px; left: 16px; color: white; font-size: 0.8rem; opacity: 0.9;">
-                <i class="bi bi-clock me-1"></i>3 min read
-            </span>
-        </div>
-        <div style="padding: 24px;">
-            <h5 style="font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; color: #1d1d1f;">
-                Unleash the Flex: Dive into the World of Soft Robotics with MakerWorks</h5>
-            <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover soft robotics: flexible, bio-inspired robots made from silicone and air. Learn how they work and their applications.</p>
-            <a href="unleash-the-flex-dive-into-the-world-of-soft-robotics-with-m.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
-                Read Article <i class="bi bi-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</div>
+                </div>
 
                 <!-- Blog Card - Auto Generated -->
 <div class="col-lg-4 col-md-6">
@@ -2365,7 +1190,7 @@
                 Swarm Robotics: The Power of Many Little Robots Working Together</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover swarm robotics: how many simple robots collaborate to achieve complex tasks, inspired by nature's collective intelligence.</p>
             <a href="swarm-robotics-the-power-of-many-little-robots-working-toget.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
@@ -2398,7 +1223,7 @@
                 Space Robotics: Your Robotic Journey to the Stars!</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover how robots are exploring the cosmos, from Mars to orbital servicing. Learn about their missions and how you can get involved in space robotics.</p>
             <a href="space-robotics-your-robotic-journey-to-the-stars.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
@@ -2431,7 +1256,7 @@
                 Robots in Scrubs: How AI and Automation are Healing India</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover how robots are revolutionizing medicine, from precision surgery to patient rehabilitation and hospital automation, in India and beyond.</p>
             <a href="robots-in-scrubs-how-ai-and-automation-are-healing-india.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
@@ -2464,7 +1289,7 @@
                 Industrial Robotics & Automation: Powering Modern Manufacturing in India</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover industrial robots and automation's role in modern manufacturing, their types, applications, and impact on India's future.</p>
             <a href="industrial-robotics-automation-powering-modern-manufacturing.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
@@ -2497,7 +1322,7 @@
                 Cobots: Your Future Teammate in the World of Robotics & STEM</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Explore the exciting world of cobots! Learn how these safe, easy-to-use robots work alongside humans, transforming industries in India.</p>
             <a href="cobots-your-future-teammate-in-the-world-of-robotics-stem.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
@@ -2530,7 +1355,7 @@
                 AI-Powered Drones: The Future is Flying High!</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover AI-powered drones: how they work, their incredible applications in India, and how MakerWorks can launch your journey into aerial robotics.</p>
             <a href="ai-powered-drones-the-future-is-flying-high.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
@@ -2563,7 +1388,7 @@
                 Autonomous Vehicles: Driving the Future of Robotics & AI</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Dive into autonomous vehicles! Discover how self-driving cars work with LiDAR, sensor fusion, and AI. A guide for young robotics enthusiasts.</p>
             <a href="autonomous-vehicles-driving-the-future-of-robotics-ai.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
@@ -2583,7 +1408,7 @@
                 style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
             </div>
             <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
+                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #4f46e5); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
                 <i class="bi bi-robot me-1"></i>AI & Robotics
             </span>
             <span
@@ -2596,7 +1421,7 @@
                 Humanoid Robots & AI: The Future Walking Among Us</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Dive into the world of humanoid robots and AI! Discover Boston Dynamics' Atlas, Tesla Optimus, and the future of bipedal robots.</p>
             <a href="humanoid-robots-ai-the-future-walking-among-us.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
@@ -2616,7 +1441,7 @@
                 style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
             </div>
             <span
-                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #0d6efd); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
+                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #6f42c1, #4f46e5); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
                 <i class="bi bi-robot me-1"></i>AI & Robotics
             </span>
             <span
@@ -2629,7 +1454,7 @@
                 Computer Vision for Robotics: Giving Robots the Gift of Sight</h5>
             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Discover how computer vision gives robots 'eyes' to see and understand their world. Learn basics, applications, and start coding with OpenCV.</p>
             <a href="computer-vision-for-robotics-giving-robots-the-gift-of-sight.html" class="d-flex align-items-center gap-2"
-                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                 Read Article <i class="bi bi-arrow-right"></i>
             </a>
         </div>
@@ -2648,7 +1473,7 @@
                                 style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
                             </div>
                             <span
-                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
+                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
                                 <i class="bi bi-cpu me-1"></i>Arduino
                             </span>
                             <span
@@ -2662,7 +1487,7 @@
                             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Learn
                                 the classic "Hello World" of Arduino â€” making an LED blink with simple code.</p>
                             <a href="blink-led.html" class="d-flex align-items-center gap-2"
-                                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                                 Read Tutorial <i class="bi bi-arrow-right"></i>
                             </a>
                         </div>
@@ -2681,7 +1506,7 @@
                                 style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
                             </div>
                             <span
-                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
+                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
                                 <i class="bi bi-cpu me-1"></i>Arduino
                             </span>
                             <span
@@ -2695,7 +1520,7 @@
                             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">From DC
                                 to Servo motors, this guide helps you spin them all using Arduino.</p>
                             <a href="controlling-motors.html" class="d-flex align-items-center gap-2"
-                                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                                 Read Tutorial <i class="bi bi-arrow-right"></i>
                             </a>
                         </div>
@@ -2714,7 +1539,7 @@
                                 style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
                             </div>
                             <span
-                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
+                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
                                 <i class="bi bi-cpu me-1"></i>Arduino
                             </span>
                             <span
@@ -2728,7 +1553,7 @@
                             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Display
                                 any message or sensor data using LCDs and I2C modules.</p>
                             <a href="lcd-interface.html" class="d-flex align-items-center gap-2"
-                                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                                 Read Tutorial <i class="bi bi-arrow-right"></i>
                             </a>
                         </div>
@@ -2747,7 +1572,7 @@
                                 style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
                             </div>
                             <span
-                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #c51a4a, #ff6600); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
+                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #c51a4a, #0d9488); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
                                 <i class="bi bi-motherboard me-1"></i>Raspberry Pi
                             </span>
                             <span
@@ -2761,7 +1586,7 @@
                             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Install
                                 OS, setup Wi-Fi and explore the terminal for the first time.</p>
                             <a href="raspberry-pi-setup.html" class="d-flex align-items-center gap-2"
-                                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                                 Read Tutorial <i class="bi bi-arrow-right"></i>
                             </a>
                         </div>
@@ -2780,7 +1605,7 @@
                                 style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
                             </div>
                             <span
-                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #c51a4a, #ff6600); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
+                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #c51a4a, #0d9488); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
                                 <i class="bi bi-motherboard me-1"></i>Raspberry Pi
                             </span>
                             <span
@@ -2794,7 +1619,7 @@
                             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Connect
                                 the Pi Camera module and capture photos or stream live video.</p>
                             <a href="pi-camera.html" class="d-flex align-items-center gap-2"
-                                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                                 Read Tutorial <i class="bi bi-arrow-right"></i>
                             </a>
                         </div>
@@ -2813,7 +1638,7 @@
                                 style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
                             </div>
                             <span
-                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #c51a4a, #ff6600); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
+                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #c51a4a, #0d9488); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
                                 <i class="bi bi-motherboard me-1"></i>Raspberry Pi
                             </span>
                             <span
@@ -2827,7 +1652,7 @@
                             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Build
                                 IoT systems with Node-RED, sensors, and web-based controls.</p>
                             <a href="iot-automation.html" class="d-flex align-items-center gap-2"
-                                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                                 Read Tutorial <i class="bi bi-arrow-right"></i>
                             </a>
                         </div>
@@ -2845,7 +1670,7 @@
                                 style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
                             </div>
                             <span
-                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
+                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
                                 <i class="bi bi-cpu me-1"></i>Arduino
                             </span>
                             <span
@@ -2859,7 +1684,7 @@
                             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Learn
                                 how to measure distance and build obstacle-avoiding robots using the HC-SR04 sensor.</p>
                             <a href="ultrasonic-sensor.html" class="d-flex align-items-center gap-2"
-                                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                                 Read Tutorial <i class="bi bi-arrow-right"></i>
                             </a>
                         </div>
@@ -2892,7 +1717,7 @@
                             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Get
                                 started with the powerful, Wi-Fi enabled NodeMCU board for your IoT projects.</p>
                             <a href="nodemcu-intro.html" class="d-flex align-items-center gap-2"
-                                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                                 Read Tutorial <i class="bi bi-arrow-right"></i>
                             </a>
                         </div>
@@ -2912,7 +1737,7 @@
                                 style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
                             </div>
                             <span
-                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #0d6efd, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
+                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #4f46e5, #6f42c1); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
                                 <i class="bi bi-cpu me-1"></i>Arduino
                             </span>
                             <span
@@ -2926,7 +1751,7 @@
                             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">Control
                                 high voltage appliances safely using an Arduino and Relay module.</p>
                             <a href="relay-module.html" class="d-flex align-items-center gap-2"
-                                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                                 Read Tutorial <i class="bi bi-arrow-right"></i>
                             </a>
                         </div>
@@ -2960,7 +1785,7 @@
                             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">
                                 View temperature and humidity on a web dashboard using ESP8266.</p>
                             <a href="wifi-weather-station.html" class="d-flex align-items-center gap-2"
-                                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                                 Read Tutorial <i class="bi bi-arrow-right"></i>
                             </a>
                         </div>
@@ -2980,7 +1805,7 @@
                                 style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%);">
                             </div>
                             <span
-                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #c51a4a, #ff6600); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
+                                style="position: absolute; top: 16px; left: 16px; background: linear-gradient(135deg, #c51a4a, #0d9488); color: white; padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;">
                                 <i class="bi bi-motherboard me-1"></i>Raspberry Pi
                             </span>
                             <span
@@ -2994,7 +1819,7 @@
                             <p style="color: #6e6e73; font-size: 0.9rem; line-height: 1.6; margin-bottom: 20px;">
                                 Turn your Pi into a network-wide ad blocker for all your home devices.</p>
                             <a href="pi-hole-setup.html" class="d-flex align-items-center gap-2"
-                                style="color: #0d6efd; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
+                                style="color: #4f46e5; font-weight: 700; text-decoration: none; transition: all 0.3s ease;">
                                 Read Tutorial <i class="bi bi-arrow-right"></i>
                             </a>
                         </div>

@@ -4,7 +4,7 @@ Source of the [MakerWorks Lab](https://makerworkslab.in/) website, a robotics an
 
 ## What is in here
 
-The site is plain HTML, CSS and JavaScript, organised in folders such as `about`, `blog`, `competetions`, `enrol`, `gallery`, `hiring` and `images`, with the home page in `index.html` and the custom domain in `CNAME`.
+The site is plain HTML, CSS and JavaScript, organised in folders such as `about`, `blog`, `competitions`, `enrol`, `gallery`, `hiring` and `images`, with the home page in `index.html` and the custom domain in `CNAME`.
 
 Project apps live in their own repositories and are served under the same domain, for example `makerworkslab.in/learn/`: see [learn](https://github.com/ummadi-ajay/learn), [attendance](https://github.com/ummadi-ajay/attendance) and [components-tracker](https://github.com/ummadi-ajay/components-tracker).
 

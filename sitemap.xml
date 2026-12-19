@@ -270,28 +270,28 @@
 
   <!-- Competitions -->
   <url>
-    <loc>https://makerworkslab.in/competetions/coolest/</loc>
+    <loc>https://makerworkslab.in/competitions/coolest/</loc>
     <lastmod>2026-03-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://makerworkslab.in/competetions/wro/</loc>
+    <loc>https://makerworkslab.in/competitions/wro/</loc>
     <lastmod>2026-03-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://makerworkslab.in/competetions/vex/</loc>
+    <loc>https://makerworkslab.in/competitions/vex/</loc>
     <lastmod>2026-03-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://makerworkslab.in/competetions/mekathalon/</loc>
+    <loc>https://makerworkslab.in/competitions/mekathalon/</loc>
     <lastmod>2026-03-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -311,5 +311,80 @@
     <loc>https://makerworkslab.in/visit/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/agricultural-robots-cultivating-the-future-of-farming-in-ind.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/ai-powered-drones-the-future-is-flying-high.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/autonomous-vehicles-driving-the-future-of-robotics-ai.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/cobots-your-future-teammate-in-the-world-of-robotics-stem.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/computer-vision-for-robotics-giving-robots-the-gift-of-sight.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/humanoid-robots-ai-the-future-walking-among-us.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/industrial-robotics-automation-powering-modern-manufacturing.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/reinforcement-learning-how-robots-learn-like-us.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/robot-ethics-safety-building-a-responsible-robotic-future.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/robots-in-scrubs-how-ai-and-automation-are-healing-india.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/space-robotics-your-robotic-journey-to-the-stars.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/squishy-wonders-dive-into-the-world-of-soft-robotics-with-ma.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/swarm-robotics-the-power-of-many-little-robots-working-toget.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/the-brains-behind-the-bots-exploring-ai-in-robotics-with-mak.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://makerworkslab.in/blog/warehouse-wonders-how-robots-power-indias-logistics-future.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

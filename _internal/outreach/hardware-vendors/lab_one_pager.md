@@ -57,6 +57,6 @@ MakerWorks can receive shipments in Mumbai. If direct international shipping is 
 
 - Website: https://makerworkslab.in
 - About: https://makerworkslab.in/about/
-- VEX page: https://makerworkslab.in/competetions/vex/
-- WRO page: https://makerworkslab.in/competetions/wro/
+- VEX page: https://makerworkslab.in/competitions/vex/
+- WRO page: https://makerworkslab.in/competitions/wro/
 - Gallery: https://makerworkslab.in/gallery/
