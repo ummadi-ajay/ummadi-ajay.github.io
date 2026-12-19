@@ -48,7 +48,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-  <script src="components.js?v=4" defer></script>
+  <script src="components.js?v=5" defer></script>
 
   <!-- Schema Markup -->
   <script type="application/ld+json">
@@ -195,9 +195,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/theme.css?v=1">
+    <link rel="stylesheet" href="/theme.css?v=2">
 </head>
 
 <body>
@@ -208,10 +208,10 @@
     :root {
         --nav-glass-bg: rgba(255, 255, 255, 0.88);
         --nav-glass-scrolled: rgba(255, 255, 255, 0.96);
-        --primary-gradient: linear-gradient(135deg, #c2410c 0%, #c2410c 100%);
-        --text-primary: #161412;
-        --text-secondary: #57534e;
-        --text-muted: #78716c;
+        --primary-gradient: linear-gradient(135deg, #e65100 0%, #e65100 100%);
+        --text-primary: #0b1f3a;
+        --text-secondary: #2b3a52;
+        --text-muted: #4a5a73;
     }
 
     .navbar-ultra {
@@ -254,7 +254,7 @@
     }
 
     .brand-title {
-        color: #161412;
+        color: #0b1f3a;
         font-weight: 800;
         font-family: 'Inter', sans-serif;
         letter-spacing: -0.02em;
@@ -264,7 +264,7 @@
     }
 
     .navbar-brand:hover .brand-title {
-        color: #c2410c;
+        color: #e65100;
     }
 
     /* Top-Level Nav Links */
@@ -285,13 +285,13 @@
     }
 
     .navbar-ultra .nav-link:hover {
-        color: #c2410c !important;
-        background: rgba(194, 65, 12, 0.06);
+        color: #e65100 !important;
+        background: rgba(230, 81, 0, 0.06);
     }
 
     .navbar-ultra .nav-link.active {
-        color: #c2410c !important;
-        background: rgba(194, 65, 12, 0.08);
+        color: #e65100 !important;
+        background: rgba(230, 81, 0, 0.08);
         font-weight: 700;
     }
 
@@ -357,7 +357,7 @@
     .dropdown-menu {
         border: 1px solid rgba(0, 0, 0, 0.06);
         border-radius: 18px;
-        box-shadow: 0 20px 40px -10px rgba(22, 20, 18, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.04);
+        box-shadow: 0 20px 40px -10px rgba(11, 31, 58, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.04);
         padding: 0.6rem;
         background: rgba(255, 255, 255, 0.95);
         backdrop-filter: blur(24px);
@@ -368,7 +368,7 @@
     .dropdown-item {
         border-radius: 12px;
         padding: 0.65rem 0.85rem;
-        color: #161412;
+        color: #0b1f3a;
         display: flex;
         align-items: center;
         gap: 12px;
@@ -383,22 +383,22 @@
 
     .dropdown-item:hover,
     .dropdown-item:focus {
-        background: rgba(194, 65, 12, 0.06);
-        color: #c2410c;
+        background: rgba(230, 81, 0, 0.06);
+        color: #e65100;
         transform: translateX(3px);
     }
 
     .dropdown-item.active {
-        background: rgba(194, 65, 12, 0.08);
-        color: #c2410c;
+        background: rgba(230, 81, 0, 0.08);
+        color: #e65100;
     }
 
     .dropdown-item .item-icon {
         width: 34px;
         height: 34px;
         border-radius: 9px;
-        background: #f3efe9;
-        color: #57534e;
+        background: #eef2f8;
+        color: #2b3a52;
         display: inline-flex;
         align-items: center;
         justify-content: center;
@@ -410,7 +410,7 @@
     .dropdown-item:hover .item-icon {
         background: var(--primary-gradient);
         color: #ffffff;
-        box-shadow: 0 4px 10px rgba(194, 65, 12, 0.25);
+        box-shadow: 0 4px 10px rgba(230, 81, 0, 0.25);
     }
 
     .dropdown-item .item-info {
@@ -452,7 +452,7 @@
         border-radius: 9999px;
         border: none;
         text-decoration: none !important;
-        box-shadow: 0 4px 14px rgba(194, 65, 12, 0.32);
+        box-shadow: 0 4px 14px rgba(230, 81, 0, 0.32);
         transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         white-space: nowrap;
         position: relative;
@@ -472,7 +472,7 @@
 
     .btn-navbar-cta:hover {
         transform: translateY(-1px);
-        box-shadow: 0 8px 22px rgba(194, 65, 12, 0.42);
+        box-shadow: 0 8px 22px rgba(230, 81, 0, 0.42);
         color: #ffffff !important;
     }
 
@@ -496,7 +496,7 @@
     /* Mobile Toggler */
     .menu-toggler {
         border: none;
-        background: rgba(194, 65, 12, 0.08);
+        background: rgba(230, 81, 0, 0.08);
         width: 40px;
         height: 40px;
         border-radius: 10px;
@@ -514,14 +514,14 @@
 
     .menu-toggler:focus {
         outline: none;
-        box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.2);
+        box-shadow: 0 0 0 3px rgba(230, 81, 0, 0.2);
     }
 
     .menu-toggler span {
         display: block;
         width: 18px;
         height: 2px;
-        background: #c2410c;
+        background: #e65100;
         transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
         border-radius: 4px;
         transform-origin: center;
@@ -604,15 +604,15 @@
             font-size: 1rem !important;
             padding: 0.75rem 1rem !important;
             border-radius: 12px;
-            color: #161412 !important;
+            color: #0b1f3a !important;
             font-weight: 600;
             background: transparent;
         }
 
         .navbar-ultra .nav-link:hover,
         .navbar-ultra .nav-link.active {
-            background: #f6ede4 !important;
-            color: #c2410c !important;
+            background: #fff1e6 !important;
+            color: #e65100 !important;
         }
 
         .dropdown-menu {
@@ -621,9 +621,9 @@
             float: none;
             width: 100%;
             transform: none !important;
-            background: #faf8f5 !important;
+            background: #f7f9fc !important;
             box-shadow: none;
-            border: 1px solid #e7e1d8;
+            border: 1px solid #d5dce8;
             margin: 0.35rem 0 0.6rem 0 !important;
             padding: 0.5rem !important;
             border-radius: 14px;
@@ -858,10 +858,10 @@
       <div class="hero-shapes position-absolute w-100 h-100 top-0 start-0 overflow-hidden"
         style="z-index: 0; pointer-events: none;">
         <div class="position-absolute"
-          style="width: 500px; height: 500px; background: radial-gradient(circle, rgba(194, 65, 12, 0.15) 0%, transparent 70%); top: -100px; left: -100px; border-radius: 50%; filter: blur(60px); animation: float 8s ease-in-out infinite;">
+          style="width: 500px; height: 500px; background: radial-gradient(circle, rgba(230, 81, 0, 0.15) 0%, transparent 70%); top: -100px; left: -100px; border-radius: 50%; filter: blur(60px); animation: float 8s ease-in-out infinite;">
         </div>
         <div class="position-absolute"
-          style="width: 400px; height: 400px; background: radial-gradient(circle, rgba(22, 20, 18, 0.1) 0%, transparent 70%); bottom: -50px; right: -50px; border-radius: 50%; filter: blur(60px); animation: float 10s ease-in-out infinite reverse;">
+          style="width: 400px; height: 400px; background: radial-gradient(circle, rgba(11, 31, 58, 0.1) 0%, transparent 70%); bottom: -50px; right: -50px; border-radius: 50%; filter: blur(60px); animation: float 10s ease-in-out infinite reverse;">
         </div>
       </div>
 
@@ -884,19 +884,19 @@
           </section>
 
     <section id="physical-ai-featured" class="py-5"
-      style="background: #ffffff; color: #161412; overflow: hidden; position: relative;">
+      style="background: #ffffff; color: #0b1f3a; overflow: hidden; position: relative;">
       
       <!-- Premium Background Glows -->
-      <div style="position: absolute; top: -150px; left: -150px; width: 500px; height: 500px; background: radial-gradient(circle, rgba(194, 65, 12, 0.08) 0%, transparent 70%); border-radius: 50%; z-index: 0; pointer-events: none;"></div>
-      <div style="position: absolute; bottom: -150px; right: -150px; width: 600px; height: 600px; background: radial-gradient(circle, rgba(194, 65, 12, 0.06) 0%, transparent 70%); border-radius: 50%; z-index: 0; pointer-events: none;"></div>
+      <div style="position: absolute; top: -150px; left: -150px; width: 500px; height: 500px; background: radial-gradient(circle, rgba(230, 81, 0, 0.08) 0%, transparent 70%); border-radius: 50%; z-index: 0; pointer-events: none;"></div>
+      <div style="position: absolute; bottom: -150px; right: -150px; width: 600px; height: 600px; background: radial-gradient(circle, rgba(230, 81, 0, 0.06) 0%, transparent 70%); border-radius: 50%; z-index: 0; pointer-events: none;"></div>
 
       <div class="container position-relative py-5 z-1">
         <!-- Theory Row (Text on left, Features & Actions on right) -->
         <div class="row align-items-center g-5 mb-5">
           <div class="col-lg-6" data-aos="fade-right">
-            <span class="section-tag mb-3 d-inline-block" style="background: linear-gradient(135deg, #c2410c, #c2410c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Physical AI Lab</span>
+            <span class="section-tag mb-3 d-inline-block" style="background: linear-gradient(135deg, #e65100, #e65100); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Physical AI Lab</span>
             <h2 class="display-4 fw-800 mb-4"
-              style="font-family: 'Inter', sans-serif; letter-spacing: -1px; line-height: 1.15;">AI that <span style="background: linear-gradient(135deg, #c2410c, #c2410c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Moves, Sees, and Learns.</span></h2>
+              style="font-family: 'Inter', sans-serif; letter-spacing: -1px; line-height: 1.15;">AI that <span style="background: linear-gradient(135deg, #e65100, #e65100); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Moves, Sees, and Learns.</span></h2>
             <p class="fs-5 mb-0 text-muted" style="line-height: 1.7;">At MakerWorks Lab, AI does not stop at prompts and screens. Students work at
               the intersection of models, sensors, actuators, cameras, robot arms, and open-source hardware using
               Hugging Face LeRobot, Reachy Mini, and OpenDuck Mini V2.</p>
@@ -935,7 +935,7 @@
 
             <div class="physical-ai-actions mt-4">
               <a href="https://wa.me/919137114223?text=Hi,%20I%20want%20to%20know%20more%20about%20MakerWorks%20Physical%20AI,%20LeRobot,%20Reachy%20Mini,%20and%20OpenDuck%20V2."
-                target="_blank" class="btn-premium btn-primary-mw physical-ai-action" style="grid-column: span 2; font-size: 1rem; padding: 16px; background: linear-gradient(135deg, #c2410c, #c2410c); border: none; color: white; box-shadow: 0 10px 20px rgba(194, 65, 12, 0.2);">
+                target="_blank" class="btn-premium btn-primary-mw physical-ai-action" style="grid-column: span 2; font-size: 1rem; padding: 16px; background: linear-gradient(135deg, #e65100, #e65100); border: none; color: white; box-shadow: 0 10px 20px rgba(230, 81, 0, 0.2);">
                 Ask About Physical AI (AI + Hardware) <i class="bi bi-whatsapp"></i>
               </a>
             </div>
@@ -1028,7 +1028,7 @@
           background: rgba(255, 255, 255, 0.8);
           backdrop-filter: blur(20px);
           -webkit-backdrop-filter: blur(20px);
-          border: 1px solid rgba(194, 65, 12, 0.08);
+          border: 1px solid rgba(230, 81, 0, 0.08);
           border-radius: 16px;
           transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
           box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
@@ -1036,8 +1036,8 @@
 
         .physical-ai-feature:hover {
           transform: translateY(-5px);
-          box-shadow: 0 15px 35px rgba(194, 65, 12, 0.08);
-          border-color: rgba(194, 65, 12, 0.3);
+          box-shadow: 0 15px 35px rgba(230, 81, 0, 0.08);
+          border-color: rgba(230, 81, 0, 0.3);
           background: #ffffff;
         }
 
@@ -1048,22 +1048,22 @@
           width: 50px;
           height: 50px;
           border-radius: 12px;
-          background: linear-gradient(135deg, rgba(194, 65, 12, 0.1), rgba(194, 65, 12, 0.1));
-          color: #c2410c;
+          background: linear-gradient(135deg, rgba(230, 81, 0, 0.1), rgba(230, 81, 0, 0.1));
+          color: #e65100;
           font-size: 1.4rem;
           transition: all 0.4s ease;
         }
 
         .physical-ai-feature:hover i {
-          background: linear-gradient(135deg, #c2410c, #c2410c);
+          background: linear-gradient(135deg, #e65100, #e65100);
           color: #ffffff;
           transform: scale(1.1) rotate(5deg);
-          box-shadow: 0 8px 15px rgba(194, 65, 12, 0.3);
+          box-shadow: 0 8px 15px rgba(230, 81, 0, 0.3);
         }
 
         .physical-ai-feature span {
           display: block;
-          color: #57534e;
+          color: #2b3a52;
           font-size: 0.88rem;
           font-weight: 700;
           line-height: 1.25;
@@ -1073,7 +1073,7 @@
 
         .physical-ai-feature strong {
           display: block;
-          color: #161412;
+          color: #0b1f3a;
           font-size: 1.15rem;
           line-height: 1.25;
           margin-top: 2px;
@@ -1106,16 +1106,16 @@
         }
 
         .action-secondary {
-          background: rgba(194, 65, 12, 0.03);
-          border: 1px solid rgba(194, 65, 12, 0.15);
-          color: #c2410c;
+          background: rgba(230, 81, 0, 0.03);
+          border: 1px solid rgba(230, 81, 0, 0.15);
+          color: #e65100;
         }
         .action-secondary:hover {
-          background: #c2410c;
+          background: #e65100;
           color: #ffffff;
-          border-color: #c2410c;
+          border-color: #e65100;
           transform: translateY(-2px);
-          box-shadow: 0 8px 20px rgba(194, 65, 12, 0.2);
+          box-shadow: 0 8px 20px rgba(230, 81, 0, 0.2);
         }
 
         .physical-ai-video-stack {
@@ -1132,7 +1132,7 @@
         .video-card-glow {
           position: absolute;
           top: 20px; left: -5px; right: -5px; bottom: -5px;
-          background: linear-gradient(135deg, rgba(194, 65, 12, 0.3), rgba(194, 65, 12, 0.2));
+          background: linear-gradient(135deg, rgba(230, 81, 0, 0.3), rgba(230, 81, 0, 0.2));
           filter: blur(25px);
           opacity: 0;
           border-radius: 24px;
@@ -1162,7 +1162,7 @@
         .video-card-wrapper:hover .physical-ai-video-card {
           transform: translateY(-10px);
           box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
-          border-color: rgba(194, 65, 12, 0.2);
+          border-color: rgba(230, 81, 0, 0.2);
         }
 
         .physical-ai-video-frame {
@@ -1191,13 +1191,13 @@
           font-family: 'Inter', sans-serif;
           font-weight: 800;
           font-size: 1.15rem;
-          color: #161412;
+          color: #0b1f3a;
           margin-bottom: 6px;
         }
 
         .video-card-desc {
           font-size: 0.92rem;
-          color: #57534e;
+          color: #2b3a52;
           margin-bottom: 0;
           line-height: 1.45;
         }
@@ -1227,10 +1227,10 @@
       <div class="container py-5">
         <div class="text-center mb-5" data-aos="fade-up">
           <span class="d-inline-block py-2 px-3 rounded-pill fw-bold text-uppercase mb-3"
-            style="background: #f6ede4; color: #c2410c; font-size: 0.75rem; letter-spacing: 2px;">
+            style="background: #fff1e6; color: #e65100; font-size: 0.75rem; letter-spacing: 2px;">
             Curriculum
           </span>
-          <h2 class="display-4 fw-bold mb-3" style="font-family: 'Inter', sans-serif; color: #161412;">
+          <h2 class="display-4 fw-bold mb-3" style="font-family: 'Inter', sans-serif; color: #0b1f3a;">
             Programs for the Next Gen
           </h2>
           <p class="text-muted fs-5 mx-auto" style="max-width: 700px;">
@@ -1243,11 +1243,11 @@
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
             <div class="program-overview-card h-100 p-4 rounded-5 d-flex flex-column position-relative"
               onclick="window.location.href='/programs/beginner/';"
-              style="cursor: pointer; background: linear-gradient(135deg, rgba(194, 65, 12, 0.03) 0%, #ffffff 50%); border: 2px solid #f6ede4; box-shadow: 0 4px 20px rgba(0,0,0,0.02);">
+              style="cursor: pointer; background: linear-gradient(135deg, rgba(230, 81, 0, 0.03) 0%, #ffffff 50%); border: 2px solid #fff1e6; box-shadow: 0 4px 20px rgba(0,0,0,0.02);">
 
               <div class="program-card-top mb-4 d-flex justify-content-between align-items-start">
                 <div class="p-3 rounded-4 d-flex align-items-center justify-content-center"
-                  style="background: #fff; width: 64px; height: 64px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border: 1px solid #f3efe9;">
+                  style="background: #fff; width: 64px; height: 64px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border: 1px solid #eef2f8;">
                   <i class="bi bi-lightbulb-fill fs-3 text-primary"></i>
                 </div>
               </div>
@@ -1257,7 +1257,7 @@
                 coding, electronics, 3D design, and playful AI exploration.</p>
 
               <div class="program-card-meta program-card-meta--single-row"
-                style="--meta-bg: #faf8f5; --meta-color: #9a3412; --meta-icon: #c2410c;">
+                style="--meta-bg: #f7f9fc; --meta-color: #b33f00; --meta-icon: #e65100;">
                 <span><i class="bi bi-person-check"></i> Ages 8 - 10</span>
                 <span><i class="bi bi-lightning-charge"></i> No prior</span>
                 <span><i class="bi bi-diagram-3"></i> 1:1</span>
@@ -1273,35 +1273,35 @@
 
               <ul class="program-feature-list list-unstyled mb-4 d-flex flex-column gap-2 flex-grow-1">
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Micro:bit coding and electronics</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Ground robots and autonomous robots</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Wireless controlled robots</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">3D design with TinkerCAD</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Fabrication tools: cutting and drilling</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Soldering basics</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Capstone project build</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">VEX, Mekathlon and Coolest Projects participation</span>
                 </li>
               </ul>
@@ -1309,8 +1309,8 @@
               <div class="mt-auto">
                 <a href="/programs/beginner/"
                   class="btn w-100 rounded-pill fw-bold py-3 icon-link justify-content-center"
-                  style="background: #f6ede4; color: #c2410c; border: none; transition: all 0.2s;"
-                  onmouseover="this.style.background='#ead7c7'" onmouseout="this.style.background='#f6ede4'">
+                  style="background: #fff1e6; color: #e65100; border: none; transition: all 0.2s;"
+                  onmouseover="this.style.background='#ffd9bf'" onmouseout="this.style.background='#fff1e6'">
                   View Details <i class="bi bi-arrow-right"></i>
                 </a>
               </div>
@@ -1321,15 +1321,15 @@
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
             <div class="program-overview-card h-100 p-4 rounded-5 d-flex flex-column position-relative"
               onclick="window.location.href='/programs/intermediate/';"
-              style="cursor: pointer; background: linear-gradient(135deg, rgba(194, 65, 12, 0.03) 0%, #ffffff 50%); border: 2px solid #f6ede4; box-shadow: 0 4px 20px rgba(0,0,0,0.02);">
+              style="cursor: pointer; background: linear-gradient(135deg, rgba(230, 81, 0, 0.03) 0%, #ffffff 50%); border: 2px solid #fff1e6; box-shadow: 0 4px 20px rgba(0,0,0,0.02);">
 
               <div class="program-card-top mb-4 d-flex justify-content-between align-items-start">
                 <div class="p-3 rounded-4 d-flex align-items-center justify-content-center"
-                  style="background: #fff; width: 64px; height: 64px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border: 1px solid #f3efe9;">
-                  <i class="bi bi-gear-wide-connected fs-3" style="color: #9a3412;"></i>
+                  style="background: #fff; width: 64px; height: 64px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border: 1px solid #eef2f8;">
+                  <i class="bi bi-gear-wide-connected fs-3" style="color: #b33f00;"></i>
                 </div>
                 <span class="badge rounded-pill px-3 py-2 fw-bold"
-                  style="background: #f6ede4; color: #9a3412; font-size: 0.75rem;">
+                  style="background: #fff1e6; color: #b33f00; font-size: 0.75rem;">
                   POPULAR
                 </span>
               </div>
@@ -1339,7 +1339,7 @@
                 Arduino, electronics, Python, MicroPython, Raspberry Pi, AI, and CAD.</p>
 
               <div class="program-card-meta program-card-meta--single-row"
-                style="--meta-bg: #faf8f5; --meta-color: #9a3412; --meta-icon: #9a3412;">
+                style="--meta-bg: #f7f9fc; --meta-color: #b33f00; --meta-icon: #b33f00;">
                 <span><i class="bi bi-person-check"></i> Ages 11 - 14</span>
                 <span><i class="bi bi-diagram-3"></i> 1:1</span>
                 <span><i class="bi bi-cpu"></i> Engineering track</span>
@@ -1355,35 +1355,35 @@
 
               <ul class="program-feature-list list-unstyled mb-4 d-flex flex-column gap-2 flex-grow-1">
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #9a3412; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Arduino and Python certification pathways</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #9a3412; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Arduino and Arduino (C++) programming</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #9a3412; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Raspberry Pi based robotics</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #9a3412; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Teachable Machine AI</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #9a3412; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">TinkerCAD to Fusion or AutoCAD</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #9a3412; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">IoT and embedded projects</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #9a3412; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">VEX, WRO, FTC and Coolest Projects</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #9a3412; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #b33f00; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">ISEF and IRIS project preparation</span>
                 </li>
               </ul>
@@ -1391,8 +1391,8 @@
               <div class="mt-auto">
                 <a href="/programs/intermediate/"
                   class="btn w-100 rounded-pill fw-bold py-3 icon-link justify-content-center"
-                  style="background: #f6ede4; color: #9a3412; border: none; transition: all 0.2s;"
-                  onmouseover="this.style.background='#ead7c7'" onmouseout="this.style.background='#f6ede4'">
+                  style="background: #fff1e6; color: #b33f00; border: none; transition: all 0.2s;"
+                  onmouseover="this.style.background='#ffd9bf'" onmouseout="this.style.background='#fff1e6'">
                   View Details <i class="bi bi-arrow-right"></i>
                 </a>
               </div>
@@ -1403,12 +1403,12 @@
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
             <div class="program-overview-card h-100 p-4 rounded-5 d-flex flex-column position-relative"
               onclick="window.location.href='/programs/portfolio/';"
-              style="cursor: pointer; background: linear-gradient(135deg, rgba(194, 65, 12, 0.03) 0%, #ffffff 50%); border: 2px solid #f6ede4; box-shadow: 0 4px 20px rgba(0,0,0,0.02);">
+              style="cursor: pointer; background: linear-gradient(135deg, rgba(230, 81, 0, 0.03) 0%, #ffffff 50%); border: 2px solid #fff1e6; box-shadow: 0 4px 20px rgba(0,0,0,0.02);">
 
               <div class="program-card-top mb-4 d-flex justify-content-between align-items-start">
                 <div class="p-3 rounded-4 d-flex align-items-center justify-content-center"
-                  style="background: #fff; width: 64px; height: 64px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border: 1px solid #f3efe9;">
-                  <i class="bi bi-rocket-takeoff-fill fs-3" style="color: #c2410c;"></i>
+                  style="background: #fff; width: 64px; height: 64px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border: 1px solid #eef2f8;">
+                  <i class="bi bi-rocket-takeoff-fill fs-3" style="color: #e65100;"></i>
                 </div>
               </div>
 
@@ -1417,7 +1417,7 @@
                 robotics, AI, CAD, electronics, and competition work into visible proof.</p>
 
               <div class="program-card-meta program-card-meta--single-row"
-                style="--meta-bg: #fff1f2; --meta-color: #9f1239; --meta-icon: #c2410c;">
+                style="--meta-bg: #fff1f2; --meta-color: #9f1239; --meta-icon: #e65100;">
                 <span><i class="bi bi-person-check"></i> Grade 8+</span>
                 <span><i class="bi bi-diagram-3"></i> 1:1 roadmap</span>
                 <span><i class="bi bi-folder-check"></i> Ivy League portfolio proof</span>
@@ -1433,31 +1433,31 @@
 
               <ul class="program-feature-list list-unstyled mb-4 d-flex flex-column gap-2 flex-grow-1">
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Project portfolio pages</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Demo-ready prototypes</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Build logs and technical writing</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Competition and hackathon prep</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Capstone direction and polish</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">Presentation-ready demos</span>
                 </li>
                 <li class="d-flex align-items-center gap-2">
-                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #c2410c; font-size: 1rem;"></i>
+                  <i class="bi bi-check-circle-fill flex-shrink-0" style="color: #e65100; font-size: 1rem;"></i>
                   <span class="text-secondary small fw-medium">WRO, IRIS, FTC and more olympiads</span>
                 </li>
               </ul>
@@ -1465,8 +1465,8 @@
               <div class="mt-auto">
                 <a href="/programs/portfolio/"
                   class="btn w-100 rounded-pill fw-bold py-3 icon-link justify-content-center"
-                  style="background: #f6ede4; color: #c2410c; border: none; transition: all 0.2s;"
-                  onmouseover="this.style.background='#fecdd3'" onmouseout="this.style.background='#f6ede4'">
+                  style="background: #fff1e6; color: #e65100; border: none; transition: all 0.2s;"
+                  onmouseover="this.style.background='#fecdd3'" onmouseout="this.style.background='#fff1e6'">
                   View Details <i class="bi bi-arrow-right"></i>
                 </a>
               </div>
@@ -1479,13 +1479,13 @@
     <section id="competitions" style="position: relative; overflow: hidden;">
       <!-- Animated Background -->
       <div
-        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, rgba(194, 65, 12, 0.03) 0%, rgba(22, 20, 18, 0.03) 100%); z-index: 0;">
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, rgba(230, 81, 0, 0.03) 0%, rgba(11, 31, 58, 0.03) 100%); z-index: 0;">
       </div>
 
       <div class="container" style="position: relative; z-index: 1;">
         <div class="section-header text-center" data-aos="fade-up">
           <span class="section-tag"
-            style="background: linear-gradient(135deg, #c2410c, #161412); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Global
+            style="background: linear-gradient(135deg, #e65100, #0b1f3a); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Global
             Stage</span>
           <h2 class="section-title">Where we shine.</h2>
           <p class="fs-5 text-muted mb-0" style="max-width: 700px; margin: 0 auto;">Competing at the highest levels of
@@ -1496,15 +1496,15 @@
           <!-- Coolest Projects -->
           <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
             <div class="competition-card h-100" onclick="window.location.href='/competitions/coolest/';"
-              style="background: linear-gradient(135deg, rgba(194, 65, 12, 0.05) 0%, rgba(255, 255, 255, 0.95) 50%); border: 2px solid rgba(194, 65, 12, 0.1); border-radius: 28px; padding: 35px; position: relative; overflow: hidden; transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer;">
+              style="background: linear-gradient(135deg, rgba(230, 81, 0, 0.05) 0%, rgba(255, 255, 255, 0.95) 50%); border: 2px solid rgba(230, 81, 0, 0.1); border-radius: 28px; padding: 35px; position: relative; overflow: hidden; transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer;">
               <!-- Gradient Border Effect -->
               <div
-                style="position: absolute; top: -2px; left: -2px; right: -2px; bottom: -2px; background: linear-gradient(135deg, #c2410c, #161412); border-radius: 28px; opacity: 0; transition: opacity 0.6s ease; z-index: -1;">
+                style="position: absolute; top: -2px; left: -2px; right: -2px; bottom: -2px; background: linear-gradient(135deg, #e65100, #0b1f3a); border-radius: 28px; opacity: 0; transition: opacity 0.6s ease; z-index: -1;">
               </div>
 
               <!-- Logo Container -->
               <div
-                style="background: white; border-radius: 16px; padding: 15px; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(194, 65, 12, 0.1);">
+                style="background: white; border-radius: 16px; padding: 15px; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(230, 81, 0, 0.1);">
                 <img src="images/coolest.webp" alt="Coolest Projects"
                   style="height: 50px; object-fit: contain; display: block;">
               </div>
@@ -1514,18 +1514,18 @@
 
               <!-- Premium Badge -->
               <div
-                style="display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, rgba(194, 65, 12, 0.15), rgba(194, 65, 12, 0.08)); backdrop-filter: blur(10px); border: 1.5px solid rgba(194, 65, 12, 0.3); border-radius: 100px; padding: 8px 18px; margin-bottom: 20px;">
-                <i class="bi bi-star-fill" style="color: #c2410c; font-size: 1rem;"></i>
-                <span style="color: #c2410c; font-weight: 700; font-size: 0.75rem; letter-spacing: 1px;">JUDGES' FAVOURITE</span>
+                style="display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, rgba(230, 81, 0, 0.15), rgba(230, 81, 0, 0.08)); backdrop-filter: blur(10px); border: 1.5px solid rgba(230, 81, 0, 0.3); border-radius: 100px; padding: 8px 18px; margin-bottom: 20px;">
+                <i class="bi bi-star-fill" style="color: #e65100; font-size: 1rem;"></i>
+                <span style="color: #e65100; font-weight: 700; font-size: 0.75rem; letter-spacing: 1px;">JUDGES' FAVOURITE</span>
               </div>
 
-              <p class="bento-text" style="font-size: 0.95rem; line-height: 1.7; color: #57534e; margin-bottom: 24px;">A
+              <p class="bento-text" style="font-size: 0.95rem; line-height: 1.7; color: #2b3a52; margin-bottom: 24px;">A
                 global technology showcase for young people. Students display their innovative projects and digital
                 creations to the world.</p>
 
               <!-- Premium Button -->
               <a href="/competitions/coolest/" class="competition-link"
-                style="display: inline-flex; align-items: center; gap: 8px; color: #c2410c; font-weight: 700; text-decoration: none; padding: 12px 24px; background: rgba(194, 65, 12, 0.08); border-radius: 100px; transition: all 0.4s ease; font-size: 0.9rem;">
+                style="display: inline-flex; align-items: center; gap: 8px; color: #e65100; font-weight: 700; text-decoration: none; padding: 12px 24px; background: rgba(230, 81, 0, 0.08); border-radius: 100px; transition: all 0.4s ease; font-size: 0.9rem;">
                 Learn More
                 <i class="bi bi-arrow-right" style="transition: transform 0.4s ease;"></i>
               </a>
@@ -1535,15 +1535,15 @@
           <!-- WRO -->
           <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
             <div class="competition-card h-100" onclick="window.location.href='/competitions/wro/';"
-              style="background: linear-gradient(135deg, rgba(22, 20, 18, 0.05) 0%, rgba(255, 255, 255, 0.95) 50%); border: 2px solid rgba(22, 20, 18, 0.1); border-radius: 28px; padding: 35px; position: relative; overflow: hidden; transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer;">
+              style="background: linear-gradient(135deg, rgba(11, 31, 58, 0.05) 0%, rgba(255, 255, 255, 0.95) 50%); border: 2px solid rgba(11, 31, 58, 0.1); border-radius: 28px; padding: 35px; position: relative; overflow: hidden; transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer;">
               <!-- Gradient Border Effect -->
               <div
-                style="position: absolute; top: -2px; left: -2px; right: -2px; bottom: -2px; background: linear-gradient(135deg, #161412, #c2410c); border-radius: 28px; opacity: 0; transition: opacity 0.6s ease; z-index: -1;">
+                style="position: absolute; top: -2px; left: -2px; right: -2px; bottom: -2px; background: linear-gradient(135deg, #0b1f3a, #e65100); border-radius: 28px; opacity: 0; transition: opacity 0.6s ease; z-index: -1;">
               </div>
 
               <!-- Logo Container -->
               <div
-                style="background: white; border-radius: 16px; padding: 15px; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(22, 20, 18, 0.1);">
+                style="background: white; border-radius: 16px; padding: 15px; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(11, 31, 58, 0.1);">
                 <img src="images/wro_logo.webp" alt="WRO" style="height: 50px; object-fit: contain; display: block;">
               </div>
 
@@ -1557,13 +1557,13 @@
                   MEDAL</span>
               </div>
 
-              <p class="bento-text" style="font-size: 0.95rem; line-height: 1.7; color: #57534e; margin-bottom: 24px;">A
+              <p class="bento-text" style="font-size: 0.95rem; line-height: 1.7; color: #2b3a52; margin-bottom: 24px;">A
                 global robotics competition fostering creativity and problem-solving through challenging robotics
                 categories.</p>
 
               <!-- Premium Button -->
               <a href="/competitions/wro/" class="competition-link"
-                style="display: inline-flex; align-items: center; gap: 8px; color: #161412; font-weight: 700; text-decoration: none; padding: 12px 24px; background: rgba(22, 20, 18, 0.08); border-radius: 100px; transition: all 0.4s ease; font-size: 0.9rem;">
+                style="display: inline-flex; align-items: center; gap: 8px; color: #0b1f3a; font-weight: 700; text-decoration: none; padding: 12px 24px; background: rgba(11, 31, 58, 0.08); border-radius: 100px; transition: all 0.4s ease; font-size: 0.9rem;">
                 Learn More
                 <i class="bi bi-arrow-right" style="transition: transform 0.4s ease;"></i>
               </a>
@@ -1573,15 +1573,15 @@
           <!-- VEX IQ -->
           <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
             <div class="competition-card h-100" onclick="window.location.href='/competitions/vex/';"
-              style="background: linear-gradient(135deg, rgba(194, 65, 12, 0.05) 0%, rgba(255, 255, 255, 0.95) 50%); border: 2px solid rgba(194, 65, 12, 0.1); border-radius: 28px; padding: 35px; position: relative; overflow: hidden; transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer;">
+              style="background: linear-gradient(135deg, rgba(230, 81, 0, 0.05) 0%, rgba(255, 255, 255, 0.95) 50%); border: 2px solid rgba(230, 81, 0, 0.1); border-radius: 28px; padding: 35px; position: relative; overflow: hidden; transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer;">
               <!-- Gradient Border Effect -->
               <div
-                style="position: absolute; top: -2px; left: -2px; right: -2px; bottom: -2px; background: linear-gradient(135deg, #c2410c, #c2410c); border-radius: 28px; opacity: 0; transition: opacity 0.6s ease; z-index: -1;">
+                style="position: absolute; top: -2px; left: -2px; right: -2px; bottom: -2px; background: linear-gradient(135deg, #e65100, #e65100); border-radius: 28px; opacity: 0; transition: opacity 0.6s ease; z-index: -1;">
               </div>
 
               <!-- Logo Container -->
               <div
-                style="background: white; border-radius: 16px; padding: 15px; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(194, 65, 12, 0.1);">
+                style="background: white; border-radius: 16px; padding: 15px; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(230, 81, 0, 0.1);">
                 <img src="images/vex_iq_logo.webp" alt="VEX IQ"
                   style="height: 50px; object-fit: contain; display: block;">
               </div>
@@ -1590,18 +1590,18 @@
 
               <!-- Premium Badge -->
               <div
-                style="display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, rgba(194, 65, 12, 0.15), rgba(194, 65, 12, 0.08)); backdrop-filter: blur(10px); border: 1.5px solid rgba(194, 65, 12, 0.3); border-radius: 100px; padding: 8px 18px; margin-bottom: 20px;">
-                <i class="bi bi-star-fill" style="color: #c2410c; font-size: 1rem;"></i>
-                <span style="color: #c2410c; font-weight: 700; font-size: 0.75rem; letter-spacing: 1px;">2ND
+                style="display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, rgba(230, 81, 0, 0.15), rgba(230, 81, 0, 0.08)); backdrop-filter: blur(10px); border: 1.5px solid rgba(230, 81, 0, 0.3); border-radius: 100px; padding: 8px 18px; margin-bottom: 20px;">
+                <i class="bi bi-star-fill" style="color: #e65100; font-size: 1rem;"></i>
+                <span style="color: #e65100; font-weight: 700; font-size: 0.75rem; letter-spacing: 1px;">2ND
                   PLACE</span>
               </div>
 
-              <p class="bento-text" style="font-size: 0.95rem; line-height: 1.7; color: #57534e; margin-bottom: 24px;">
+              <p class="bento-text" style="font-size: 0.95rem; line-height: 1.7; color: #2b3a52; margin-bottom: 24px;">
                 Middle school students design, build, and program robots for game-based engineering challenges.</p>
 
               <!-- Premium Button -->
               <a href="/competitions/vex/" class="competition-link"
-                style="display: inline-flex; align-items: center; gap: 8px; color: #c2410c; font-weight: 700; text-decoration: none; padding: 12px 24px; background: rgba(194, 65, 12, 0.08); border-radius: 100px; transition: all 0.4s ease; font-size: 0.9rem;">
+                style="display: inline-flex; align-items: center; gap: 8px; color: #e65100; font-weight: 700; text-decoration: none; padding: 12px 24px; background: rgba(230, 81, 0, 0.08); border-radius: 100px; transition: all 0.4s ease; font-size: 0.9rem;">
                 Learn More
                 <i class="bi bi-arrow-right" style="transition: transform 0.4s ease;"></i>
               </a>
@@ -1614,7 +1614,7 @@
               style="background: linear-gradient(135deg, rgba(220, 53, 69, 0.05) 0%, rgba(255, 255, 255, 0.95) 50%); border: 2px solid rgba(220, 53, 69, 0.1); border-radius: 28px; padding: 35px; position: relative; overflow: hidden; transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer;">
               <!-- Gradient Border Effect -->
               <div
-                style="position: absolute; top: -2px; left: -2px; right: -2px; bottom: -2px; background: linear-gradient(135deg, #dc3545, #161412); border-radius: 28px; opacity: 0; transition: opacity 0.6s ease; z-index: -1;">
+                style="position: absolute; top: -2px; left: -2px; right: -2px; bottom: -2px; background: linear-gradient(135deg, #dc3545, #0b1f3a); border-radius: 28px; opacity: 0; transition: opacity 0.6s ease; z-index: -1;">
               </div>
 
               <!-- Logo Container -->
@@ -1634,7 +1634,7 @@
                   UP</span>
               </div>
 
-              <p class="bento-text" style="font-size: 0.95rem; line-height: 1.7; color: #57534e; margin-bottom: 24px;">
+              <p class="bento-text" style="font-size: 0.95rem; line-height: 1.7; color: #2b3a52; margin-bottom: 24px;">
                 An international science and robotics competition featuring line followers, racer robos, and soccer
                 bots.</p>
 
@@ -1656,7 +1656,7 @@
       <div class="container">
         <!-- Section Header -->
         <div class="section-header text-center mb-5" data-aos="fade-up">
-          <span class="section-tag" style="background: linear-gradient(135deg, #c2410c, #161412); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+          <span class="section-tag" style="background: linear-gradient(135deg, #e65100, #0b1f3a); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
             Ecosystem Access
           </span>
           <h2 class="section-title">Join the Builder's Network.</h2>
@@ -1744,21 +1744,21 @@
           </section>
 
     <!-- Community Events Section -->
-    <section id="community-events" class="py-5" style="background: #faf8f5; position: relative; overflow: hidden;">
+    <section id="community-events" class="py-5" style="background: #f7f9fc; position: relative; overflow: hidden;">
       <!-- Decorative Background Orbs -->
-      <div style="position: absolute; top: -50px; left: -50px; width: 300px; height: 300px; background: radial-gradient(circle, rgba(194, 65, 12, 0.15) 0%, transparent 70%); border-radius: 50%; z-index: 0;"></div>
-      <div style="position: absolute; bottom: -50px; right: -50px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(22, 20, 18, 0.1) 0%, transparent 70%); border-radius: 50%; z-index: 0;"></div>
+      <div style="position: absolute; top: -50px; left: -50px; width: 300px; height: 300px; background: radial-gradient(circle, rgba(230, 81, 0, 0.15) 0%, transparent 70%); border-radius: 50%; z-index: 0;"></div>
+      <div style="position: absolute; bottom: -50px; right: -50px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(11, 31, 58, 0.1) 0%, transparent 70%); border-radius: 50%; z-index: 0;"></div>
       
       <!-- Dot Pattern -->
-      <div style="position: absolute; inset: 0; background-image: radial-gradient(#c2410c 1.5px, transparent 1.5px); background-size: 35px 35px; opacity: 0.04; z-index: 0;"></div>
+      <div style="position: absolute; inset: 0; background-image: radial-gradient(#e65100 1.5px, transparent 1.5px); background-size: 35px 35px; opacity: 0.04; z-index: 0;"></div>
 
       <div class="container" style="position: relative; z-index: 1;">
         <!-- Section Header -->
         <div class="section-header text-center mb-5" data-aos="fade-up">
-          <span class="section-tag" style="background: linear-gradient(135deg, #c2410c, #c2410c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+          <span class="section-tag" style="background: linear-gradient(135deg, #e65100, #e65100); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
             Ecosystem
           </span>
-          <h2 class="section-title">We Host <span style="background: linear-gradient(135deg, #161412, #c2410c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Epic Events.</span></h2>
+          <h2 class="section-title">We Host <span style="background: linear-gradient(135deg, #0b1f3a, #e65100); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Epic Events.</span></h2>
           <p class="fs-5 text-muted mb-0" style="max-width: 700px; margin: 0 auto;">Join our workshops, hackathons, and community meetups to connect, learn, and build the future together.</p>
         </div>
 
@@ -1768,7 +1768,7 @@
             <div class="event-card-wrapper upcoming-event">
               <div class="event-card-glow"></div>
               <div class="text-center mb-4 position-relative z-1">
-                  <span class="badge px-4 py-2 rounded-pill fw-bold shadow-sm" style="background: linear-gradient(135deg, #c2410c, #c2410c); font-size: 0.85rem; letter-spacing: 0.5px;">
+                  <span class="badge px-4 py-2 rounded-pill fw-bold shadow-sm" style="background: linear-gradient(135deg, #e65100, #e65100); font-size: 0.85rem; letter-spacing: 0.5px;">
                       <i class="bi bi-rocket-takeoff-fill me-2"></i>Upcoming Event
                   </span>
               </div>
@@ -1817,19 +1817,19 @@
           </section>
 
     <section id="achievements"
-      style="background: linear-gradient(135deg, #faf8f5 0%, #f3efe9 100%); position: relative; overflow: hidden;">
+      style="background: linear-gradient(135deg, #f7f9fc 0%, #eef2f8 100%); position: relative; overflow: hidden;">
       <!-- Decorative Background Elements -->
       <div
-        style="position: absolute; top: -100px; right: -100px; width: 300px; height: 300px; background: radial-gradient(circle, rgba(194, 65, 12, 0.1) 0%, transparent 70%); border-radius: 50%; z-index: 0;">
+        style="position: absolute; top: -100px; right: -100px; width: 300px; height: 300px; background: radial-gradient(circle, rgba(230, 81, 0, 0.1) 0%, transparent 70%); border-radius: 50%; z-index: 0;">
       </div>
       <div
-        style="position: absolute; bottom: -150px; left: -150px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(22, 20, 18, 0.08) 0%, transparent 70%); border-radius: 50%; z-index: 0;">
+        style="position: absolute; bottom: -150px; left: -150px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(11, 31, 58, 0.08) 0%, transparent 70%); border-radius: 50%; z-index: 0;">
       </div>
 
       <div class="container" style="position: relative; z-index: 1;">
         <div class="section-header text-center" data-aos="fade-up">
           <span class="section-tag"
-            style="background: linear-gradient(135deg, #c2410c, #161412); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Proven
+            style="background: linear-gradient(135deg, #e65100, #0b1f3a); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Proven
             Impact</span>
           <h2 class="section-title">The Proof of Excellence.</h2>
           <p class="text-muted fs-5 mt-3" style="max-width: 700px; margin: 0 auto;">Championship victories that
@@ -1853,11 +1853,11 @@
           </div>
           <div class="col-md-3 col-6">
             <div class="text-center h-100 d-flex flex-column justify-content-center"
-              style="background: white; padding: 25px 15px; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.4s ease; border: 1px solid rgba(194, 65, 12, 0.2);">
+              style="background: white; padding: 25px 15px; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.4s ease; border: 1px solid rgba(230, 81, 0, 0.2);">
               <i class="bi bi-people-fill"
-                style="font-size: 2.22rem; background: linear-gradient(135deg, #c2410c, #c2410c); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 12px;"></i>
+                style="font-size: 2.22rem; background: linear-gradient(135deg, #e65100, #e65100); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 12px;"></i>
               <h3 class="fw-bold mb-0"
-                style="font-size: 2.8rem; background: linear-gradient(135deg, #c2410c, #c2410c); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: -1px;">
+                style="font-size: 2.8rem; background: linear-gradient(135deg, #e65100, #e65100); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: -1px;">
                 <span class="counter" data-target="25">0</span>+
               </h3>
               <p class="text-secondary fw-bold mb-0 mt-2 text-uppercase"
@@ -1866,11 +1866,11 @@
           </div>
           <div class="col-md-3 col-6">
             <div class="text-center h-100 d-flex flex-column justify-content-center"
-              style="background: white; padding: 25px 15px; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.4s ease; border: 1px solid rgba(22, 20, 18, 0.2);">
+              style="background: white; padding: 25px 15px; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.4s ease; border: 1px solid rgba(11, 31, 58, 0.2);">
               <i class="bi bi-flag-fill"
-                style="font-size: 2.22rem; background: linear-gradient(135deg, #161412, #2b2724); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 12px;"></i>
+                style="font-size: 2.22rem; background: linear-gradient(135deg, #0b1f3a, #16325c); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 12px;"></i>
               <h3 class="fw-bold mb-0"
-                style="font-size: 2.8rem; background: linear-gradient(135deg, #161412, #2b2724); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: -1px;">
+                style="font-size: 2.8rem; background: linear-gradient(135deg, #0b1f3a, #16325c); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: -1px;">
                 <span class="counter" data-target="4">0</span>
               </h3>
               <p class="text-secondary fw-bold mb-0 mt-2 text-uppercase"
@@ -1879,11 +1879,11 @@
           </div>
           <div class="col-md-3 col-6">
             <div class="text-center h-100 d-flex flex-column justify-content-center"
-              style="background: white; padding: 25px 15px; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.4s ease; border: 1px solid rgba(194, 65, 12, 0.2);">
+              style="background: white; padding: 25px 15px; border-radius: 24px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); transition: all 0.4s ease; border: 1px solid rgba(230, 81, 0, 0.2);">
               <i class="bi bi-star-fill"
-                style="font-size: 2.22rem; background: linear-gradient(135deg, #c2410c, #c2410c); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 12px;"></i>
+                style="font-size: 2.22rem; background: linear-gradient(135deg, #e65100, #e65100); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 12px;"></i>
               <h3 class="fw-bold mb-0"
-                style="font-size: 2.8rem; background: linear-gradient(135deg, #c2410c, #c2410c); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: -1px;">
+                style="font-size: 2.8rem; background: linear-gradient(135deg, #e65100, #e65100); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: -1px;">
                 <span class="counter" data-target="100">0</span>%
               </h3>
               <p class="text-secondary fw-bold mb-0 mt-2 text-uppercase"
@@ -1963,11 +1963,11 @@
           </section>
 
     <!-- Gallery Section -->
-    <section id="gallery" class="py-5" style="background: #faf8f5;">
+    <section id="gallery" class="py-5" style="background: #f7f9fc;">
       <div class="container">
         <div class="section-header text-center mb-5" data-aos="fade-up">
           <span class="section-tag"
-            style="background: linear-gradient(135deg, #c2410c, #c2410c); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Visual
+            style="background: linear-gradient(135deg, #e65100, #e65100); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Visual
             Journey</span>
           <h2 class="section-title fw-bold">Moments of Glory</h2>
           <p class="text-muted mt-2">Capturing the spirit of innovation and teamwork across our competitions.</p>
@@ -2238,7 +2238,7 @@
         <div class="col-lg-8" data-aos="fade-up">
           <a href="blog/warehouse-wonders-how-robots-power-indias-logistics-future.html" style="text-decoration: none; color: inherit;">
             <div class="blog-card-featured w-100 rounded-5 overflow-hidden shadow-lg position-relative d-flex flex-column"
-              style="background: linear-gradient(135deg, rgba(194, 65, 12, 0.08) 0%, rgba(194, 65, 12, 0.05) 100%); transition: all 0.4s ease;">
+              style="background: linear-gradient(135deg, rgba(230, 81, 0, 0.08) 0%, rgba(230, 81, 0, 0.05) 100%); transition: all 0.4s ease;">
               <!-- Featured Badge -->
               <div class="position-absolute top-0 start-0 p-4" style="z-index: 2;">
                 <span class="badge rounded-pill shadow-sm"
@@ -2259,7 +2259,7 @@
               <!-- Content -->
               <div class="blog-content position-relative p-4 p-md-5 mt-auto" style="z-index: 1;">
                 <div class="d-flex align-items-center gap-2 mb-3 flex-wrap">
-                  <span class="badge rounded-pill px-3 py-2 fw-semibold" style="background: linear-gradient(135deg, #c2410c, #2b2724); color: white;">
+                  <span class="badge rounded-pill px-3 py-2 fw-semibold" style="background: linear-gradient(135deg, #e65100, #16325c); color: white;">
                     <i class="bi bi-robot me-1"></i> Logistics
                   </span>
                   <span class="text-secondary small fw-medium ms-auto">
@@ -2283,19 +2283,19 @@
             <div class="col-12">
               <a href="blog/squishy-wonders-dive-into-the-world-of-soft-robotics-with-ma.html" style="text-decoration: none; color: inherit;">
                 <div class="blog-card-secondary"
-                  style="background: white; border-radius: 24px; padding: 35px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); min-height: 235px; display: flex; flex-direction: column; position: relative; overflow: hidden; border: 2px solid rgba(194, 65, 12, 0.1);">
+                  style="background: white; border-radius: 24px; padding: 35px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); min-height: 235px; display: flex; flex-direction: column; position: relative; overflow: hidden; border: 2px solid rgba(230, 81, 0, 0.1);">
                   <!-- Icon Background -->
                   <div
-                    style="position: absolute; top: -30px; right: -30px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(194, 65, 12, 0.1) 0%, transparent 70%); border-radius: 50%;">
+                    style="position: absolute; top: -30px; right: -30px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(230, 81, 0, 0.1) 0%, transparent 70%); border-radius: 50%;">
                   </div>
 
                   <div style="position: relative; z-index: 1;">
                     <div class="d-flex align-items-center gap-2 mb-3">
                       <span class="badge"
-                        style="background: rgba(194, 65, 12, 0.1); color: #c2410c; padding: 5px 14px; border-radius: 100px; font-weight: 600; font-size: 0.75rem;">
+                        style="background: rgba(230, 81, 0, 0.1); color: #e65100; padding: 5px 14px; border-radius: 100px; font-weight: 600; font-size: 0.75rem;">
                         <i class="bi bi-lightning me-1"></i> Research
                       </span>
-                      <span style="color: #78716c; font-size: 0.8rem;">
+                      <span style="color: #4a5a73; font-size: 0.8rem;">
                         <i class="bi bi-clock me-1"></i> 7 min
                       </span>
                     </div>
@@ -2311,19 +2311,19 @@
             <div class="col-12">
               <a href="blog/agricultural-robots-cultivating-the-future-of-farming-in-ind.html" style="text-decoration: none; color: inherit;">
                 <div class="blog-card-secondary"
-                  style="background: white; border-radius: 24px; padding: 35px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); min-height: 235px; display: flex; flex-direction: column; position: relative; overflow: hidden; border: 2px solid rgba(22, 20, 18, 0.1);">
+                  style="background: white; border-radius: 24px; padding: 35px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); min-height: 235px; display: flex; flex-direction: column; position: relative; overflow: hidden; border: 2px solid rgba(11, 31, 58, 0.1);">
                   <!-- Icon Background -->
                   <div
-                    style="position: absolute; top: -30px; right: -30px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(22, 20, 18, 0.1) 0%, transparent 70%); border-radius: 50%;">
+                    style="position: absolute; top: -30px; right: -30px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(11, 31, 58, 0.1) 0%, transparent 70%); border-radius: 50%;">
                   </div>
 
                   <div style="position: relative; z-index: 1;">
                     <div class="d-flex align-items-center gap-2 mb-3">
                       <span class="badge"
-                        style="background: rgba(22, 20, 18, 0.1); color: #161412; padding: 5px 14px; border-radius: 100px; font-weight: 600; font-size: 0.75rem;">
+                        style="background: rgba(11, 31, 58, 0.1); color: #0b1f3a; padding: 5px 14px; border-radius: 100px; font-weight: 600; font-size: 0.75rem;">
                         <i class="bi bi-speedometer2 me-1"></i> Agriculture
                       </span>
-                      <span style="color: #78716c; font-size: 0.8rem;">
+                      <span style="color: #4a5a73; font-size: 0.8rem;">
                         <i class="bi bi-clock me-1"></i> 7 min
                       </span>
                     </div>
@@ -2349,7 +2349,7 @@
       <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
         <div class="modal-content" style="border-radius: 30px; border: none; overflow: hidden;">
           <div class="modal-header"
-            style="background: linear-gradient(135deg, #c2410c 0%, #9a3412 100%); color: white; padding: 30px 40px; border: none;">
+            style="background: linear-gradient(135deg, #e65100 0%, #b33f00 100%); color: white; padding: 30px 40px; border: none;">
             <div>
               <div class="d-flex align-items-center gap-2 mb-2">
                 <span class="badge"
@@ -2365,7 +2365,7 @@
             <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
               style="opacity: 0.9;"></button>
           </div>
-          <div class="modal-body" style="padding: 40px; background: #faf8f5;">
+          <div class="modal-body" style="padding: 40px; background: #f7f9fc;">
             <!-- Introduction -->
             <div class="mb-5">
               <p style="font-size: 1.1rem; line-height: 1.8; color: #495057;">The "Blink" project is the most popular
@@ -2377,10 +2377,10 @@
             <!-- Why This Project Matters -->
             <div class="mb-5">
               <div class="d-flex align-items-center gap-2 mb-3">
-                <i class="bi bi-lightbulb-fill" style="font-size: 1.5rem; color: #c2410c;"></i>
+                <i class="bi bi-lightbulb-fill" style="font-size: 1.5rem; color: #e65100;"></i>
                 <h6 class="fw-800 mb-0" style="font-size: 1.3rem;">Why This Project Matters</h6>
               </div>
-              <p style="line-height: 1.8; color: #78716c;">It introduces you to how digital pins work, how timing is
+              <p style="line-height: 1.8; color: #4a5a73;">It introduces you to how digital pins work, how timing is
                 controlled with code, and how circuits carry current to an output device such as an LED. Without this
                 knowledge, more complex projects like robotics, IoT, or automation will be hard to build.</p>
             </div>
@@ -2388,37 +2388,37 @@
             <!-- What You Need -->
             <div class="mb-5">
               <div class="d-flex align-items-center gap-2 mb-3">
-                <i class="bi bi-box-seam-fill" style="font-size: 1.5rem; color: #161412;"></i>
+                <i class="bi bi-box-seam-fill" style="font-size: 1.5rem; color: #0b1f3a;"></i>
                 <h6 class="fw-800 mb-0" style="font-size: 1.3rem;">What You Need</h6>
               </div>
               <div class="row g-3">
                 <div class="col-md-6">
                   <div
-                    style="background: white; padding: 15px 20px; border-radius: 12px; border-left: 4px solid #c2410c;">
+                    style="background: white; padding: 15px 20px; border-radius: 12px; border-left: 4px solid #e65100;">
                     <i class="bi bi-check-circle-fill text-primary me-2"></i>Arduino Uno board
                   </div>
                 </div>
                 <div class="col-md-6">
                   <div
-                    style="background: white; padding: 15px 20px; border-radius: 12px; border-left: 4px solid #c2410c;">
+                    style="background: white; padding: 15px 20px; border-radius: 12px; border-left: 4px solid #e65100;">
                     <i class="bi bi-check-circle-fill text-primary me-2"></i>1 LED (any color)
                   </div>
                 </div>
                 <div class="col-md-6">
                   <div
-                    style="background: white; padding: 15px 20px; border-radius: 12px; border-left: 4px solid #c2410c;">
+                    style="background: white; padding: 15px 20px; border-radius: 12px; border-left: 4px solid #e65100;">
                     <i class="bi bi-check-circle-fill text-primary me-2"></i>1 resistor (220Ω recommended)
                   </div>
                 </div>
                 <div class="col-md-6">
                   <div
-                    style="background: white; padding: 15px 20px; border-radius: 12px; border-left: 4px solid #c2410c;">
+                    style="background: white; padding: 15px 20px; border-radius: 12px; border-left: 4px solid #e65100;">
                     <i class="bi bi-check-circle-fill text-primary me-2"></i>Breadboard and jumper wires
                   </div>
                 </div>
                 <div class="col-12">
                   <div
-                    style="background: white; padding: 15px 20px; border-radius: 12px; border-left: 4px solid #c2410c;">
+                    style="background: white; padding: 15px 20px; border-radius: 12px; border-left: 4px solid #e65100;">
                     <i class="bi bi-check-circle-fill text-primary me-2"></i>USB cable to connect Arduino to your
                     computer
                   </div>
@@ -2429,10 +2429,10 @@
             <!-- Circuit Setup -->
             <div class="mb-5">
               <div class="d-flex align-items-center gap-2 mb-3">
-                <i class="bi bi-diagram-3-fill" style="font-size: 1.5rem; color: #c2410c;"></i>
+                <i class="bi bi-diagram-3-fill" style="font-size: 1.5rem; color: #e65100;"></i>
                 <h6 class="fw-800 mb-0" style="font-size: 1.3rem;">Circuit Setup</h6>
               </div>
-              <div style="background: white; padding: 25px; border-radius: 16px; border: 2px solid #f3efe9;">
+              <div style="background: white; padding: 25px; border-radius: 16px; border: 2px solid #eef2f8;">
                 <ol style="margin-bottom: 0; padding-left: 20px; line-height: 2;">
                   <li style="margin-bottom: 10px;"><strong>Insert</strong> the LED into the breadboard.</li>
                   <li style="margin-bottom: 10px;"><strong>Connect</strong> the longer leg (anode) to digital pin 13 via
@@ -2467,8 +2467,8 @@ void loop() {
   delay(1000);
 }</code></pre>
               <div
-                style="background: white; padding: 20px; border-radius: 0 0 16px 16px; border: 2px solid #f3efe9; border-top: none;">
-                <p class="mb-0" style="line-height: 1.8;"><strong style="color: #c2410c;">Explanation:</strong> The LED
+                style="background: white; padding: 20px; border-radius: 0 0 16px 16px; border: 2px solid #eef2f8; border-top: none;">
+                <p class="mb-0" style="line-height: 1.8;"><strong style="color: #e65100;">Explanation:</strong> The LED
                   turns ON for 1 second, OFF for 1 second, repeatedly. This shows how to write, upload, and execute code
                   on Arduino.</p>
               </div>
@@ -2483,21 +2483,21 @@ void loop() {
               <div class="row g-3">
                 <div class="col-12">
                   <div
-                    style="background: linear-gradient(135deg, rgba(194, 65, 12, 0.05), rgba(22, 20, 18, 0.03)); padding: 20px; border-radius: 12px; border-left: 4px solid #ffc107;">
+                    style="background: linear-gradient(135deg, rgba(230, 81, 0, 0.05), rgba(11, 31, 58, 0.03)); padding: 20px; border-radius: 12px; border-left: 4px solid #ffc107;">
                     <i class="bi bi-arrow-right-circle-fill me-2" style="color: #ffc107;"></i>Change the delay to make
                     it blink faster or slower.
                   </div>
                 </div>
                 <div class="col-12">
                   <div
-                    style="background: linear-gradient(135deg, rgba(194, 65, 12, 0.05), rgba(22, 20, 18, 0.03)); padding: 20px; border-radius: 12px; border-left: 4px solid #ffc107;">
+                    style="background: linear-gradient(135deg, rgba(230, 81, 0, 0.05), rgba(11, 31, 58, 0.03)); padding: 20px; border-radius: 12px; border-left: 4px solid #ffc107;">
                     <i class="bi bi-arrow-right-circle-fill me-2" style="color: #ffc107;"></i>Use two LEDs to blink
                     alternately.
                   </div>
                 </div>
                 <div class="col-12">
                   <div
-                    style="background: linear-gradient(135deg, rgba(194, 65, 12, 0.05), rgba(22, 20, 18, 0.03)); padding: 20px; border-radius: 12px; border-left: 4px solid #ffc107;">
+                    style="background: linear-gradient(135deg, rgba(230, 81, 0, 0.05), rgba(11, 31, 58, 0.03)); padding: 20px; border-radius: 12px; border-left: 4px solid #ffc107;">
                     <i class="bi bi-arrow-right-circle-fill me-2" style="color: #ffc107;"></i>Create a pattern like SOS
                     in Morse code.
                   </div>
@@ -2507,7 +2507,7 @@ void loop() {
 
             <!-- Closing Note -->
             <div
-              style="background: linear-gradient(135deg, #c2410c, #9a3412); color: white; padding: 25px; border-radius: 16px; margin-top: 30px;">
+              style="background: linear-gradient(135deg, #e65100, #b33f00); color: white; padding: 25px; border-radius: 16px; margin-top: 30px;">
               <i class="bi bi-rocket-takeoff-fill" style="font-size: 2rem; opacity: 0.8; margin-bottom: 10px;"></i>
               <p class="mb-0" style="font-size: 1.05rem; line-height: 1.7;">Completing this project gives you confidence
                 to move on to sensors, motors, and real-world IoT projects.</p>
@@ -2643,8 +2643,8 @@ void loop() {
 
             <!-- CTA Card -->
             <div class="mt-5"
-              style="background: linear-gradient(135deg, rgba(194, 65, 12, 0.08), rgba(22, 20, 18, 0.05)); padding: 30px; border-radius: 24px; border: 2px solid rgba(194, 65, 12, 0.1);">
-              <i class="bi bi-headset" style="font-size: 2.5rem; color: #c2410c; margin-bottom: 15px;"></i>
+              style="background: linear-gradient(135deg, rgba(230, 81, 0, 0.08), rgba(11, 31, 58, 0.05)); padding: 30px; border-radius: 24px; border: 2px solid rgba(230, 81, 0, 0.1);">
+              <i class="bi bi-headset" style="font-size: 2.5rem; color: #e65100; margin-bottom: 15px;"></i>
               <h5 class="fw-800 mb-2">Still have questions?</h5>
               <p class="text-muted mb-3" style="line-height: 1.7;">Our team is here to help you get started on your
                 innovation journey.</p>
@@ -2665,12 +2665,12 @@ void loop() {
                   class="accordion-button collapsed bg-transparent text-dark fs-5 fw-bold shadow-none p-0 d-flex align-items-center gap-3"
                   type="button" data-bs-toggle="collapse" data-bs-target="#faq1" style="border: none;">
                   <div class="icon-wrapper"
-                    style="width: 50px; height: 50px; background: linear-gradient(135deg, rgba(194, 65, 12, 0.1), rgba(194, 65, 12, 0.05)); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                    <i class="bi bi-people-fill" style="font-size: 1.3rem; color: #c2410c;"></i>
+                    style="width: 50px; height: 50px; background: linear-gradient(135deg, rgba(230, 81, 0, 0.1), rgba(230, 81, 0, 0.05)); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                    <i class="bi bi-people-fill" style="font-size: 1.3rem; color: #e65100;"></i>
                   </div>
                   <span style="flex-grow: 1;">What age group can join?</span>
                   <i class="bi bi-chevron-down"
-                    style="font-size: 1.2rem; color: #78716c; transition: transform 0.3s ease;"></i>
+                    style="font-size: 1.2rem; color: #4a5a73; transition: transform 0.3s ease;"></i>
                 </button>
               </h2>
               <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
@@ -2692,12 +2692,12 @@ void loop() {
                   class="accordion-button collapsed bg-transparent text-dark fs-5 fw-bold shadow-none p-0 d-flex align-items-center gap-3"
                   type="button" data-bs-toggle="collapse" data-bs-target="#faq2" style="border: none;">
                   <div class="icon-wrapper"
-                    style="width: 50px; height: 50px; background: linear-gradient(135deg, rgba(22, 20, 18, 0.1), rgba(22, 20, 18, 0.05)); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                    <i class="bi bi-trophy-fill" style="font-size: 1.3rem; color: #161412;"></i>
+                    style="width: 50px; height: 50px; background: linear-gradient(135deg, rgba(11, 31, 58, 0.1), rgba(11, 31, 58, 0.05)); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                    <i class="bi bi-trophy-fill" style="font-size: 1.3rem; color: #0b1f3a;"></i>
                   </div>
                   <span style="flex-grow: 1;">Do I need prior experience?</span>
                   <i class="bi bi-chevron-down"
-                    style="font-size: 1.2rem; color: #78716c; transition: transform 0.3s ease;"></i>
+                    style="font-size: 1.2rem; color: #4a5a73; transition: transform 0.3s ease;"></i>
                 </button>
               </h2>
               <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
@@ -2719,12 +2719,12 @@ void loop() {
                   class="accordion-button collapsed bg-transparent text-dark fs-5 fw-bold shadow-none p-0 d-flex align-items-center gap-3"
                   type="button" data-bs-toggle="collapse" data-bs-target="#faq3" style="border: none;">
                   <div class="icon-wrapper"
-                    style="width: 50px; height: 50px; background: linear-gradient(135deg, rgba(194, 65, 12, 0.1), rgba(194, 65, 12, 0.05)); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                    <i class="bi bi-box-seam-fill" style="font-size: 1.3rem; color: #c2410c;"></i>
+                    style="width: 50px; height: 50px; background: linear-gradient(135deg, rgba(230, 81, 0, 0.1), rgba(230, 81, 0, 0.05)); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                    <i class="bi bi-box-seam-fill" style="font-size: 1.3rem; color: #e65100;"></i>
                   </div>
                   <span style="flex-grow: 1;">Are kits provided?</span>
                   <i class="bi bi-chevron-down"
-                    style="font-size: 1.2rem; color: #78716c; transition: transform 0.3s ease;"></i>
+                    style="font-size: 1.2rem; color: #4a5a73; transition: transform 0.3s ease;"></i>
                 </button>
               </h2>
               <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
@@ -2746,12 +2746,12 @@ void loop() {
                   class="accordion-button collapsed bg-transparent text-dark fs-5 fw-bold shadow-none p-0 d-flex align-items-center gap-3"
                   type="button" data-bs-toggle="collapse" data-bs-target="#faq4" style="border: none;">
                   <div class="icon-wrapper"
-                    style="width: 50px; height: 50px; background: linear-gradient(135deg, rgba(43, 39, 36, 0.1), rgba(43, 39, 36, 0.05)); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                    <i class="bi bi-clock-fill" style="font-size: 1.3rem; color: #2b2724;"></i>
+                    style="width: 50px; height: 50px; background: linear-gradient(135deg, rgba(22, 50, 92, 0.1), rgba(22, 50, 92, 0.05)); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                    <i class="bi bi-clock-fill" style="font-size: 1.3rem; color: #16325c;"></i>
                   </div>
                   <span style="flex-grow: 1;">What is the class schedule?</span>
                   <i class="bi bi-chevron-down"
-                    style="font-size: 1.2rem; color: #78716c; transition: transform 0.3s ease;"></i>
+                    style="font-size: 1.2rem; color: #4a5a73; transition: transform 0.3s ease;"></i>
                 </button>
               </h2>
               <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
@@ -2777,7 +2777,7 @@ void loop() {
                   </div>
                   <span style="flex-grow: 1;">Do you provide certificates?</span>
                   <i class="bi bi-chevron-down"
-                    style="font-size: 1.2rem; color: #78716c; transition: transform 0.3s ease;"></i>
+                    style="font-size: 1.2rem; color: #4a5a73; transition: transform 0.3s ease;"></i>
                 </button>
               </h2>
               <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
@@ -2804,7 +2804,7 @@ void loop() {
                   </div>
                   <span style="flex-grow: 1;">Where is the lab located?</span>
                   <i class="bi bi-chevron-down"
-                    style="font-size: 1.2rem; color: #78716c; transition: transform 0.3s ease;"></i>
+                    style="font-size: 1.2rem; color: #4a5a73; transition: transform 0.3s ease;"></i>
                 </button>
               </h2>
               <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
@@ -2825,12 +2825,12 @@ void loop() {
                   class="accordion-button collapsed bg-transparent text-dark fs-5 fw-bold shadow-none p-0 d-flex align-items-center gap-3"
                   type="button" data-bs-toggle="collapse" data-bs-target="#faq7" style="border: none;">
                   <div class="icon-wrapper"
-                    style="width: 50px; height: 50px; background: linear-gradient(135deg, rgba(194, 65, 12, 0.1), rgba(194, 65, 12, 0.05)); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                    <i class="bi bi-calendar-check-fill" style="font-size: 1.3rem; color: #c2410c;"></i>
+                    style="width: 50px; height: 50px; background: linear-gradient(135deg, rgba(230, 81, 0, 0.1), rgba(230, 81, 0, 0.05)); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                    <i class="bi bi-calendar-check-fill" style="font-size: 1.3rem; color: #e65100;"></i>
                   </div>
                   <span style="flex-grow: 1;">Can I join for a trial period?</span>
                   <i class="bi bi-chevron-down"
-                    style="font-size: 1.2rem; color: #78716c; transition: transform 0.3s ease;"></i>
+                    style="font-size: 1.2rem; color: #4a5a73; transition: transform 0.3s ease;"></i>
                 </button>
               </h2>
               <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
@@ -2857,7 +2857,7 @@ void loop() {
                   </div>
                   <span style="flex-grow: 1;">Is there a focus on individual projects?</span>
                   <i class="bi bi-chevron-down"
-                    style="font-size: 1.2rem; color: #78716c; transition: transform 0.3s ease;"></i>
+                    style="font-size: 1.2rem; color: #4a5a73; transition: transform 0.3s ease;"></i>
                 </button>
               </h2>
               <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
@@ -2879,12 +2879,12 @@ void loop() {
                   class="accordion-button collapsed bg-transparent text-dark fs-5 fw-bold shadow-none p-0 d-flex align-items-center gap-3"
                   type="button" data-bs-toggle="collapse" data-bs-target="#faq9" style="border: none;">
                   <div class="icon-wrapper"
-                    style="width: 50px; height: 50px; background: linear-gradient(135deg, rgba(194, 65, 12, 0.1), rgba(194, 65, 12, 0.05)); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                    <i class="bi bi-flag-fill" style="font-size: 1.3rem; color: #c2410c;"></i>
+                    style="width: 50px; height: 50px; background: linear-gradient(135deg, rgba(230, 81, 0, 0.1), rgba(230, 81, 0, 0.05)); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                    <i class="bi bi-flag-fill" style="font-size: 1.3rem; color: #e65100;"></i>
                   </div>
                   <span style="flex-grow: 1;">Which competitions do you participate in?</span>
                   <i class="bi bi-chevron-down"
-                    style="font-size: 1.2rem; color: #78716c; transition: transform 0.3s ease;"></i>
+                    style="font-size: 1.2rem; color: #4a5a73; transition: transform 0.3s ease;"></i>
                 </button>
               </h2>
               <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
@@ -2904,16 +2904,16 @@ void loop() {
           </section>
 
     <!-- Refund Policy Section -->
-    <section id="refund-policy" class="py-5" style="background: #faf8f5; position: relative; overflow: hidden;">
+    <section id="refund-policy" class="py-5" style="background: #f7f9fc; position: relative; overflow: hidden;">
       <!-- Background accent -->
-      <div style="position: absolute; top: -80px; right: -80px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(194, 65, 12,0.06) 0%, transparent 70%); border-radius: 50%; z-index: 0; pointer-events: none;"></div>
-      <div style="position: absolute; bottom: -80px; left: -80px; width: 350px; height: 350px; background: radial-gradient(circle, rgba(194,65,12,0.05) 0%, transparent 70%); border-radius: 50%; z-index: 0; pointer-events: none;"></div>
+      <div style="position: absolute; top: -80px; right: -80px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(230, 81, 0,0.06) 0%, transparent 70%); border-radius: 50%; z-index: 0; pointer-events: none;"></div>
+      <div style="position: absolute; bottom: -80px; left: -80px; width: 350px; height: 350px; background: radial-gradient(circle, rgba(230,81,0,0.05) 0%, transparent 70%); border-radius: 50%; z-index: 0; pointer-events: none;"></div>
 
       <div class="container position-relative" style="z-index: 1;">
         <!-- Header -->
         <div class="text-center mb-5" data-aos="fade-up">
-          <span class="section-tag" style="background: linear-gradient(135deg, #c2410c, #c2410c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Policies</span>
-          <h2 class="section-title">Refund <span style="background: linear-gradient(135deg, #c2410c, #c2410c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Policy</span></h2>
+          <span class="section-tag" style="background: linear-gradient(135deg, #e65100, #e65100); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Policies</span>
+          <h2 class="section-title">Refund <span style="background: linear-gradient(135deg, #e65100, #e65100); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Policy</span></h2>
           <p class="fs-5 text-muted mb-0" style="max-width: 600px; margin: 0 auto;">Clear, fair, and transparent. Here's what you need to know about cancellations and refunds.</p>
         </div>
 
@@ -2929,26 +2929,26 @@ void loop() {
               <div style="display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 16px; background: #dcfce7; margin-bottom: 20px;">
                 <i class="bi bi-check-circle-fill" style="color: #16a34a; font-size: 1.6rem;"></i>
               </div>
-              <h3 style="font-family: 'Inter', sans-serif; font-size: 1.3rem; font-weight: 800; color: #161412; margin-bottom: 8px;">7+ Days Before Start</h3>
+              <h3 style="font-family: 'Inter', sans-serif; font-size: 1.3rem; font-weight: 800; color: #0b1f3a; margin-bottom: 8px;">7+ Days Before Start</h3>
               <div style="display: inline-block; background: #dcfce7; color: #166534; padding: 4px 14px; border-radius: 100px; font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 20px;">Full Refund</div>
-              <p style="font-size: 0.98rem; color: #57534e; line-height: 1.75; margin-bottom: 0; flex-grow: 1;">Cancel 7 days or more before your program begins and receive a <strong>full refund</strong> minus a small administrative processing fee.</p>
+              <p style="font-size: 0.98rem; color: #2b3a52; line-height: 1.75; margin-bottom: 0; flex-grow: 1;">Cancel 7 days or more before your program begins and receive a <strong>full refund</strong> minus a small administrative processing fee.</p>
             </div>
           </div>
 
           <!-- Card 2 -->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-            <div style="background: #fff; border: 2px solid rgba(194, 65, 12,0.2); border-radius: 28px; padding: 36px 32px; height: 100%; display: flex; flex-direction: column; box-shadow: 0 8px 40px rgba(194, 65, 12,0.08); transition: all 0.4s ease; position: relative; overflow: hidden;"
+            <div style="background: #fff; border: 2px solid rgba(230, 81, 0,0.2); border-radius: 28px; padding: 36px 32px; height: 100%; display: flex; flex-direction: column; box-shadow: 0 8px 40px rgba(230, 81, 0,0.08); transition: all 0.4s ease; position: relative; overflow: hidden;"
               onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 20px 50px rgba(234,179,8,0.12)';this.style.borderColor='rgba(234,179,8,0.4)'"
-              onmouseout="this.style.transform='';this.style.boxShadow='0 8px 40px rgba(194, 65, 12,0.08)';this.style.borderColor='rgba(194, 65, 12,0.2)'">
+              onmouseout="this.style.transform='';this.style.boxShadow='0 8px 40px rgba(230, 81, 0,0.08)';this.style.borderColor='rgba(230, 81, 0,0.2)'">
               <!-- Top accent bar -->
               <div style="position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #ca8a04, #fde047); border-radius: 28px 28px 0 0;"></div>
-              <div style="position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, #c2410c, #c2410c); color: white; padding: 6px 18px; border-radius: 100px; font-weight: 800; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 1.5px; white-space: nowrap; box-shadow: 0 4px 12px rgba(194, 65, 12,0.3);">Most Asked</div>
+              <div style="position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, #e65100, #e65100); color: white; padding: 6px 18px; border-radius: 100px; font-weight: 800; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 1.5px; white-space: nowrap; box-shadow: 0 4px 12px rgba(230, 81, 0,0.3);">Most Asked</div>
               <div style="display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 16px; background: #fef9c3; margin-bottom: 20px; margin-top: 12px;">
                 <i class="bi bi-clock-fill" style="color: #ca8a04; font-size: 1.6rem;"></i>
               </div>
-              <h3 style="font-family: 'Inter', sans-serif; font-size: 1.3rem; font-weight: 800; color: #161412; margin-bottom: 8px;">Less Than 7 Days</h3>
+              <h3 style="font-family: 'Inter', sans-serif; font-size: 1.3rem; font-weight: 800; color: #0b1f3a; margin-bottom: 8px;">Less Than 7 Days</h3>
               <div style="display: inline-block; background: #fef9c3; color: #713f12; padding: 4px 14px; border-radius: 100px; font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 20px;">50% Refund or Credit</div>
-              <p style="font-size: 0.98rem; color: #57534e; line-height: 1.75; margin-bottom: 0; flex-grow: 1;">Cancel within 7 days of the program start and receive a <strong>50% refund</strong>, or opt for a <strong>full credit</strong> towards a future program — your choice.</p>
+              <p style="font-size: 0.98rem; color: #2b3a52; line-height: 1.75; margin-bottom: 0; flex-grow: 1;">Cancel within 7 days of the program start and receive a <strong>50% refund</strong>, or opt for a <strong>full credit</strong> towards a future program — your choice.</p>
             </div>
           </div>
 
@@ -2962,9 +2962,9 @@ void loop() {
               <div style="display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 16px; background: #fee2e2; margin-bottom: 20px;">
                 <i class="bi bi-x-circle-fill" style="color: #dc2626; font-size: 1.6rem;"></i>
               </div>
-              <h3 style="font-family: 'Inter', sans-serif; font-size: 1.3rem; font-weight: 800; color: #161412; margin-bottom: 8px;">After Commencement</h3>
+              <h3 style="font-family: 'Inter', sans-serif; font-size: 1.3rem; font-weight: 800; color: #0b1f3a; margin-bottom: 8px;">After Commencement</h3>
               <div style="display: inline-block; background: #fee2e2; color: #991b1b; padding: 4px 14px; border-radius: 100px; font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 20px;">No Refund</div>
-              <p style="font-size: 0.98rem; color: #57534e; line-height: 1.75; margin-bottom: 0; flex-grow: 1;">No refunds are issued for sessions already attended or for the remainder of the program if cancelled mid-course. Make-up sessions may be offered at our discretion.</p>
+              <p style="font-size: 0.98rem; color: #2b3a52; line-height: 1.75; margin-bottom: 0; flex-grow: 1;">No refunds are issued for sessions already attended or for the remainder of the program if cancelled mid-course. Make-up sessions may be offered at our discretion.</p>
             </div>
           </div>
         </div>
@@ -2992,7 +2992,7 @@ void loop() {
           style="background-image: radial-gradient(circle at 10% 10%, rgba(255,255,255,0.05) 1px, transparent 1px), radial-gradient(circle at 90% 90%, rgba(255,255,255,0.05) 1px, transparent 1px); background-size: 20px 20px; opacity: 0.5; pointer-events: none;">
         </div>
         <div class="position-absolute top-50 start-50 translate-middle"
-          style="width: 80%; height: 80%; background: radial-gradient(circle, rgba(194, 65, 12, 0.15), transparent 70%); filter: blur(60px); pointer-events: none;">
+          style="width: 80%; height: 80%; background: radial-gradient(circle, rgba(230, 81, 0, 0.15), transparent 70%); filter: blur(60px); pointer-events: none;">
         </div>
 
         <div class="position-relative" style="z-index: 2;">

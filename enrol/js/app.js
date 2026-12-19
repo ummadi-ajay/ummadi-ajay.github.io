@@ -422,10 +422,10 @@ function goToStep(num) {
     const span = prog.querySelector('span');
 
     if (i <= num) {
-      bar.style.background = 'linear-gradient(90deg, #c2410c, #c2410c)';
+      bar.style.background = 'linear-gradient(90deg, #e65100, #e65100)';
       if (span) { span.classList.remove('text-slate-400'); span.classList.add('text-primary'); }
     } else {
-      bar.style.background = '#e7e1d8';
+      bar.style.background = '#d5dce8';
       if (span) { span.classList.add('text-slate-400'); span.classList.remove('text-primary'); }
     }
   }
@@ -526,7 +526,7 @@ function openRazorpay() {
     name: 'MakerWorks Lab',
     description: orderData.itemName,
     prefill: { name: orderData.name, email: orderData.email, contact: orderData.phone },
-    theme: { color: '#c2410c' },
+    theme: { color: '#e65100' },
     handler: async function (response) {
       orderData.paymentId = response.razorpay_payment_id;
       const pendingEnrollment = getPendingEnrollmentData();

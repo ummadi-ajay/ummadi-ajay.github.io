@@ -122,9 +122,9 @@ function checkExistingSubmission() {
       if (alreadyBody) alreadyBody.innerHTML = `
         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
           <div>
-            <p style="font-size:12px;color:#78716c;font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px;">Your Request · ${activeWindow.label}</p>
-            <p style="font-size:13px;color:#161412;font-weight:700;">↷ Rescheduled to ${newDate}</p>
-            <p style="font-size:12px;color:#a8a29e;margin-top:4px;">${existing.reason || ''}</p>
+            <p style="font-size:12px;color:#4a5a73;font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px;">Your Request · ${activeWindow.label}</p>
+            <p style="font-size:13px;color:#0b1f3a;font-weight:700;">↷ Rescheduled to ${newDate}</p>
+            <p style="font-size:12px;color:#8492a8;margin-top:4px;">${existing.reason || ''}</p>
           </div>
           <span style="font-size:12px;font-weight:700;padding:4px 12px;border-radius:20px;${statusStyle}">${statusLabel}</span>
         </div>`;
@@ -232,12 +232,12 @@ function startMyRequestsListener(uid) {
       card.innerHTML = `
         <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
           <div>
-            <span style="font-size:11px;font-weight:700;color:#78716c;text-transform:uppercase;letter-spacing:0.05em;">${typeLabel}${dateLabel}</span>
-            <p style="font-size:12px;color:#a8a29e;margin-top:3px;line-height:1.4;">${req.reason || '—'}</p>
+            <span style="font-size:11px;font-weight:700;color:#4a5a73;text-transform:uppercase;letter-spacing:0.05em;">${typeLabel}${dateLabel}</span>
+            <p style="font-size:12px;color:#8492a8;margin-top:3px;line-height:1.4;">${req.reason || '—'}</p>
           </div>
           <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0;">
             <span class="${badgeClass}" style="font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;">${statusLabel}</span>
-            <span style="font-size:10px;color:#a8a29e;">${submitted}</span>
+            <span style="font-size:10px;color:#8492a8;">${submitted}</span>
           </div>
         </div>`;
       listEl.appendChild(card);

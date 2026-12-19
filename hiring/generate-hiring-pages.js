@@ -625,14 +625,14 @@ ${JSON.stringify(data, null, 2)}
 function sharedStyles() {
   return `<style>
     :root {
-      --career-ink: #161412;
+      --career-ink: #0b1f3a;
       --career-muted: #5f6b7a;
-      --career-line: #e7e1d8;
-      --career-soft: #faf8f5;
-      --career-blue: #c2410c;
-      --career-orange: #161412;
-      --career-green: #161412;
-      --career-purple: #c2410c;
+      --career-line: #d5dce8;
+      --career-soft: #f7f9fc;
+      --career-blue: #e65100;
+      --career-orange: #0b1f3a;
+      --career-green: #0b1f3a;
+      --career-purple: #e65100;
     }
 
     body {
@@ -646,7 +646,7 @@ function sharedStyles() {
     }
 
     .career-hero {
-      background: linear-gradient(135deg, #faf8f5 0%, #fff7ed 100%);
+      background: linear-gradient(135deg, #f7f9fc 0%, #fff7ed 100%);
       border-bottom: 1px solid var(--career-line);
       padding: clamp(4rem, 9vw, 7rem) 0 4rem;
     }
@@ -718,7 +718,7 @@ function sharedStyles() {
       background: #fff;
       border: 1px solid var(--career-line);
       border-radius: 18px;
-      box-shadow: 0 14px 35px rgba(22, 20, 18, 0.05);
+      box-shadow: 0 14px 35px rgba(11, 31, 58, 0.05);
     }
 
     .stat-box {
@@ -776,8 +776,8 @@ function sharedStyles() {
 
     .role-card:hover,
     .role-card:focus-visible {
-      border-color: rgba(194, 65, 12, 0.42);
-      box-shadow: 0 22px 50px rgba(22, 20, 18, 0.1);
+      border-color: rgba(230, 81, 0, 0.42);
+      box-shadow: 0 22px 50px rgba(11, 31, 58, 0.1);
       color: inherit;
       transform: translateY(-2px);
     }
@@ -803,10 +803,10 @@ function sharedStyles() {
     .accent-ai { background: linear-gradient(135deg, var(--career-blue), var(--career-purple)); }
     .accent-robotics { background: linear-gradient(135deg, var(--career-orange), #f59e0b); }
     .accent-pcb { background: linear-gradient(135deg, var(--career-green), #84cc16); }
-    .accent-media { background: linear-gradient(135deg, #2b2724, var(--career-blue)); }
-    .accent-design { background: linear-gradient(135deg, #c2410c, var(--career-orange)); }
-    .accent-teaching { background: linear-gradient(135deg, #c2410c, #c2410c); }
-    .accent-growth { background: linear-gradient(135deg, #10b981, #2b2724); }
+    .accent-media { background: linear-gradient(135deg, #16325c, var(--career-blue)); }
+    .accent-design { background: linear-gradient(135deg, #e65100, var(--career-orange)); }
+    .accent-teaching { background: linear-gradient(135deg, #e65100, #e65100); }
+    .accent-growth { background: linear-gradient(135deg, #10b981, #16325c); }
 
     .role-card h2,
     .role-card h3 {
@@ -832,14 +832,14 @@ function sharedStyles() {
       background: var(--career-soft);
       border: 1px solid var(--career-line);
       border-radius: 999px;
-      color: #44403c;
+      color: #243650;
       font-size: 0.78rem;
       font-weight: 800;
       padding: 0.45rem 0.7rem;
     }
 
     .mini-list {
-      color: #57534e;
+      color: #2b3a52;
       display: grid;
       gap: 0.45rem;
       list-style: none;
@@ -890,7 +890,7 @@ function sharedStyles() {
     }
 
     .detail-list dt {
-      color: #a8a29e;
+      color: #8492a8;
       font-size: 0.72rem;
       font-weight: 900;
       letter-spacing: 0.1em;
@@ -898,7 +898,7 @@ function sharedStyles() {
     }
 
     .detail-list dd {
-      color: #161412;
+      color: #0b1f3a;
       font-weight: 800;
       margin: 0.2rem 0 0;
     }
@@ -919,7 +919,7 @@ function sharedStyles() {
     }
 
     .content-box ul {
-      color: #57534e;
+      color: #2b3a52;
       line-height: 1.68;
       margin: 0;
       padding-left: 1.15rem;
@@ -930,10 +930,10 @@ function sharedStyles() {
     }
 
     .note-box {
-      background: #f6ede4;
-      border: 1px solid #ead7c7;
+      background: #fff1e6;
+      border: 1px solid #ffd9bf;
       border-radius: 16px;
-      color: #161412;
+      color: #0b1f3a;
       font-weight: 700;
       line-height: 1.65;
       padding: 1rem;

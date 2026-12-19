@@ -33,31 +33,31 @@ TOPICS = [
     {
         "name": "AI in Robotics",
         "badge": "AI & Robotics",
-        "badge_color": "linear-gradient(135deg, #c2410c, #c2410c)",
+        "badge_color": "linear-gradient(135deg, #e65100, #e65100)",
         "keywords": "artificial intelligence, machine learning, neural networks, robot intelligence, smart robots",
     },
     {
         "name": "Reinforcement Learning in Robots",
         "badge": "AI & Robotics",
-        "badge_color": "linear-gradient(135deg, #c2410c, #c2410c)",
+        "badge_color": "linear-gradient(135deg, #e65100, #e65100)",
         "keywords": "reinforcement learning, robot training, reward systems, autonomous decision making",
     },
     {
         "name": "Computer Vision for Robotics",
         "badge": "AI & Robotics",
-        "badge_color": "linear-gradient(135deg, #c2410c, #c2410c)",
+        "badge_color": "linear-gradient(135deg, #e65100, #e65100)",
         "keywords": "computer vision, object detection, image recognition, robot perception, OpenCV",
     },
     {
         "name": "Humanoid Robots and AI",
         "badge": "AI & Robotics",
-        "badge_color": "linear-gradient(135deg, #c2410c, #c2410c)",
+        "badge_color": "linear-gradient(135deg, #e65100, #e65100)",
         "keywords": "humanoid robots, Boston Dynamics, Tesla Optimus, bipedal robots, human-robot interaction",
     },
     {
         "name": "Autonomous Vehicles and Self-Driving Technology",
         "badge": "Autonomous",
-        "badge_color": "linear-gradient(135deg, #2b2724, #2b2724)",
+        "badge_color": "linear-gradient(135deg, #16325c, #16325c)",
         "keywords": "self-driving cars, autonomous navigation, LiDAR, sensor fusion, autonomous systems",
     },
     {
@@ -69,37 +69,37 @@ TOPICS = [
     {
         "name": "Collaborative Robots (Cobots)",
         "badge": "Industrial",
-        "badge_color": "linear-gradient(135deg, #dc3545, #c2410c)",
+        "badge_color": "linear-gradient(135deg, #dc3545, #e65100)",
         "keywords": "cobots, human-robot collaboration, safe robots, factory automation, collaborative automation",
     },
     {
         "name": "Industrial Robotics and Automation",
         "badge": "Industrial",
-        "badge_color": "linear-gradient(135deg, #dc3545, #c2410c)",
+        "badge_color": "linear-gradient(135deg, #dc3545, #e65100)",
         "keywords": "industrial robots, manufacturing automation, robotic arms, factory robots, assembly line",
     },
     {
         "name": "Surgical and Medical Robots",
         "badge": "Medical",
-        "badge_color": "linear-gradient(135deg, #198754, #2b2724)",
+        "badge_color": "linear-gradient(135deg, #198754, #16325c)",
         "keywords": "surgical robots, da Vinci, medical robotics, rehabilitation robots, healthcare automation",
     },
     {
         "name": "Space Robotics and Exploration",
         "badge": "Space",
-        "badge_color": "linear-gradient(135deg, #161412, #78716c)",
+        "badge_color": "linear-gradient(135deg, #0b1f3a, #4a5a73)",
         "keywords": "space robots, Mars rover, satellite servicing, space exploration, NASA robots",
     },
     {
         "name": "Swarm Robotics",
         "badge": "Research",
-        "badge_color": "linear-gradient(135deg, #c2410c, #c2410c)",
+        "badge_color": "linear-gradient(135deg, #e65100, #e65100)",
         "keywords": "swarm intelligence, multi-robot systems, collective behavior, swarm coordination",
     },
     {
         "name": "Soft Robotics",
         "badge": "Research",
-        "badge_color": "linear-gradient(135deg, #c2410c, #c2410c)",
+        "badge_color": "linear-gradient(135deg, #e65100, #e65100)",
         "keywords": "soft robots, flexible actuators, bio-inspired robots, pneumatic robots, silicone robots",
     },
     {
@@ -111,7 +111,7 @@ TOPICS = [
     {
         "name": "Warehouse and Logistics Robots",
         "badge": "Logistics",
-        "badge_color": "linear-gradient(135deg, #c2410c, #2b2724)",
+        "badge_color": "linear-gradient(135deg, #e65100, #16325c)",
         "keywords": "warehouse robots, AGV, logistics automation, Amazon robots, fulfillment robots",
     },
     {

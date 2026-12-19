@@ -224,7 +224,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
     if (footerPlaceholder) {
-        loadComponent('footer-placeholder', basePath + 'components/footer.html?v=5');
+        loadComponent('footer-placeholder', basePath + 'components/footer.html?v=6');
     }
 
     // Initialize AOS if available

@@ -41,8 +41,8 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=2">
-  <script src="/components.js?v=4" defer></script>
+<link rel="stylesheet" href="/styles.css?v=3">
+  <script src="/components.js?v=5" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -107,14 +107,14 @@
   </script>
   <style>
     :root {
-      --career-ink: #161412;
+      --career-ink: #0b1f3a;
       --career-muted: #5f6b7a;
-      --career-line: #e7e1d8;
-      --career-soft: #faf8f5;
-      --career-blue: #c2410c;
-      --career-orange: #161412;
-      --career-green: #161412;
-      --career-purple: #c2410c;
+      --career-line: #d5dce8;
+      --career-soft: #f7f9fc;
+      --career-blue: #e65100;
+      --career-orange: #0b1f3a;
+      --career-green: #0b1f3a;
+      --career-purple: #e65100;
     }
 
     body {
@@ -128,7 +128,7 @@
     }
 
     .career-hero {
-      background: linear-gradient(135deg, #faf8f5 0%, #fff7ed 100%);
+      background: linear-gradient(135deg, #f7f9fc 0%, #fff7ed 100%);
       border-bottom: 1px solid var(--career-line);
       padding: clamp(4rem, 9vw, 7rem) 0 4rem;
     }
@@ -200,7 +200,7 @@
       background: #fff;
       border: 1px solid var(--career-line);
       border-radius: 18px;
-      box-shadow: 0 14px 35px rgba(22, 20, 18, 0.05);
+      box-shadow: 0 14px 35px rgba(11, 31, 58, 0.05);
     }
 
     .stat-box {
@@ -258,8 +258,8 @@
 
     .role-card:hover,
     .role-card:focus-visible {
-      border-color: rgba(194, 65, 12, 0.42);
-      box-shadow: 0 22px 50px rgba(22, 20, 18, 0.1);
+      border-color: rgba(230, 81, 0, 0.42);
+      box-shadow: 0 22px 50px rgba(11, 31, 58, 0.1);
       color: inherit;
       transform: translateY(-2px);
     }
@@ -285,10 +285,10 @@
     .accent-ai { background: linear-gradient(135deg, var(--career-blue), var(--career-purple)); }
     .accent-robotics { background: linear-gradient(135deg, var(--career-orange), #f59e0b); }
     .accent-pcb { background: linear-gradient(135deg, var(--career-green), #84cc16); }
-    .accent-media { background: linear-gradient(135deg, #2b2724, var(--career-blue)); }
-    .accent-design { background: linear-gradient(135deg, #c2410c, var(--career-orange)); }
-    .accent-teaching { background: linear-gradient(135deg, #c2410c, #c2410c); }
-    .accent-growth { background: linear-gradient(135deg, #10b981, #2b2724); }
+    .accent-media { background: linear-gradient(135deg, #16325c, var(--career-blue)); }
+    .accent-design { background: linear-gradient(135deg, #e65100, var(--career-orange)); }
+    .accent-teaching { background: linear-gradient(135deg, #e65100, #e65100); }
+    .accent-growth { background: linear-gradient(135deg, #10b981, #16325c); }
 
     .role-card h2,
     .role-card h3 {
@@ -314,14 +314,14 @@
       background: var(--career-soft);
       border: 1px solid var(--career-line);
       border-radius: 999px;
-      color: #44403c;
+      color: #243650;
       font-size: 0.78rem;
       font-weight: 800;
       padding: 0.45rem 0.7rem;
     }
 
     .mini-list {
-      color: #57534e;
+      color: #2b3a52;
       display: grid;
       gap: 0.45rem;
       list-style: none;
@@ -372,7 +372,7 @@
     }
 
     .detail-list dt {
-      color: #a8a29e;
+      color: #8492a8;
       font-size: 0.72rem;
       font-weight: 900;
       letter-spacing: 0.1em;
@@ -380,7 +380,7 @@
     }
 
     .detail-list dd {
-      color: #161412;
+      color: #0b1f3a;
       font-weight: 800;
       margin: 0.2rem 0 0;
     }
@@ -401,7 +401,7 @@
     }
 
     .content-box ul {
-      color: #57534e;
+      color: #2b3a52;
       line-height: 1.68;
       margin: 0;
       padding-left: 1.15rem;
@@ -412,10 +412,10 @@
     }
 
     .note-box {
-      background: #f6ede4;
-      border: 1px solid #ead7c7;
+      background: #fff1e6;
+      border: 1px solid #ffd9bf;
       border-radius: 16px;
-      color: #161412;
+      color: #0b1f3a;
       font-weight: 700;
       line-height: 1.65;
       padding: 1rem;
@@ -434,7 +434,7 @@
     }
   </style>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/theme.css?v=1">
+    <link rel="stylesheet" href="/theme.css?v=2">
 </head>
 <body>
   <div id="navbar-placeholder"><!-- navbar:start --><style>
@@ -442,10 +442,10 @@
     :root {
         --nav-glass-bg: rgba(255, 255, 255, 0.88);
         --nav-glass-scrolled: rgba(255, 255, 255, 0.96);
-        --primary-gradient: linear-gradient(135deg, #c2410c 0%, #c2410c 100%);
-        --text-primary: #161412;
-        --text-secondary: #57534e;
-        --text-muted: #78716c;
+        --primary-gradient: linear-gradient(135deg, #e65100 0%, #e65100 100%);
+        --text-primary: #0b1f3a;
+        --text-secondary: #2b3a52;
+        --text-muted: #4a5a73;
     }
 
     .navbar-ultra {
@@ -488,7 +488,7 @@
     }
 
     .brand-title {
-        color: #161412;
+        color: #0b1f3a;
         font-weight: 800;
         font-family: 'Inter', sans-serif;
         letter-spacing: -0.02em;
@@ -498,7 +498,7 @@
     }
 
     .navbar-brand:hover .brand-title {
-        color: #c2410c;
+        color: #e65100;
     }
 
     /* Top-Level Nav Links */
@@ -519,13 +519,13 @@
     }
 
     .navbar-ultra .nav-link:hover {
-        color: #c2410c !important;
-        background: rgba(194, 65, 12, 0.06);
+        color: #e65100 !important;
+        background: rgba(230, 81, 0, 0.06);
     }
 
     .navbar-ultra .nav-link.active {
-        color: #c2410c !important;
-        background: rgba(194, 65, 12, 0.08);
+        color: #e65100 !important;
+        background: rgba(230, 81, 0, 0.08);
         font-weight: 700;
     }
 
@@ -591,7 +591,7 @@
     .dropdown-menu {
         border: 1px solid rgba(0, 0, 0, 0.06);
         border-radius: 18px;
-        box-shadow: 0 20px 40px -10px rgba(22, 20, 18, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.04);
+        box-shadow: 0 20px 40px -10px rgba(11, 31, 58, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.04);
         padding: 0.6rem;
         background: rgba(255, 255, 255, 0.95);
         backdrop-filter: blur(24px);
@@ -602,7 +602,7 @@
     .dropdown-item {
         border-radius: 12px;
         padding: 0.65rem 0.85rem;
-        color: #161412;
+        color: #0b1f3a;
         display: flex;
         align-items: center;
         gap: 12px;
@@ -617,22 +617,22 @@
 
     .dropdown-item:hover,
     .dropdown-item:focus {
-        background: rgba(194, 65, 12, 0.06);
-        color: #c2410c;
+        background: rgba(230, 81, 0, 0.06);
+        color: #e65100;
         transform: translateX(3px);
     }
 
     .dropdown-item.active {
-        background: rgba(194, 65, 12, 0.08);
-        color: #c2410c;
+        background: rgba(230, 81, 0, 0.08);
+        color: #e65100;
     }
 
     .dropdown-item .item-icon {
         width: 34px;
         height: 34px;
         border-radius: 9px;
-        background: #f3efe9;
-        color: #57534e;
+        background: #eef2f8;
+        color: #2b3a52;
         display: inline-flex;
         align-items: center;
         justify-content: center;
@@ -644,7 +644,7 @@
     .dropdown-item:hover .item-icon {
         background: var(--primary-gradient);
         color: #ffffff;
-        box-shadow: 0 4px 10px rgba(194, 65, 12, 0.25);
+        box-shadow: 0 4px 10px rgba(230, 81, 0, 0.25);
     }
 
     .dropdown-item .item-info {
@@ -686,7 +686,7 @@
         border-radius: 9999px;
         border: none;
         text-decoration: none !important;
-        box-shadow: 0 4px 14px rgba(194, 65, 12, 0.32);
+        box-shadow: 0 4px 14px rgba(230, 81, 0, 0.32);
         transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         white-space: nowrap;
         position: relative;
@@ -706,7 +706,7 @@
 
     .btn-navbar-cta:hover {
         transform: translateY(-1px);
-        box-shadow: 0 8px 22px rgba(194, 65, 12, 0.42);
+        box-shadow: 0 8px 22px rgba(230, 81, 0, 0.42);
         color: #ffffff !important;
     }
 
@@ -730,7 +730,7 @@
     /* Mobile Toggler */
     .menu-toggler {
         border: none;
-        background: rgba(194, 65, 12, 0.08);
+        background: rgba(230, 81, 0, 0.08);
         width: 40px;
         height: 40px;
         border-radius: 10px;
@@ -748,14 +748,14 @@
 
     .menu-toggler:focus {
         outline: none;
-        box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.2);
+        box-shadow: 0 0 0 3px rgba(230, 81, 0, 0.2);
     }
 
     .menu-toggler span {
         display: block;
         width: 18px;
         height: 2px;
-        background: #c2410c;
+        background: #e65100;
         transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
         border-radius: 4px;
         transform-origin: center;
@@ -838,15 +838,15 @@
             font-size: 1rem !important;
             padding: 0.75rem 1rem !important;
             border-radius: 12px;
-            color: #161412 !important;
+            color: #0b1f3a !important;
             font-weight: 600;
             background: transparent;
         }
 
         .navbar-ultra .nav-link:hover,
         .navbar-ultra .nav-link.active {
-            background: #f6ede4 !important;
-            color: #c2410c !important;
+            background: #fff1e6 !important;
+            color: #e65100 !important;
         }
 
         .dropdown-menu {
@@ -855,9 +855,9 @@
             float: none;
             width: 100%;
             transform: none !important;
-            background: #faf8f5 !important;
+            background: #f7f9fc !important;
             box-shadow: none;
-            border: 1px solid #e7e1d8;
+            border: 1px solid #d5dce8;
             margin: 0.35rem 0 0.6rem 0 !important;
             padding: 0.5rem !important;
             border-radius: 14px;
@@ -1260,12 +1260,12 @@
       <div class="container" style="max-width: 820px;">
         <figure class="text-center mb-0">
           <blockquote class="mb-4"
-            style="font-size: clamp(1.3rem, 3vw, 1.9rem); font-weight: 700; line-height: 1.35; letter-spacing: -0.5px; color: #161412;">
+            style="font-size: clamp(1.3rem, 3vw, 1.9rem); font-weight: 700; line-height: 1.35; letter-spacing: -0.5px; color: #0b1f3a;">
             &ldquo;The best way to learn robotics is to build something, watch it break, and then fix it. That is where
             the real learning happens.&rdquo;
           </blockquote>
-          <figcaption style="color: #78716c;">
-            <a href="https://makerworkslab.in/ajayummadi/" style="font-weight: 700; text-decoration: none; color: #161412;">Ajay Ummadi</a><br>
+          <figcaption style="color: #4a5a73;">
+            <a href="https://makerworkslab.in/ajayummadi/" style="font-weight: 700; text-decoration: none; color: #0b1f3a;">Ajay Ummadi</a><br>
             <span style="font-size: .875rem;">Founder and Managing Partner, MakerWorks Lab</span>
           </figcaption>
         </figure>

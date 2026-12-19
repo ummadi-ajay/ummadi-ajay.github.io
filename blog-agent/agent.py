@@ -75,48 +75,44 @@ def get_existing_posts():
 
 
 def remove_card_from_index(index_path, slug):
-    """Remove a card from blog/index.html for a given slug."""
+    """Remove the whole card column for `slug` from the blog index.
+
+    Walks the <div> tags so the card's column is removed with all of its
+    nested divs; a regex that stops at the first closing tag leaves stray
+    </div>s behind and breaks the card grid.
+    """
     if not index_path.exists():
         return False
 
     with open(index_path, "r", encoding="utf-8") as f:
         content = f.read()
 
-    # Find the card block containing this slug - look for the entire col div
-    # Pattern: from "<div class="col-lg-4 col-md-6">" to the closing </div>
-    
-    # Find all card sections
-    pattern = r'<div class="col-lg-4 col-md-6">\s*<div class="blog-card-modern"[^>]*>.*?</div>\s*</div>'
-    matches = list(re.finditer(pattern, content, re.DOTALL))
-    
-    removed = False
-    for match in reversed(matches):
-        card_html = match.group(0)
-        if f'href="{slug}.html"' in card_html:
-            start = match.start()
-            end = match.end()
-            # Include any comment before the card and whitespace after
-            # Look for comment before
-            comment_match = re.search(r'<!--[^>]*?-->\s*$', content[:start])
-            if comment_match:
-                start = comment_match.start()
-            # Remove trailing whitespace
-            while end < len(content) and content[end] in '\n\r\t ':
-                end += 1
-            content = content[:start] + content[end:]
-            removed = True
-            break
-
-    if removed:
-        # Clean up extra whitespace
+    tag_re = re.compile(r'<div\b[^>]*>|</div>')
+    for start_match in re.finditer(r'<div class="col-lg-4 col-md-6">', content):
+        depth = 0
+        end = None
+        for tag in tag_re.finditer(content, start_match.start()):
+            depth += 1 if tag.group(0).startswith("<div") else -1
+            if depth == 0:
+                end = tag.end()
+                break
+        if end is None:
+            continue
+        if f'href="{slug}.html"' not in content[start_match.start():end]:
+            continue
+        start = start_match.start()
+        comment = re.search(r'<!--[^>]*?-->\s*$', content[:start])
+        if comment:
+            start = comment.start()
+        while end < len(content) and content[end] in "\n\r\t ":
+            end += 1
+        content = content[:start] + content[end:]
         content = re.sub(r'\n{4,}', '\n\n', content)
-        
         with open(index_path, "w", encoding="utf-8") as f:
             f.write(content)
         return True
-    
-    return False
 
+    return False
 
 def update_homepage_featured_default():
     """Update homepage to restore default featured card."""

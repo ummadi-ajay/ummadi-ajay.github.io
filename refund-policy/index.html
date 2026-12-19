@@ -34,7 +34,7 @@
     <meta name="twitter:image" content="https://makerworkslab.in/images/social/home.jpg">
 
     <!-- Scripts & Components -->
-    <script src="/components.js?v=4" defer></script>
+    <script src="/components.js?v=5" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
 
@@ -50,14 +50,14 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=2">
+<link rel="stylesheet" href="/styles.css?v=3">
 
     <style>
         :root {
-            --primary: #c2410c;
-            --primary-dark: #9a3412;
-            --secondary: #c2410c;
-            --dark: #161412;
+            --primary: #e65100;
+            --primary-dark: #b33f00;
+            --secondary: #e65100;
+            --dark: #0b1f3a;
             --glass-bg: rgba(255, 255, 255, 0.7);
             --glass-border: rgba(255, 255, 255, 0.4);
             --card-shadow: 0 40px 80px -15px rgba(0, 0, 0, 0.08);
@@ -65,7 +65,7 @@
 
         body {
             font-family: 'Inter', sans-serif;
-            background: #faf8f5;
+            background: #f7f9fc;
             color: var(--dark);
             overflow-x: hidden;
             padding-top: 90px;
@@ -77,7 +77,7 @@
             width: 600px;
             height: 600px;
             border-radius: 50%;
-            background: radial-gradient(circle, rgba(194, 65, 12, 0.05) 0%, rgba(194, 65, 12, 0) 70%);
+            background: radial-gradient(circle, rgba(230, 81, 0, 0.05) 0%, rgba(230, 81, 0, 0) 70%);
             filter: blur(80px);
             z-index: -1;
             pointer-events: none;
@@ -86,7 +86,7 @@
         .bg-glow-1 { top: -10%; right: -10%; }
         .bg-glow-2 {
             bottom: -10%; left: -10%;
-            background: radial-gradient(circle, rgba(194, 65, 12, 0.04) 0%, rgba(194, 65, 12, 0) 70%);
+            background: radial-gradient(circle, rgba(230, 81, 0, 0.04) 0%, rgba(230, 81, 0, 0) 70%);
         }
         @keyframes pulse {
             0% { transform: scale(1) translate(0, 0); }
@@ -103,15 +103,15 @@
             content: '';
             position: absolute;
             inset: 0;
-            background: radial-gradient(ellipse at 50% 0%, rgba(194, 65, 12, 0.06) 0%, transparent 70%);
+            background: radial-gradient(ellipse at 50% 0%, rgba(230, 81, 0, 0.06) 0%, transparent 70%);
             pointer-events: none;
         }
         .badge-pill {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: rgba(194, 65, 12, 0.08);
-            border: 1px solid rgba(194, 65, 12, 0.2);
+            background: rgba(230, 81, 0, 0.08);
+            border: 1px solid rgba(230, 81, 0, 0.2);
             color: var(--primary);
             padding: 8px 20px;
             border-radius: 100px;
@@ -131,14 +131,14 @@
             margin-bottom: 16px;
         }
         .hero-title .gradient-text {
-            background: linear-gradient(135deg, #c2410c, #c2410c);
+            background: linear-gradient(135deg, #e65100, #e65100);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
         }
         .hero-sub {
             font-size: 1.1rem;
-            color: #78716c;
+            color: #4a5a73;
             max-width: 550px;
             margin: 0 auto;
             line-height: 1.7;
@@ -161,13 +161,13 @@
             position: absolute;
             top: 0; left: 0;
             width: 4px; height: 100%;
-            background: linear-gradient(180deg, #c2410c, #c2410c);
+            background: linear-gradient(180deg, #e65100, #e65100);
             border-radius: 4px 0 0 4px;
         }
         .policy-card:hover {
             transform: translateY(-4px);
-            box-shadow: 0 20px 50px rgba(194, 65, 12, 0.08);
-            border-color: rgba(194, 65, 12, 0.15);
+            box-shadow: 0 20px 50px rgba(230, 81, 0, 0.08);
+            border-color: rgba(230, 81, 0, 0.15);
         }
         .policy-card-icon {
             display: inline-flex;
@@ -176,14 +176,14 @@
             width: 48px;
             height: 48px;
             border-radius: 14px;
-            background: linear-gradient(135deg, rgba(194, 65, 12, 0.1), rgba(194, 65, 12, 0.1));
+            background: linear-gradient(135deg, rgba(230, 81, 0, 0.1), rgba(230, 81, 0, 0.1));
             color: var(--primary);
             font-size: 1.3rem;
             margin-bottom: 16px;
             transition: all 0.3s ease;
         }
         .policy-card:hover .policy-card-icon {
-            background: linear-gradient(135deg, #c2410c, #c2410c);
+            background: linear-gradient(135deg, #e65100, #e65100);
             color: #fff;
             transform: scale(1.1) rotate(5deg);
         }
@@ -197,7 +197,7 @@
         .policy-card p, .policy-card li {
             font-size: 1rem;
             line-height: 1.75;
-            color: #57534e;
+            color: #2b3a52;
             margin-bottom: 0;
         }
         .policy-card ul {
@@ -235,7 +235,7 @@
 
         /* Contact CTA */
         .cta-card {
-            background: linear-gradient(135deg, #c2410c 0%, #c2410c 100%);
+            background: linear-gradient(135deg, #e65100 0%, #e65100 100%);
             border-radius: 24px;
             padding: 48px 40px;
             text-align: center;
@@ -264,7 +264,7 @@
             align-items: center;
             gap: 8px;
             background: #ffffff;
-            color: #c2410c;
+            color: #e65100;
             padding: 14px 32px;
             border-radius: 100px;
             font-weight: 800;
@@ -276,7 +276,7 @@
         .cta-btn:hover {
             transform: translateY(-3px);
             box-shadow: 0 14px 30px rgba(0,0,0,0.2);
-            color: #c2410c;
+            color: #e65100;
         }
 
         @media (max-width: 767px) {
@@ -285,7 +285,7 @@
         }
     </style>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/theme.css?v=1">
+    <link rel="stylesheet" href="/theme.css?v=2">
 </head>
 <body>
     <!-- Background Glows -->
@@ -297,10 +297,10 @@
     :root {
         --nav-glass-bg: rgba(255, 255, 255, 0.88);
         --nav-glass-scrolled: rgba(255, 255, 255, 0.96);
-        --primary-gradient: linear-gradient(135deg, #c2410c 0%, #c2410c 100%);
-        --text-primary: #161412;
-        --text-secondary: #57534e;
-        --text-muted: #78716c;
+        --primary-gradient: linear-gradient(135deg, #e65100 0%, #e65100 100%);
+        --text-primary: #0b1f3a;
+        --text-secondary: #2b3a52;
+        --text-muted: #4a5a73;
     }
 
     .navbar-ultra {
@@ -343,7 +343,7 @@
     }
 
     .brand-title {
-        color: #161412;
+        color: #0b1f3a;
         font-weight: 800;
         font-family: 'Inter', sans-serif;
         letter-spacing: -0.02em;
@@ -353,7 +353,7 @@
     }
 
     .navbar-brand:hover .brand-title {
-        color: #c2410c;
+        color: #e65100;
     }
 
     /* Top-Level Nav Links */
@@ -374,13 +374,13 @@
     }
 
     .navbar-ultra .nav-link:hover {
-        color: #c2410c !important;
-        background: rgba(194, 65, 12, 0.06);
+        color: #e65100 !important;
+        background: rgba(230, 81, 0, 0.06);
     }
 
     .navbar-ultra .nav-link.active {
-        color: #c2410c !important;
-        background: rgba(194, 65, 12, 0.08);
+        color: #e65100 !important;
+        background: rgba(230, 81, 0, 0.08);
         font-weight: 700;
     }
 
@@ -446,7 +446,7 @@
     .dropdown-menu {
         border: 1px solid rgba(0, 0, 0, 0.06);
         border-radius: 18px;
-        box-shadow: 0 20px 40px -10px rgba(22, 20, 18, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.04);
+        box-shadow: 0 20px 40px -10px rgba(11, 31, 58, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.04);
         padding: 0.6rem;
         background: rgba(255, 255, 255, 0.95);
         backdrop-filter: blur(24px);
@@ -457,7 +457,7 @@
     .dropdown-item {
         border-radius: 12px;
         padding: 0.65rem 0.85rem;
-        color: #161412;
+        color: #0b1f3a;
         display: flex;
         align-items: center;
         gap: 12px;
@@ -472,22 +472,22 @@
 
     .dropdown-item:hover,
     .dropdown-item:focus {
-        background: rgba(194, 65, 12, 0.06);
-        color: #c2410c;
+        background: rgba(230, 81, 0, 0.06);
+        color: #e65100;
         transform: translateX(3px);
     }
 
     .dropdown-item.active {
-        background: rgba(194, 65, 12, 0.08);
-        color: #c2410c;
+        background: rgba(230, 81, 0, 0.08);
+        color: #e65100;
     }
 
     .dropdown-item .item-icon {
         width: 34px;
         height: 34px;
         border-radius: 9px;
-        background: #f3efe9;
-        color: #57534e;
+        background: #eef2f8;
+        color: #2b3a52;
         display: inline-flex;
         align-items: center;
         justify-content: center;
@@ -499,7 +499,7 @@
     .dropdown-item:hover .item-icon {
         background: var(--primary-gradient);
         color: #ffffff;
-        box-shadow: 0 4px 10px rgba(194, 65, 12, 0.25);
+        box-shadow: 0 4px 10px rgba(230, 81, 0, 0.25);
     }
 
     .dropdown-item .item-info {
@@ -541,7 +541,7 @@
         border-radius: 9999px;
         border: none;
         text-decoration: none !important;
-        box-shadow: 0 4px 14px rgba(194, 65, 12, 0.32);
+        box-shadow: 0 4px 14px rgba(230, 81, 0, 0.32);
         transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         white-space: nowrap;
         position: relative;
@@ -561,7 +561,7 @@
 
     .btn-navbar-cta:hover {
         transform: translateY(-1px);
-        box-shadow: 0 8px 22px rgba(194, 65, 12, 0.42);
+        box-shadow: 0 8px 22px rgba(230, 81, 0, 0.42);
         color: #ffffff !important;
     }
 
@@ -585,7 +585,7 @@
     /* Mobile Toggler */
     .menu-toggler {
         border: none;
-        background: rgba(194, 65, 12, 0.08);
+        background: rgba(230, 81, 0, 0.08);
         width: 40px;
         height: 40px;
         border-radius: 10px;
@@ -603,14 +603,14 @@
 
     .menu-toggler:focus {
         outline: none;
-        box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.2);
+        box-shadow: 0 0 0 3px rgba(230, 81, 0, 0.2);
     }
 
     .menu-toggler span {
         display: block;
         width: 18px;
         height: 2px;
-        background: #c2410c;
+        background: #e65100;
         transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
         border-radius: 4px;
         transform-origin: center;
@@ -693,15 +693,15 @@
             font-size: 1rem !important;
             padding: 0.75rem 1rem !important;
             border-radius: 12px;
-            color: #161412 !important;
+            color: #0b1f3a !important;
             font-weight: 600;
             background: transparent;
         }
 
         .navbar-ultra .nav-link:hover,
         .navbar-ultra .nav-link.active {
-            background: #f6ede4 !important;
-            color: #c2410c !important;
+            background: #fff1e6 !important;
+            color: #e65100 !important;
         }
 
         .dropdown-menu {
@@ -710,9 +710,9 @@
             float: none;
             width: 100%;
             transform: none !important;
-            background: #faf8f5 !important;
+            background: #f7f9fc !important;
             box-shadow: none;
-            border: 1px solid #e7e1d8;
+            border: 1px solid #d5dce8;
             margin: 0.35rem 0 0.6rem 0 !important;
             padding: 0.5rem !important;
             border-radius: 14px;
@@ -975,21 +975,21 @@
                 <div class="timeline-item">
                     <span class="timeline-badge badge-green">Full Refund</span>
                     <div>
-                        <strong style="color: #161412;">7 Days or More Before Program Start</strong>
+                        <strong style="color: #0b1f3a;">7 Days or More Before Program Start</strong>
                         <p class="mt-1 mb-0" style="font-size: 0.95rem;">Full refund minus a small administrative processing fee.</p>
                     </div>
                 </div>
                 <div class="timeline-item">
                     <span class="timeline-badge badge-yellow">50% Refund</span>
                     <div>
-                        <strong style="color: #161412;">Less Than 7 Days Before Program Start</strong>
+                        <strong style="color: #0b1f3a;">Less Than 7 Days Before Program Start</strong>
                         <p class="mt-1 mb-0" style="font-size: 0.95rem;">50% refund or full credit towards a future program — your choice.</p>
                     </div>
                 </div>
                 <div class="timeline-item">
                     <span class="timeline-badge badge-red">No Refund</span>
                     <div>
-                        <strong style="color: #161412;">After Program Commencement</strong>
+                        <strong style="color: #0b1f3a;">After Program Commencement</strong>
                         <p class="mt-1 mb-0" style="font-size: 0.95rem;">No refunds for sessions already attended or for the remainder of the program if cancelled mid-course.</p>
                     </div>
                 </div>

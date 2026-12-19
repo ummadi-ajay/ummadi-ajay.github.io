@@ -1,35 +1,39 @@
 /*
- * MakerWorks Lab — "Clean premium" theme
+ * MakerWorks Lab theme — navy + bright orange
  * Loaded last on every page, after each page's own <style>, so it sets the
- * shared look: warm paper background, ink text, one orange accent, serif
- * headlines, hairline borders and quiet shadows.
+ * shared look: white background, deep navy text, bright orange buttons and
+ * highlights, serif headlines, clear borders.
+ * Contrast: navy on white 16.5:1, body text 11.5:1, navy on orange 5.8:1,
+ * small orange text (#c74400) 5:1.
  */
 
 :root:root {
-  --mw-paper: #faf8f5;
-  --mw-paper-2: #f3efe9;
+  --mw-paper: #ffffff;
+  --mw-paper-2: #f2f5fa;
   --mw-surface: #ffffff;
-  --mw-ink: #161412;
-  --mw-ink-2: #2b2724;
-  --mw-text: #57534e;
-  --mw-muted: #78716c;
-  --mw-line: #e7e1d8;
-  --mw-line-strong: #d6cfc4;
-  --mw-accent: #c2410c;
-  --mw-accent-dark: #9a3412;
-  --mw-tint: #f6ede4;
+  --mw-ink: #0b1f3a;
+  --mw-ink-2: #16325c;
+  --mw-text: #2b3a52;
+  --mw-muted: #4a5a73;
+  --mw-line: #d5dce8;
+  --mw-line-strong: #b8c3d6;
+  --mw-accent: #e65100;
+  --mw-fill: #ff6a00;
+  --mw-accent-text: #c74400;
+  --mw-accent-dark: #b33f00;
+  --mw-tint: #fff1e6;
   --mw-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
   --mw-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --mw-radius: 10px;
-  --mw-shadow: 0 1px 2px rgba(22, 20, 18, 0.04), 0 8px 24px rgba(22, 20, 18, 0.05);
+  --mw-shadow: 0 1px 2px rgba(11, 31, 58, 0.06), 0 10px 28px rgba(11, 31, 58, 0.08);
 
   /* Variables the pages already use */
   --primary: var(--mw-accent);
   --primary-dark: var(--mw-accent-dark);
-  --primary-rgb: 194, 65, 12;
+  --primary-rgb: 230, 81, 0;
   --secondary: var(--mw-ink);
   --accent: var(--mw-accent);
-  --accent-rgb: 194, 65, 12;
+  --accent-rgb: 230, 81, 0;
   --dark: var(--mw-ink);
   --light: var(--mw-surface);
   --bg-offset: var(--mw-paper-2);
@@ -40,32 +44,32 @@
   --text-secondary: var(--mw-text);
   --text-muted: var(--mw-muted);
   --primary-gradient: linear-gradient(0deg, var(--mw-accent), var(--mw-accent));
-  --primary-glow: rgba(194, 65, 12, 0.12);
+  --primary-glow: rgba(255, 106, 0, 0.15);
   --shadow-glow: var(--mw-shadow);
   --shadow-ultra: var(--mw-shadow);
   --card-shadow: var(--mw-shadow);
-  --nav-glass-bg: rgba(250, 248, 245, 0.9);
-  --nav-glass-scrolled: rgba(250, 248, 245, 0.97);
+  --nav-glass-bg: rgba(255, 255, 255, 0.92);
+  --nav-glass-scrolled: rgba(255, 255, 255, 0.98);
   --font-heading: var(--mw-serif);
   --font-body: var(--mw-sans);
 
   /* Bootstrap */
-  --bs-primary: #c2410c;
-  --bs-primary-rgb: 194, 65, 12;
-  --bs-secondary-rgb: 87, 83, 78;
-  --bs-dark-rgb: 22, 20, 18;
-  --bs-light-rgb: 243, 239, 233;
+  --bs-primary: #e65100;
+  --bs-primary-rgb: 230, 81, 0;
+  --bs-secondary-rgb: 74, 90, 115;
+  --bs-dark-rgb: 11, 31, 58;
+  --bs-light-rgb: 242, 245, 250;
   --bs-body-bg: var(--mw-paper);
   --bs-body-color: var(--mw-text);
   --bs-body-font-family: var(--mw-sans);
   --bs-emphasis-color: var(--mw-ink);
   --bs-secondary-color: var(--mw-muted);
   --bs-border-color: var(--mw-line);
-  --bs-link-color: var(--mw-accent);
-  --bs-link-color-rgb: 194, 65, 12;
+  --bs-link-color: var(--mw-accent-text);
+  --bs-link-color-rgb: 199, 68, 0;
   --bs-link-hover-color: var(--mw-accent-dark);
-  --bs-link-hover-color-rgb: 154, 52, 18;
-  --bs-code-color: #9a3412;
+  --bs-link-hover-color-rgb: 179, 63, 0;
+  --bs-code-color: #b33f00;
 }
 
 /* ---------- Base ---------- */
@@ -76,6 +80,9 @@ html body {
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
+
+body p, body li { color: inherit; }
+body .lead { color: var(--mw-text); }
 
 ::selection { background: var(--mw-accent); color: #fff; }
 
@@ -98,7 +105,7 @@ body .display-5, body .display-6,
 body .section-title, body .hero-title, body [class*="hero-title"],
 body [class*="section-heading"], body .blog-title, body .post-title {
   font-family: var(--mw-serif) !important;
-  font-weight: 500 !important;
+  font-weight: 600 !important;
   letter-spacing: -0.015em !important;
   color: var(--mw-ink);
   font-variation-settings: "opsz" 96;
@@ -135,7 +142,7 @@ body [class*="hero-badge"], body [class*="section-label"] {
   letter-spacing: 0.08em;
 }
 
-body .text-primary { color: var(--mw-accent) !important; }
+body .text-primary { color: var(--mw-accent-text) !important; }
 body .bg-primary { background-color: var(--mw-accent) !important; }
 body .text-dark { color: var(--mw-ink) !important; }
 body .bg-dark { background-color: var(--mw-ink) !important; }
@@ -152,8 +159,14 @@ body .btn {
   transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
 }
 
-body .btn-primary, body .btn-dark, body [class*="btn-gradient"], body .btn-enroll,
+body .btn-primary, body [class*="btn-gradient"], body .btn-enroll,
 body [class*="btn-premium"], body .btn-cta {
+  background: var(--mw-fill) !important;
+  border-color: var(--mw-fill) !important;
+  color: var(--mw-ink) !important;
+  font-weight: 700 !important;
+}
+body .btn-dark {
   background: var(--mw-ink) !important;
   border-color: var(--mw-ink) !important;
   color: #fff !important;
@@ -161,8 +174,8 @@ body [class*="btn-premium"], body .btn-cta {
 body .btn-primary:hover, body .btn-dark:hover, body [class*="btn-gradient"]:hover,
 body .btn-enroll:hover, body [class*="btn-premium"]:hover, body .btn-cta:hover,
 body .btn-primary:focus-visible {
-  background: var(--mw-accent) !important;
-  border-color: var(--mw-accent) !important;
+  background: var(--mw-ink) !important;
+  border-color: var(--mw-ink) !important;
   color: #fff !important;
   transform: none;
 }
@@ -170,7 +183,7 @@ body .btn-primary:focus-visible {
 body .btn-outline-primary, body .btn-outline-dark, body .btn-outline-secondary,
 body .btn-light, body .btn-white, body .btn-glass {
   background: transparent !important;
-  border: 1px solid var(--mw-ink) !important;
+  border: 2px solid var(--mw-ink) !important;
   color: var(--mw-ink) !important;
 }
 body .btn-outline-primary:hover, body .btn-outline-dark:hover,
@@ -203,7 +216,7 @@ body [class$="-card"]:hover, body [class*="-card "]:hover, body .card:hover {
 /* Tone down the big floating "glass" radiuses and glows */
 body .rounded-4, body .rounded-5 { border-radius: var(--mw-radius) !important; }
 body .shadow-lg, body .shadow { box-shadow: var(--mw-shadow) !important; }
-body .shadow-sm { box-shadow: 0 1px 2px rgba(22, 20, 18, 0.05) !important; }
+body .shadow-sm { box-shadow: 0 1px 2px rgba(11, 31, 58, 0.08) !important; }
 
 body img.rounded-4, body img.rounded-5, body img.rounded-3 { border-radius: 6px !important; }
 
@@ -255,15 +268,15 @@ body .navbar .nav-link {
   position: relative;
 }
 body .navbar .nav-link:hover, body .navbar .nav-link.active, body .navbar .nav-link.show {
-  color: var(--mw-accent) !important;
+  color: var(--mw-accent-text) !important;
 }
 @media (min-width: 1200px) {
   body .navbar .nav-link.active::after {
     content: "";
     position: absolute;
     left: .75rem; right: .75rem; bottom: .2rem;
-    height: 2px;
-    background: var(--mw-accent);
+    height: 3px;
+    background: var(--mw-fill);
   }
 }
 body .navbar .dropdown-menu {
@@ -277,13 +290,15 @@ body .navbar .dropdown-item:hover, body .navbar .dropdown-item:focus {
   color: var(--mw-accent) !important;
 }
 body .navbar .btn, body .navbar [class*="btn-"] {
+  background: var(--mw-fill) !important;
+  border-color: var(--mw-fill) !important;
+  color: var(--mw-ink) !important;
+  font-weight: 700 !important;
+}
+body .navbar .btn:hover, body .navbar [class*="btn-"]:hover {
   background: var(--mw-ink) !important;
   border-color: var(--mw-ink) !important;
   color: #fff !important;
-}
-body .navbar .btn:hover, body .navbar [class*="btn-"]:hover {
-  background: var(--mw-accent) !important;
-  border-color: var(--mw-accent) !important;
 }
 body .navbar-toggler {
   border: 1px solid var(--mw-line-strong) !important;
@@ -300,7 +315,7 @@ body input[type="tel"], body input[type="search"], body textarea, body select {
 }
 body .form-control:focus, body .form-select:focus, body input:focus, body textarea:focus {
   border-color: var(--mw-ink) !important;
-  box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.15) !important;
+  box-shadow: 0 0 0 3px rgba(255, 106, 0, 0.25) !important;
 }
 
 /* ---------- Footer ---------- */
@@ -316,7 +331,7 @@ body footer h5, body footer h6, body footer .footer-title {
   color: var(--mw-ink) !important;
 }
 body footer a { color: var(--mw-text) !important; }
-body footer a:hover { color: var(--mw-accent) !important; }
+body footer a:hover { color: var(--mw-accent-text) !important; }
 
 /* ---------- Accordions / FAQ ---------- */
 body .accordion-item {
@@ -331,7 +346,7 @@ body .accordion-button {
   color: var(--mw-ink) !important;
   font-weight: 600;
 }
-body .accordion-button:not(.collapsed) { color: var(--mw-accent) !important; }
+body .accordion-button:not(.collapsed) { color: var(--mw-accent-text) !important; }
 
 /* ---------- Code blocks keep their dark editor look ---------- */
 body pre, body pre code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important; }
@@ -347,11 +362,11 @@ body [class*="eyebrow"], body [class*="section-label"], body .tag-pill {
   background: transparent !important;
   border: 0 !important;
   box-shadow: none !important;
-  color: var(--mw-accent) !important;
+  color: var(--mw-accent-text) !important;
   font-family: var(--mw-sans) !important;
-  font-size: .72rem !important;
-  font-weight: 600 !important;
-  letter-spacing: .16em !important;
+  font-size: .78rem !important;
+  font-weight: 700 !important;
+  letter-spacing: .14em !important;
   text-transform: uppercase;
   padding-left: 0 !important;
   padding-right: 0 !important;
@@ -379,4 +394,15 @@ body .navbar-brand[style*="background-clip"] {
   color: var(--mw-ink) !important;
   font-family: var(--mw-serif) !important;
   font-weight: 600 !important;
+}
+
+/* Secondary buttons stay outlined so the orange primary action stands out */
+body .btn-premium[class*="outline"], body [class*="btn-outline-mw"], body .btn-secondary-mw {
+  background: rgba(255, 255, 255, 0.85) !important;
+  border: 2px solid var(--mw-ink) !important;
+  color: var(--mw-ink) !important;
+}
+body .btn-premium[class*="outline"]:hover, body [class*="btn-outline-mw"]:hover, body .btn-secondary-mw:hover {
+  background: var(--mw-ink) !important;
+  color: #fff !important;
 }
