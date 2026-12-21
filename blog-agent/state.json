@@ -1,27 +1,33 @@
 {
-  "last_topic_index": 10,
+  "last_topic_index": 11,
   "published_posts": [
-    "computer-vision-for-robotics-giving-robots-the-gift-of-sight",
-    "humanoid-robots-ai-the-future-walking-among-us",
-    "autonomous-vehicles-driving-the-future-of-robotics-ai",
-    "ai-powered-drones-the-future-is-flying-high",
-    "cobots-your-future-teammate-in-the-world-of-robotics-stem",
-    "industrial-robotics-automation-powering-modern-manufacturing",
-    "robots-in-scrubs-how-ai-and-automation-are-healing-india",
-    "space-robotics-your-robotic-journey-to-the-stars",
-    "swarm-robotics-the-power-of-many-little-robots-working-toget",
-    "robot-ethics-safety-building-a-responsible-robotic-future",
     "the-brains-behind-the-bots-exploring-ai-in-robotics-with-mak",
-    "untitled-post-20260706",
     "squishy-wonders-dive-into-the-world-of-soft-robotics-with-ma",
     "agricultural-robots-cultivating-the-future-of-farming-in-ind",
-    "warehouse-wonders-how-robots-power-indias-logistics-future",
+    "swarm-robotics-the-power-of-many-little-robots-working-toget",
+    "autonomous-vehicles-driving-the-future-of-robotics-ai",
+    "cobots-your-future-teammate-in-the-world-of-robotics-stem",
+    "humanoid-robots-ai-the-future-walking-among-us",
+    "computer-vision-for-robotics-giving-robots-the-gift-of-sight",
+    "robots-in-scrubs-how-ai-and-automation-are-healing-india",
+    "industrial-robotics-automation-powering-modern-manufacturing",
+    "space-robotics-your-robotic-journey-to-the-stars",
+    "ai-powered-drones-the-future-is-flying-high",
     "reinforcement-learning-how-robots-learn-like-us",
-    "untitled-post-20260914",
-    "untitled-post-20261008"
+    "robot-ethics-safety-building-a-responsible-robotic-future",
+    "warehouse-wonders-how-robots-power-indias-logistics-future",
+    "diy-soft-robotics-build-your-own-pneumatic-silicone-robot"
   ],
-  "last_run": "2026-11-05T12:37:12.926892",
-  "recent_posts": [],
+  "last_run": "2026-12-21T12:08:40.371706",
+  "recent_posts": [
+    {
+      "slug": "diy-soft-robotics-build-your-own-pneumatic-silicone-robot",
+      "title": "DIY Soft Robotics: Build Your Own Pneumatic Silicone Robot!",
+      "badge": "Research",
+      "badge_color": "linear-gradient(135deg, #e65100, #e65100)",
+      "short_description": "Explore soft robotics! Learn how flexible silicone actuators and pneumatic air pumps bring bio-inspired robots to life."
+    }
+  ],
   "redirected_posts": [
     "agricultural-robots-cultivating-the-future-of-farming-in-ind-20261102",
     "agricultural-robots-smart-farming-for-indias-future-makerwor",
