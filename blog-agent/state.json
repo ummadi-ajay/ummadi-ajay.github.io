@@ -1,5 +1,5 @@
 {
-  "last_topic_index": 11,
+  "last_topic_index": 12,
   "published_posts": [
     "the-brains-behind-the-bots-exploring-ai-in-robotics-with-mak",
     "squishy-wonders-dive-into-the-world-of-soft-robotics-with-ma",
@@ -16,9 +16,10 @@
     "reinforcement-learning-how-robots-learn-like-us",
     "robot-ethics-safety-building-a-responsible-robotic-future",
     "warehouse-wonders-how-robots-power-indias-logistics-future",
-    "diy-soft-robotics-build-your-own-pneumatic-silicone-robot"
+    "diy-soft-robotics-build-your-own-pneumatic-silicone-robot",
+    "build-a-mini-harvesting-robot-agri-tech-for-young-makers"
   ],
-  "last_run": "2026-12-21T12:08:40.371706",
+  "last_run": "2026-12-24T11:48:10.690143",
   "recent_posts": [
     {
       "slug": "diy-soft-robotics-build-your-own-pneumatic-silicone-robot",
@@ -26,6 +27,13 @@
       "badge": "Research",
       "badge_color": "linear-gradient(135deg, #e65100, #e65100)",
       "short_description": "Explore soft robotics! Learn how flexible silicone actuators and pneumatic air pumps bring bio-inspired robots to life."
+    },
+    {
+      "slug": "build-a-mini-harvesting-robot-agri-tech-for-young-makers",
+      "title": "Build a Mini Harvesting Robot: Agri-Tech for Young Makers",
+      "badge": "Agriculture",
+      "badge_color": "linear-gradient(135deg, #198754, #adb5bd)",
+      "short_description": "Explore the tech behind harvesting robots and learn how to build your own mini agri-bot project!"
     }
   ],
   "redirected_posts": [
