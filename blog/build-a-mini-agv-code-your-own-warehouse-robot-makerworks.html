@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Build a Mini AGV: Code Your Own Warehouse Robot | MakerWorks | MakerWorks Blog</title>
+
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Build a Mini AGV: Code Your Own Warehouse Robot | MakerWorks | MakerWorks Blog">
+    <meta name="description" content="Discover how warehouse robots and AGVs power India's logistics. Learn the tech behind fulfillment hubs and build your own mini line-follower robot!">
+    <meta name="keywords" content="warehouse robots, AGV, logistics automation, Amazon robots, fulfillment robots">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:site_name" content="MakerWorks Lab">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://makerworkslab.in/blog/build-a-mini-agv-code-your-own-warehouse-robot-makerworks.html">
+    <meta property="og:title" content="MakerWorks Lab | Robotics &amp; AI">
+    <meta property="og:description" content="Discover how warehouse robots and AGVs power India's logistics. Learn the tech behind fulfillment hubs and build your own mini line-follower robot!">
+    
+    <meta property="og:image" content="https://makerworkslab.in/blog/blogphotos/build-a-mini-agv-code-your-own-warehouse-robot-makerworks.jpg">
+    <meta property="og:image:secure_url" content="https://makerworkslab.in/blog/blogphotos/build-a-mini-agv-code-your-own-warehouse-robot-makerworks.jpg">
+    
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://makerworkslab.in/blog/build-a-mini-agv-code-your-own-warehouse-robot-makerworks.html">
+    <meta name="twitter:title" content="MakerWorks Lab | Robotics &amp; AI">
+    <meta name="twitter:description" content="Discover how warehouse robots and AGVs power India's logistics. Learn the tech behind fulfillment hubs and build your own mini line-follower robot!">
+    
+    <meta name="twitter:image" content="https://makerworkslab.in/blog/blogphotos/build-a-mini-agv-code-your-own-warehouse-robot-makerworks.jpg">
+    
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="canonical" href="https://makerworkslab.in/blog/build-a-mini-agv-code-your-own-warehouse-robot-makerworks.html">
+
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/styles.css?v=3">
+
+    <!-- Scripts -->
+    <script src="/components.js?v=5" defer></script>
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Build a Mini AGV: Code Your Own Warehouse Robot | MakerWorks",
+        "description": "Discover how warehouse robots and AGVs power India's logistics. Learn the tech behind fulfillment hubs and build your own mini line-follower robot!",
+        "author": {
+            "@type": "Organization",
+            "name": "MakerWorks"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "MakerWorks",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://makerworkslab.in/images/logo.png"
+            }
+        },
+        "datePublished": "2026-12-28T13:32:35+05:30",
+        "dateModified": "2026-12-28T13:32:35+05:30",
+        "mainEntityOfPage": "https://makerworkslab.in/blog/build-a-mini-agv-code-your-own-warehouse-robot-makerworks.html"
+    }
+    </script>
+
+    <style>
+        .blog-content img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin: 2rem auto;
+            display: block;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .blog-content pre {
+            background-color: #282c34;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            position: relative;
+        }
+
+        .blog-content h2 {
+            margin-top: 3rem;
+            margin-bottom: 1.5rem;
+            color: #0b1f3a;
+            font-weight: 700;
+        }
+
+        .blog-content h3 {
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: #444;
+            font-weight: 600;
+        }
+
+        .blog-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #2b3a52;
+            margin-bottom: 1.5rem;
+        }
+
+        .blog-content ul,
+        .blog-content ol {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #2b3a52;
+            margin-bottom: 1.5rem;
+            padding-left: 2rem;
+        }
+
+        .blog-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        .blog-content blockquote {
+            border-left: 4px solid #0b1f3a;
+            padding: 1rem 1.5rem;
+            margin: 1.5rem 0;
+            background: #f7f9fc;
+            border-radius: 0 12px 12px 0;
+            font-style: italic;
+            color: #555;
+        }
+
+        .blog-header {
+            background: linear-gradient(135deg, #f7f9fc 0%, #eef2f8 100%);
+            padding: 120px 0 60px;
+            margin-bottom: 60px;
+        }
+
+        .featured-image-placeholder {
+            width: 100%;
+            height: 350px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #e65100, #16325c);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .featured-image-placeholder i {
+            font-size: 5rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .featured-image {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .image-credit {
+            font-size: 0.85rem;
+            color: #4a5a73;
+            text-align: right;
+            margin-bottom: 2rem;
+        }
+
+        .image-credit a {
+            color: #e65100;
+            text-decoration: none;
+        }
+
+        .image-credit a:hover {
+            text-decoration: underline;
+        }
+    </style>
+    <link rel="stylesheet" href="/navbar.css?v=1">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/theme.css?v=16">
+    <script src="/analytics.js?v=1" defer></script>
+</head>
+
+<body>
+
+    <div id="navbar-placeholder"><!-- navbar:start -->
+
+<nav class="navbar navbar-expand-xl navbar-ultra" id="mainNav">
+    <div class="container-fluid px-lg-5">
+        <!-- Brand Title -->
+        <a class="navbar-brand" href="/">
+            <span class="brand-title">MAKERWORKS</span>
+        </a>
+
+        <!-- Hamburger Toggler (Mobile) -->
+        <button class="navbar-toggler menu-toggler d-xl-none" type="button"
+            aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation" id="navbarToggler">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- Navbar Links Collapsible Container -->
+        <div class="collapse navbar-collapse justify-content-end" id="navbarMain">
+            <ul class="navbar-nav align-items-xl-center">
+                <!-- 1. Home -->
+                <li class="nav-item">
+                    <a class="nav-link" href="/">Home</a>
+                </li>
+
+                <!-- 2. Programs Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button"
+                        aria-expanded="false">
+                        Programs
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a class="dropdown-item" href="/programs/beginner/">
+                                <span class="item-icon"><i class="bi bi-1-circle-fill"></i></span>
+                                <span class="item-info">
+                                    <span class="item-title">Beginner Level</span>
+                                    <span class="item-desc">Ages 8–10 · Start your journey</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/programs/intermediate/">
+                                <span class="item-icon"><i class="bi bi-2-circle-fill"></i></span>
+                                <span class="item-info">
+                                    <span class="item-title">Intermediate Level</span>
+                                    <span class="item-desc">Ages 11–14 · Level up skills</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/programs/portfolio/">
+                                <span class="item-icon"><i class="bi bi-3-circle-fill"></i></span>
+                                <span class="item-info">
+                                    <span class="item-title">Portfolio Program</span>
+                                    <span class="item-desc">Grade 8+ · Projects & proof</span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <!-- 3. Competitions Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button"
+                        aria-expanded="false">
+                        Competitions
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a class="dropdown-item" href="/competitions/vex/">
+                                <span class="item-icon"><i class="bi bi-robot"></i></span>
+                                <span class="item-info">
+                                    <span class="item-title">VEX IQ</span>
+                                    <span class="item-desc">Team robotics challenge</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/competitions/wro/">
+                                <span class="item-icon"><i class="bi bi-cpu"></i></span>
+                                <span class="item-info">
+                                    <span class="item-title">WRO</span>
+                                    <span class="item-desc">World Robot Olympiad</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/competitions/coolest/">
+                                <span class="item-icon"><i class="bi bi-snow"></i></span>
+                                <span class="item-info">
+                                    <span class="item-title">Coolest Projects</span>
+                                    <span class="item-desc">Showcase innovation</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li class="dropdown-divider"></li>
+                        <li>
+                            <a class="dropdown-item" href="/competitions/mekathalon/">
+                                <span class="item-icon"><i class="bi bi-star"></i></span>
+                                <span class="item-info">
+                                    <span class="item-title">Mekathlon</span>
+                                    <span class="item-desc">STEM tournament</span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <!-- 4. Access Program -->
+                <li class="nav-item">
+                    <a class="nav-link" href="/access-program/">Access Program</a>
+                </li>
+
+                <!-- 5. Explore Dropdown (Blog, Gallery, App, Reschedule, Hiring) -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button"
+                        aria-expanded="false">
+                        Explore
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a class="dropdown-item" href="/blog/">
+                                <span class="item-icon"><i class="bi bi-newspaper"></i></span>
+                                <span class="item-info">
+                                    <span class="item-title">Blog</span>
+                                    <span class="item-desc">Robotics guides & articles</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/gallery/">
+                                <span class="item-icon"><i class="bi bi-image-fill"></i></span>
+                                <span class="item-info">
+                                    <span class="item-title">Gallery</span>
+                                    <span class="item-desc">Photos of student builds & lab</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="https://makerworkslab.in/Micro-Bit-control-App/">
+                                <span class="item-icon"><i class="bi bi-controller"></i></span>
+                                <span class="item-info">
+                                    <span class="item-title">Micro:bit App</span>
+                                    <span class="item-desc">Interactive controller tool</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="/postpone/">
+                                <span class="item-icon"><i class="bi bi-calendar-event-fill"></i></span>
+                                <span class="item-info">
+                                    <span class="item-title">Reschedule Class</span>
+                                    <span class="item-desc">Self-service session changes</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li class="dropdown-divider"></li>
+                        <li>
+                            <a class="dropdown-item" href="/hiring/">
+                                <span class="item-icon"><i class="bi bi-briefcase-fill"></i></span>
+                                <span class="item-info">
+                                    <span class="item-title">Hiring</span>
+                                    <span class="item-desc">Join our educator & maker team</span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <!-- 6. Book a Visit -->
+                <li class="nav-item">
+                    <a class="nav-link" href="/visit/">Book a Visit</a>
+                </li>
+
+                <!-- 7. Join & Enroll CTA Button -->
+                <li class="nav-item ms-xl-2 mt-2 mt-xl-0">
+                    <a class="btn-navbar-cta" href="/enrol/">
+                        <span>Join & Enroll</span>
+                        <i class="bi bi-arrow-right-short"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav><!-- navbar:end --></div>
+
+    <!-- Article Header -->
+    <header class="blog-header">
+        <div class="container text-center">
+            <span class="badge mb-3 rounded-pill px-3 py-2" style="background: linear-gradient(135deg, #e65100, #16325c); color: white;">Logistics</span>
+            <h1 class="display-4 fw-bold mb-3">Build a Mini AGV: Code Your Own Warehouse Robot | MakerWorks</h1>
+            <div class="text-muted">
+                <i class="bi bi-calendar3 me-2"></i>December 28, 2026
+                <span class="mx-2">&bull;</span>
+                <i class="bi bi-person me-2"></i>MakerWorks Team
+            </div>
+        </div>
+    </header>
+
+    <div class="container mb-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 blog-content">
+                
+                <img src="blogphotos/build-a-mini-agv-code-your-own-warehouse-robot-makerworks.jpg" alt="Build a Mini AGV: Code Your Own Warehouse Robot | MakerWorks" class="featured-image img-fluid">
+                <div class="image-credit">
+                    Photo by <a href="https://www.pexels.com/@peter-xie-371876898" target="_blank">Peter Xie</a> on <a href="https://www.pexels.com/photo/automated-warehouse-robotic-system-with-blue-crates-36522028/" target="_blank">Pexels</a>
+                </div>
+                
+
+                <p class="lead">Ever wondered how your favorite book or gadget arrives at your doorstep just a day after you click "Buy Now"? Behind the scenes of India's booming e-commerce revolution isn't just human hustle—it is an army of silent, wheel-spinning marvels working around the clock. Welcome to the thrilling world of fulfillment centers, where warehouse robots and smart automation are completely rewriting the rules of logistics!</p>
+
+<h2>Inside the Hive: How Modern Fulfillment Centers Operate</h2>
+<p>If you have ever visited a massive fulfillment hub operated by giants like Amazon or homegrown Indian supply chain leaders, you might expect chaos: thousands of workers rushing down aisles with clipboards, shouting over one another. Instead, you will find a surprisingly quiet, almost hypnotic ballet of technology.</p>
+
+<p>At the heart of this operation are <strong>warehouse robots</strong> and <strong>AGVs (Automated Guided Vehicles)</strong>. Unlike traditional factories where robots stay bolted to the floor, warehouse bots roam freely across polished concrete floors. They glide effortlessly between towering shelving units, lifting entire racks of products and carrying them directly to human packing stations.</p>
+
+<blockquote>
+  <p>"Logistics automation isn't about replacing humans; it's about eliminating the boring, heavy lifting so people can focus on problem-solving, quality control, and system design." — MakerWorks Engineering Team</p>
+</blockquote>
+
+<h2>The Tech Stack: How Do These Bots Navigate?</h2>
+<p>Ever wondered how a robot navigates a massive warehouse without crashing into a coworker or knocking over a stack of electronics? It is a fascinating mix of hardware and software working in real-time. Here are the core technologies that power modern fulfillment robots:</p>
+
+<ul>
+  <li><strong>Magnetic Tape and QR Codes:</strong> Many classic AGVs follow magnetic tracks embedded in the floor or read tiny AprilTag/QR stickers placed on the ground to pinpoint their exact coordinates.</li>
+  <li><strong>LiDAR (Light Detection and Ranging):</strong> Advanced robots use spinning lasers to bounce light off obstacles, creating a real-time 3D map of their surroundings to avoid dynamic hazards like walking humans or stray boxes.</li>
+  <li><strong>Central Fleet Management Systems:</strong> Think of this as an Air Traffic Control tower for robots. It uses advanced algorithms to route hundreds of bots simultaneously, ensuring zero traffic jams and optimal battery charging cycles.</li>
+</ul>
+
+<h2>Build Your Own Mini AGV Line-Follower</h2>
+<p>You don't need a multi-million-dollar facility to experiment with logistics automation! Young makers and robotics enthusiasts across India can build a foundational version of an Automated Guided Vehicle right at home or in a STEM lab using an Arduino and basic infrared (IR) sensors.</p>
+
+<p>Below is a simple Arduino sketch to get a basic line-following robot moving—the fundamental navigation concept behind early warehouse AGVs:</p>
+
+<pre><code>// MakerWorks Mini-AGV Line Follower Code
+// Pins for Motor Driver (L298N)
+const int enA = 5;
+const int in1 = 6;
+const int in2 = 7;
+const int in3 = 8;
+const int in4 = 9;
+const int enB = 10;
+
+// Pins for IR Line Tracking Sensors
+const int leftSensor = A0;
+const int rightSensor = A1;
+
+void setup() {
+  pinMode(enA, OUTPUT);
+  pinMode(enB, OUTPUT);
+  pinMode(in1, OUTPUT);
+  pinMode(in2, OUTPUT);
+  pinMode(in3, OUTPUT);
+  pinMode(in4, OUTPUT);
+  
+  // Set motor speed (0-255)
+  analogWrite(enA, 150);
+  analogWrite(enB, 150);
+}
+
+void loop() {
+  int leftVal = digitalRead(leftSensor);
+  int rightVal = digitalRead(rightSensor);
+
+  // If both sensors are on white/floor, move forward
+  if (leftVal == LOW && rightVal == LOW) {
+    digitalWrite(in1, HIGH);
+    digitalWrite(in2, LOW);
+    digitalWrite(in3, HIGH);
+    digitalWrite(in4, LOW);
+  }
+  // If left sensor detects line, turn right
+  else if (leftVal == HIGH && rightVal == LOW) {
+    digitalWrite(in1, LOW);
+    digitalWrite(in2, HIGH);
+    digitalWrite(in3, HIGH);
+    digitalWrite(in4, LOW);
+  }
+  // If right sensor detects line, turn left
+  else if (leftVal == LOW && rightVal == HIGH) {
+    digitalWrite(in1, HIGH);
+    digitalWrite(in2, LOW);
+    digitalWrite(in3, LOW);
+    digitalWrite(in4, HIGH);
+  }
+  // Stop if off track
+  else {
+    digitalWrite(in1, LOW);
+    digitalWrite(in2, LOW);
+    digitalWrite(in3, LOW);
+    digitalWrite(in4, LOW);
+  }
+}
+</code></pre>
+
+<h2>The Future of India's Supply Chain</h2>
+<p>India's retail and e-commerce markets are expanding at lightning speed, stretching from bustling metropolitan hubs to remote Tier-3 towns. To keep up with this incredible demand, Indian logistics companies are rapidly adopting cutting-edge robotics. From sorting parcels using computer vision to autonomous delivery drones taking flight, the career opportunities in robotics, mechatronics, and artificial intelligence are massive.</p>
+
+<p>Whether you are a student picking up your first microcontroller or an educator looking to spark a passion for STEM in your classroom, mastering the principles of warehouse automation is your gateway to shaping tomorrow's technology.</p>
+
+<h2>Get Started with MakerWorks Today!</h2>
+<p>Ready to move from reading about robots to building them? At <strong>MakerWorks (makerworkslab.in)</strong>, we provide hands-on STEM kits, coding tutorials, and expert guidance designed for young innovators across India. Dive into our project library, grab your sensors and motors, and start building the automated future today!</p>
+
+                <hr class="my-5">
+
+                <div class="d-flex justify-content-between align-items-center">
+                    <a href="/blog/" class="btn btn-outline-primary rounded-pill px-4">
+                        <i class="bi bi-arrow-left me-2"></i>Back to Blog
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', (event) => {
+            hljs.highlightAll();
+        });
+    </script>
+</body>
+
+</html>
