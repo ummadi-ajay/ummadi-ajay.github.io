@@ -1,5 +1,5 @@
 {
-  "last_topic_index": 13,
+  "last_topic_index": 14,
   "published_posts": [
     "the-brains-behind-the-bots-exploring-ai-in-robotics-with-mak",
     "squishy-wonders-dive-into-the-world-of-soft-robotics-with-ma",
@@ -18,9 +18,10 @@
     "warehouse-wonders-how-robots-power-indias-logistics-future",
     "diy-soft-robotics-build-your-own-pneumatic-silicone-robot",
     "build-a-mini-harvesting-robot-agri-tech-for-young-makers",
-    "build-a-mini-agv-code-your-own-warehouse-robot-makerworks"
+    "build-a-mini-agv-code-your-own-warehouse-robot-makerworks",
+    "coding-a-conscience-ethics-safety-in-student-robotics"
   ],
-  "last_run": "2026-12-28T13:32:35.059814",
+  "last_run": "2026-12-31T12:35:26.716284",
   "recent_posts": [
     {
       "slug": "diy-soft-robotics-build-your-own-pneumatic-silicone-robot",
@@ -42,6 +43,13 @@
       "badge": "Logistics",
       "badge_color": "linear-gradient(135deg, #e65100, #16325c)",
       "short_description": "Explore warehouse robotics and learn how to code your own mini AGV line-follower robot!"
+    },
+    {
+      "slug": "coding-a-conscience-ethics-safety-in-student-robotics",
+      "title": "Coding a Conscience: Ethics & Safety in Student Robotics",
+      "badge": "Ethics",
+      "badge_color": "linear-gradient(135deg, #ffc107, #fd7e14)",
+      "short_description": "Learn how to bake safety, fairness, and ethics into your robotics and AI coding projects."
     }
   ],
   "redirected_posts": [
